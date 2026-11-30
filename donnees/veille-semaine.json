@@ -1,31 +1,31 @@
 {
- "genere_le": "2026-11-26T14:10:59+00:00",
+ "genere_le": "2026-11-30T15:57:17+00:00",
  "periode": {
-  "du": "2026-11-19",
-  "au": "2026-11-26"
+  "du": "2026-11-23",
+  "au": "2026-11-30"
  },
  "sources": {
   "Actualités (Google Actualités)": {
    "statut": "ok",
-   "retenus": 81,
-   "deja_transmis": 20
+   "retenus": 65,
+   "deja_transmis": 31
   },
   "Journal officiel (DILA)": {
    "statut": "ok",
    "retenus": 0,
-   "deja_transmis": 2,
-   "documents_lus": 1653
+   "deja_transmis": 0,
+   "documents_lus": 1666
   },
   "Journal officiel de l'Union": {
    "statut": "ok",
    "retenus": 0,
-   "deja_transmis": 5
+   "deja_transmis": 4
   },
   "Justice administrative": {
    "statut": "ok",
    "retenus": 0,
    "deja_transmis": 0,
-   "documents_lus": 62655
+   "documents_lus": 66069
   },
   "Conseil constitutionnel": {
    "statut": "ok",
@@ -40,1058 +40,851 @@
  },
  "actualites": [
   {
-   "id": "ACT-ed37202fc0ba",
-   "titre": "Industrie de défense: le Maroc dans la construction de sa souveraineté stratégique",
-   "source": "Atlasinfo",
-   "site": "https://atlasinfo.fr",
-   "date": "2026-11-26",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1QtU0hOcTN1ZHFsejF1OG1aUGZTclFGUWxVcU9OX252QXVsLWhVWGh6LTFHS055THVxem00WGI5TjZwSjh0b2Q1UW85SXBQaFBsWjdsck1wamVHdTBrUVVJVFpBYW1XeXllRkhTOHo5bElQMHpWRm1YTHgtX2E5YVdZZlpjWWFfSG5Nc2NEd1NwY1A5dHdNSTVWOVcySl80b3NPdw?oc=5",
-   "chapeau": "Industrie de défense: le Maroc dans la construction de sa souveraineté stratégique Atlasinfo",
-   "volet": "Presse",
-   "requetes": [
-    "BITD base industrielle technologique de défense",
-    "matériels défense programme armement France"
-   ]
-  },
-  {
-   "id": "ACT-e1dd690eaef4",
-   "titre": "Le fonds français Ciclad rachète Selva et installe aux commandes Pierre-Guillaume Phélut - Ouest-France",
-   "source": "Ouest-France",
-   "site": "https://agence-api.ouest-france.fr",
-   "date": "2026-11-26",
-   "lien": "https://agence-api.ouest-france.fr/industrie/electronique-et-domotique/le-fonds-francais-ciclad-rachete-selva-et-installe-aux-commandes-pierre-guillaume-phelut-253538c4-e980-11f1-86c1-70195b4d2e52",
-   "chapeau": "Le fonds français Ciclad rachète Selva et installe aux commandes Pierre-Guillaume Phélut Ouest-France",
+   "id": "ACT-75eb5ded9863",
+   "titre": "Défense, protection et souveraineté : la Nouvelle-Aquitaine en première ligne face aux nouvelles menaces",
+   "source": "Placéco",
+   "site": "https://www.placeco.fr",
+   "date": "2026-11-30",
+   "lien": "https://www.placeco.fr/nouvelle-aquitaine/ecosysteme/article/defense-protection-et-souverainete-la-nouvelle-aquitaine-en-premiere-ligne-face-aux-nouvelles-menaces-11359",
+   "chapeau": "Défense, protection et souveraineté : la Nouvelle-Aquitaine en première ligne face aux nouvelles menaces Placéco",
    "volet": "Presse",
    "requetes": [
     "BITD base industrielle technologique de défense"
    ]
   },
   {
-   "id": "ACT-02d2ecc9fa4b",
-   "titre": "OPINION. « La recherche duale, un investissement pour la France de demain »",
-   "source": "La Tribune",
-   "site": "https://www.latribune.fr",
-   "date": "2026-11-26",
-   "lien": "https://www.latribune.fr/article/idees/69780224009751/opinion-la-recherche-duale-un-investissement-pour-la-france-de-demain",
-   "chapeau": "OPINION. « La recherche duale, un investissement pour la France de demain » La Tribune",
+   "id": "ACT-5a6f4f087ed4",
+   "titre": "Défense : l'Union européenne déploie ses armes financières",
+   "source": "France 24",
+   "site": "https://www.france24.com",
+   "date": "2026-11-30",
+   "lien": "https://www.france24.com/fr/europe/20261130-d%C3%A9fense-l-union-europ%C3%A9enne-d%C3%A9ploie-ses-armes-financi%C3%A8res",
+   "chapeau": "Défense : l'Union européenne déploie ses armes financières France 24",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-726cc7c34924",
-   "titre": "Quand les voyages de presse financés par la Turquie passent sous les radars de la HATVP",
-   "source": "La Lettre",
-   "site": "https://www.lalettre.fr",
-   "date": "2026-11-26",
-   "lien": "https://www.lalettre.fr/fr/politique_lobbying/2026/11/26/quand-les-voyages-de-presse-finances-par-la-turquie-passent-sous-les-radars-de-la-hatvp,110937809-art",
-   "chapeau": "Quand les voyages de presse financés par la Turquie passent sous les radars de la HATVP La Lettre",
+   "id": "ACT-648396306d6f",
+   "titre": "La garantie de sécurité la plus forte consiste à disposer de sa propre autonomie",
+   "source": "La Revue politique et Parlementaire",
+   "site": "https://www.revuepolitique.fr",
+   "date": "2026-11-30",
+   "lien": "https://www.revuepolitique.fr/la-garantie-de-securite-la-plus-forte-consiste-a-disposer-de-sa-propre-autonomie/",
+   "chapeau": "La garantie de sécurité la plus forte consiste à disposer de sa propre autonomie La Revue politique et Parlementaire",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-aa3759c5a33a",
-   "titre": "Ryad Mezzour : « Nous voulons nous intégrer aux priorités de nos alliés et devenir un acteur complémentaire en matière de souveraineté et de défense »",
-   "source": "La Tribune",
-   "site": "https://www.latribune.fr",
-   "date": "2026-11-26",
-   "lien": "https://www.latribune.fr/article/afrique/68772955400337/ryad-mezzour-nous-voulons-nous-integrer-aux-priorites-de-nos-allies-et-devenir-un-acteur-complementaire-en-matiere-de-souverainete-et-de-defense",
-   "chapeau": "Ryad Mezzour : « Nous voulons nous intégrer aux priorités de nos alliés et devenir un acteur complémentaire en matière de souveraineté et de défense » La Tribune",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-4bc55420053c",
-   "titre": "France / Industrie : la pression sur les coûts s’intensifie",
-   "source": "Le Revenu",
-   "site": "https://www.lerevenu.com",
-   "date": "2026-11-26",
-   "lien": "https://www.lerevenu.com/actualite-economique/france/france-industrie-la-pression-sur-les-couts-s-intensifie",
-   "chapeau": "France / Industrie : la pression sur les coûts s’intensifie Le Revenu",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-454c6dd4a16c",
-   "titre": "Les Experts : Industrie, la France face à la concurrence chinoise - 26/11",
-   "source": "BFM",
-   "site": "https://www.bfmtv.com",
-   "date": "2026-11-26",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/les-experts/video-les-experts-industrie-la-france-face-a-la-concurrence-chinoise-26-11_VN-202611260486.html",
-   "chapeau": "Les Experts : Industrie, la France face à la concurrence chinoise - 26/11 BFM",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-0a04fd34f0d9",
-   "titre": "Le patronat marocain mobilise ses fédérations pour l’industrie de défense",
-   "source": "Atlasinfo",
-   "site": "https://atlasinfo.fr",
-   "date": "2026-11-26",
-   "lien": "https://atlasinfo.fr/le-patronat-marocain-mobilise-ses-federations-pour-lindustrie-de-defense",
-   "chapeau": "Le patronat marocain mobilise ses fédérations pour l’industrie de défense Atlasinfo",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-1ec50d731bb5",
-   "titre": "Demain dans vos agendas : Décarbonation, export, Maroc, beauté, défense, Brésil",
-   "source": "Le Moci",
-   "site": "https://www.lemoci.com",
-   "date": "2026-11-26",
-   "lien": "https://www.lemoci.com/actualites/breves/demain-dans-vos-agendas-decarbonation-export-maroc-beaute-defense-bresil/",
-   "chapeau": "Demain dans vos agendas : Décarbonation, export, Maroc, beauté, défense, Brésil Le Moci",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-1cdbef95f186",
-   "titre": "Guerre en Ukraine. Base militaire russe bombardée, des missiles balistiques frappent Kiev… Le point sur la nuit - Ouest-France",
-   "source": "Ouest-France",
-   "site": "https://www.ouest-france.fr",
-   "date": "2026-11-26",
-   "lien": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-base-militaire-russe-bombardee-des-missiles-balistiques-frappent-kiev-le-point-sur-la-nuit-42fe3d44-e893-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-   "chapeau": "Guerre en Ukraine. Base militaire russe bombardée, des missiles balistiques frappent Kiev… Le point sur la nuit Ouest-France",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-55a376ccac49",
-   "titre": "137 Rafale, 41 A400M et 15 Phénix : voilà à quoi ressemblera l’armée de l’Air française en 2030",
+   "id": "ACT-a7ec61bd3acd",
+   "titre": "L'Europe a un nouveau char moyen sur le marché et il n'est malheureusement pas franco-allemand : le CFL-120 Karpat",
    "source": "Forum Militaire",
    "site": "https://www.forum-militaire.fr",
-   "date": "2026-11-26",
-   "lien": "https://www.forum-militaire.fr/137-rafale-41-a400m-et-15-phenix-voila-a-quoi-ressemblera-larmee-de-lair-francaise-en-2030/",
-   "chapeau": "137 Rafale, 41 A400M et 15 Phénix : voilà à quoi ressemblera l’armée de l’Air française en 2030 Forum Militaire",
+   "date": "2026-11-30",
+   "lien": "https://www.forum-militaire.fr/leurope-a-un-nouveau-char-moyen-sur-le-marche-et-il-nest-malheureusement-pas-franco-allemand-comme-attendu-le-cfl-120-karpat/",
+   "chapeau": "L'Europe a un nouveau char moyen sur le marché et il n'est malheureusement pas franco-allemand : le CFL-120 Karpat Forum Militaire",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-03b99ac07db2",
-   "titre": "Ligue des champions (5è journée) : le PSG stoppé dans son élan par l’AS Rome (2-2)",
-   "source": "Atlasinfo",
-   "site": "https://atlasinfo.fr",
-   "date": "2026-11-26",
-   "lien": "https://atlasinfo.fr/ligue-des-champions-5e-journee-le-psg-stoppe-dans-son-elan-par-las-rome-2-2",
-   "chapeau": "Ligue des champions (5è journée) : le PSG stoppé dans son élan par l’AS Rome (2-2) Atlasinfo",
+   "id": "ACT-c342f6aebdac",
+   "titre": "Conférence navale de Paris 2027 | Systèmes habités et dronisés : repenser les marines de demain",
+   "source": "l'Institut français des relations internationales (IFRI)",
+   "site": "https://www.ifri.org",
+   "date": "2026-11-30",
+   "lien": "https://www.ifri.org/fr/conference-navale-de-paris-2027-systemes-habites-et-dronises-repenser-les-marines-de-demain",
+   "chapeau": "Conférence navale de Paris 2027 | Systèmes habités et dronisés : repenser les marines de demain l'Institut français des relations internationales (IFRI)",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-a112af827975",
-   "titre": "Industrie de défense : la CGEM enrôle ses fédérations derrière l’« Offre Maroc »",
-   "source": "Le Desk",
-   "site": "https://ledesk.ma",
-   "date": "2026-11-26",
-   "lien": "https://ledesk.ma/encontinu/industrie-de-defense-la-cgem-enrole-ses-federations-derriere-l-offre-maroc/",
-   "chapeau": "Industrie de défense : la CGEM enrôle ses fédérations derrière l’« Offre Maroc » Le Desk",
+   "id": "ACT-982596fb7c7d",
+   "titre": "Défense, nucléaire, aéronautique, le Berry veut connecter ses TPE-PME aux filières stratégiques",
+   "source": "Le Berry Républicain",
+   "site": "https://www.leberry.fr",
+   "date": "2026-11-30",
+   "lien": "https://www.leberry.fr/france-monde/economie/defense-nucleaire-aeronautique-le-berry-veut-connecter-ses-tpe-pme-aux-filieres-strategiques_15095897/",
+   "chapeau": "Défense, nucléaire, aéronautique, le Berry veut connecter ses TPE-PME aux filières stratégiques Le Berry Républicain",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-7618eb87fa79",
-   "titre": "Le Maroc veut faire de l’industrie de défense un nouveau moteur industriel",
-   "source": "Journal Du Canada",
-   "site": "https://www.journalducanada.com",
-   "date": "2026-11-26",
-   "lien": "https://www.journalducanada.com/le-maroc-veut-faire-de-lindustrie-de-defense-un-nouveau-moteur-industriel-10814-2026/",
-   "chapeau": "Le Maroc veut faire de l’industrie de défense un nouveau moteur industriel Journal Du Canada",
+   "id": "ACT-140f800e5c0f",
+   "titre": "Frégates suédoises : la France doit se montrer digne de la confiance de Stockholm",
+   "source": "La Vigie",
+   "site": "https://www.lettrevigie.com",
+   "date": "2026-11-30",
+   "lien": "https://www.lettrevigie.com/fregates-suedoises-la-france-doit-se-montrer-digne-de-la-confiance-de-stockholm/",
+   "chapeau": "Frégates suédoises : la France doit se montrer digne de la confiance de Stockholm La Vigie",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-a27877c663cb",
-   "titre": "Factsheets",
-   "source": "European Defence Agency",
-   "site": "https://eda.europa.eu",
-   "date": "2026-11-26",
-   "lien": "https://eda.europa.eu/publications-and-data/factsheets/factsheet--study-on-eu-maritime-transport-capacity",
-   "chapeau": "Factsheets European Defence Agency",
-   "volet": "Agence européenne de défense",
-   "requetes": [
-    "site:eda.europa.eu"
-   ]
-  },
-  {
-   "id": "ACT-1605c9e4175f",
-   "titre": "\"Comme une entreprise privée, nous avons une politique de grands comptes\" (Laurence Hurni, France Travail)",
-   "source": "AEF info",
-   "site": "https://www.aefinfo.fr",
-   "date": "2026-11-25",
-   "lien": "https://www.aefinfo.fr/depeche/760867-comme-une-entreprise-privee-nous-avons-avec-une-politique-de-grands-comptes-laurence-hurni-france-travail",
-   "chapeau": "\"Comme une entreprise privée, nous avons une politique de grands comptes\" (Laurence Hurni, France Travail) AEF info",
-   "volet": "Presse",
-   "requetes": [
-    "BITD base industrielle technologique de défense"
-   ]
-  },
-  {
-   "id": "ACT-ada911864330",
-   "titre": "Nimesis lève 550 000 € et ouvre son capital aux particuliers",
-   "source": "Le Journal des Entreprises",
-   "site": "https://www.lejournaldesentreprises.com",
-   "date": "2026-11-25",
-   "lien": "https://www.lejournaldesentreprises.com/article/nimesis-leve-550-000-eu-et-ouvre-son-capital-aux-particuliers-2148691",
-   "chapeau": "Nimesis lève 550 000 € et ouvre son capital aux particuliers Le Journal des Entreprises",
-   "volet": "Presse",
-   "requetes": [
-    "BITD base industrielle technologique de défense"
-   ]
-  },
-  {
-   "id": "ACT-aad6b49da4c2",
-   "titre": "Un nouveau sous-marin nucléaire bat tous les records : la France accélère pour les admissions de ses Barracuda",
-   "source": "Actu.fr",
-   "site": "https://actu.fr",
-   "date": "2026-11-25",
-   "lien": "https://actu.fr/normandie/cherbourg-en-cotentin_50129/un-nouveau-sous-marin-nucleaire-bat-tous-les-records-la-france-accelere-pour-les-admissions-de-ses-barracuda_65093713.html",
-   "chapeau": "Un nouveau sous-marin nucléaire bat tous les records : la France accélère pour les admissions de ses Barracuda Actu.fr",
-   "volet": "Presse",
-   "requetes": [
-    "BITD base industrielle technologique de défense"
-   ]
-  },
-  {
-   "id": "ACT-08feab7f6a45",
-   "titre": "Passeports européens : une vulnérabilité majeure pour le contre-espionnage français",
-   "source": "Enderi",
-   "site": "https://enderi.fr",
-   "date": "2026-11-25",
-   "lien": "https://enderi.fr/passeports-europeens-une-vulnerabilite-majeure-pour-le-contre-espionnage-francais/",
-   "chapeau": "Passeports européens : une vulnérabilité majeure pour le contre-espionnage français Enderi",
-   "volet": "Presse",
-   "requetes": [
-    "BITD base industrielle technologique de défense"
-   ]
-  },
-  {
-   "id": "ACT-099322a111f5",
-   "titre": "Armement : pourquoi l’industrie de défense se tourne de plus en plus vers l’automobile",
-   "source": "lejdd.fr",
-   "site": "https://www.lejdd.fr",
-   "date": "2026-11-25",
-   "lien": "https://www.lejdd.fr/Societe/armement-pourquoi-lindustrie-de-defense-se-tourne-de-plus-en-plus-vers-lautomobile-189675",
-   "chapeau": "Armement : pourquoi l’industrie de défense se tourne de plus en plus vers l’automobile lejdd.fr",
+   "id": "ACT-3aa26f4e65d0",
+   "titre": "L'Allemagne devient le seul pays hors des États-Unis à fabriquer le cœur du chasseur furtif américain F-35, avec au moins 400 exemplaires à la clé",
+   "source": "Forum Militaire",
+   "site": "https://www.forum-militaire.fr",
+   "date": "2026-11-30",
+   "lien": "https://www.forum-militaire.fr/lallemagne-devient-le-seul-pays-hors-des-etats-unis-a-fabriquer-le-coeur-du-chasseur-furtif-americain-f-35-avec-au-moins-400-exemplaires-a-la-cle/",
+   "chapeau": "L'Allemagne devient le seul pays hors des États-Unis à fabriquer le cœur du chasseur furtif américain F-35, avec au moins 400 exemplaires à la clé Forum Militaire",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-f8da420e6c7e",
-   "titre": "Sabotages russes : l'avertissement du MI5 aux entreprises de défense britanniques",
-   "source": "L'Express",
-   "site": "https://www.lexpress.fr",
-   "date": "2026-11-25",
-   "lien": "https://www.lexpress.fr/secret-defense/sabotages-russes-lavertissement-du-mi5-aux-entreprises-de-defense-britanniques-74USNH7QXFC43EH7K3XBRQBJCU/",
-   "chapeau": "Sabotages russes : l'avertissement du MI5 aux entreprises de défense britanniques L'Express",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-fa8d8068a74c",
-   "titre": "Défense : la grande peur du réarmement allemand",
-   "source": "lejdd.fr",
-   "site": "https://www.lejdd.fr",
-   "date": "2026-11-25",
-   "lien": "https://www.lejdd.fr/International/defense-la-grande-peur-du-rearmement-allemand-189702",
-   "chapeau": "Défense : la grande peur du réarmement allemand lejdd.fr",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-de1d17b86100",
-   "titre": "Mégatendance en Bourse : l'Europe à l'épreuve de ses dépendances",
-   "source": "Investir Les Echos",
-   "site": "https://investir.lesechos.fr",
-   "date": "2026-11-25",
-   "lien": "https://investir.lesechos.fr/marches-indices/enquetes/megatendance-en-bourse-leurope-a-lepreuve-de-ses-dependances-2264609",
-   "chapeau": "Mégatendance en Bourse : l'Europe à l'épreuve de ses dépendances Investir Les Echos",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-62962e29c9d3",
-   "titre": "Industrie pharmaceutique – Un marché de référence en Europe - Etudes économiques",
-   "source": "Etudes économiques - Crédit Agricole",
-   "site": "https://etudes-economiques.credit-agricole.com",
-   "date": "2026-11-25",
-   "lien": "https://etudes-economiques.credit-agricole.com/fr/industrie-pharmaceutique-un-marche-de-reference-en-europe",
-   "chapeau": "Industrie pharmaceutique – Un marché de référence en Europe Etudes économiques - Crédit Agricole",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-22ae859f75a1",
-   "titre": "\"Il y a un piège dans lequel tombe la majorité des industriels de la défense\" : le diagnostic de Mouad M’Ghari, patron d’Harmattan AI",
-   "source": "L'Express",
-   "site": "https://www.lexpress.fr",
-   "date": "2026-11-25",
-   "lien": "https://www.lexpress.fr/secret-defense/il-y-a-un-piege-dans-lequel-tombe-la-majorite-des-industriels-de-la-defense-le-diagnostic-de-mouad-2UNIDQWHSZHFLPCZPDWPBTZZQ4/",
-   "chapeau": "\"Il y a un piège dans lequel tombe la majorité des industriels de la défense\" : le diagnostic de Mouad M’Ghari, patron d’Harmattan AI L'Express",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-213abb67743e",
-   "titre": "Sans eux, votre voiture électrique ne roule pas : la France va stocker des minerais critiques comme on stocke du pétrole - Presse-citron",
-   "source": "Presse-citron",
-   "site": "https://www.presse-citron.net",
-   "date": "2026-11-25",
-   "lien": "https://www.presse-citron.net/voiture-electrique-france-stocker-minerais-critiques/",
-   "chapeau": "Sans eux, votre voiture électrique ne roule pas : la France va stocker des minerais critiques comme on stocke du pétrole Presse-citron",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-36765ef91cab",
-   "titre": "Allemagne : Berlin presse l'industrie d'accélérer dans l'intelligence artificielle",
+   "id": "ACT-e512efb0a536",
+   "titre": "BYD avance ses pions pour conquérir l'industrie automobile européenne",
    "source": "Le Revenu",
    "site": "https://www.lerevenu.com",
-   "date": "2026-11-25",
-   "lien": "https://www.lerevenu.com/actualite-economique/actualite-europe/allemagne-berlin-presse-l-industrie-d-accelerer-dans-l-intelligence-artificielle",
-   "chapeau": "Allemagne : Berlin presse l'industrie d'accélérer dans l'intelligence artificielle Le Revenu",
+   "date": "2026-11-30",
+   "lien": "https://www.lerevenu.com/actualite-economique/actualite-europe/byd-avance-ses-pions-pour-conquerir-l-industrie-automobile-europeenne/",
+   "chapeau": "BYD avance ses pions pour conquérir l'industrie automobile européenne Le Revenu",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-ce8ab57c0e0c",
-   "titre": "Industrie de défense et de sécurité: signature de deux conventions-cadres devant le Roi pour développer l’«Offre Maroc",
-   "source": "Atlasinfo",
-   "site": "https://atlasinfo.fr",
-   "date": "2026-11-25",
-   "lien": "https://atlasinfo.fr/industrie-de-defense-et-de-securite-signature-de-deux-conventions-cadres-devant-le-roi-pour-developper-loffre-maroc",
-   "chapeau": "Industrie de défense et de sécurité: signature de deux conventions-cadres devant le Roi pour développer l’«Offre Maroc Atlasinfo",
+   "id": "ACT-a47c97ba0adc",
+   "titre": "Pologne: Trump réaffirme l’engagement des États-Unis envers la défense collective de l’OTAN",
+   "source": "Anadolu Ajansı",
+   "site": "https://aa.com.tr",
+   "date": "2026-11-30",
+   "lien": "https://aa.com.tr/fr/politique/pologne-trump-r%C3%A9affirme-l-engagement-des-%C3%A9tats-unis-envers-la-d%C3%A9fense-collective-de-l-otan/4142886",
+   "chapeau": "Pologne: Trump réaffirme l’engagement des États-Unis envers la défense collective de l’OTAN Anadolu Ajansı",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-26b893c59099",
-   "titre": "Menace russe : Londres associe les industriels de défense à la sécurité nationale",
-   "source": "Politique Matin",
-   "site": "https://www.politiquematin.fr",
-   "date": "2026-11-25",
-   "lien": "https://www.politiquematin.fr/menace-russe-londres-industriels-defense-securite",
-   "chapeau": "Menace russe : Londres associe les industriels de défense à la sécurité nationale Politique Matin",
+   "id": "ACT-b34f2056f9b7",
+   "titre": "ABX Dynamics et SWEBAL signent un accord de coopération",
+   "source": "Nordic Defence Sector",
+   "site": "https://nordicdefencesector.com",
+   "date": "2026-11-30",
+   "lien": "https://nordicdefencesector.com/fr/article/abx-dynamics-and-swebal-sign-cooperation-agreement",
+   "chapeau": "ABX Dynamics et SWEBAL signent un accord de coopération Nordic Defence Sector",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-72c63a5adcdd",
-   "titre": "Terres rares : la France met sa souveraineté en stock",
-   "source": "UP Magazine",
-   "site": "https://up-magazine.info",
-   "date": "2026-11-25",
-   "lien": "https://up-magazine.info/terres-rares-france-stocks-strategiques-dependance-chine/",
-   "chapeau": "Terres rares : la France met sa souveraineté en stock UP Magazine",
+   "id": "ACT-737e722d5fea",
+   "titre": "Chine : l'industrie manufacturière peine toujours à retrouver son élan",
+   "source": "Le Revenu",
+   "site": "https://www.lerevenu.com",
+   "date": "2026-11-30",
+   "lien": "https://www.lerevenu.com/actualite-economique/monde/chine-l-industrie-manufacturiere-peine-toujours-a-retrouver-son-elan/",
+   "chapeau": "Chine : l'industrie manufacturière peine toujours à retrouver son élan Le Revenu",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-faecfc5f7736",
-   "titre": "Matières premières critiques : le CESE préconise de mutualiser les stocks au niveau européen",
-   "source": "Sud Ouest",
-   "site": "https://www.sudouest.fr",
-   "date": "2026-11-25",
-   "lien": "https://www.sudouest.fr/international/matieres-premieres-critiques-le-cese-preconise-de-mutualiser-les-stocks-au-niveau-europeen-31666575.php",
-   "chapeau": "Matières premières critiques : le CESE préconise de mutualiser les stocks au niveau européen Sud Ouest",
+   "id": "ACT-ba1097ec0477",
+   "titre": "Le géant chinois cherchait un site \"clé en main\": comment BYD a jeté son dévolu sur la France pour implanter sa nouvelle usine automobile européenne",
+   "source": "BFM",
+   "site": "https://www.bfmtv.com",
+   "date": "2026-11-30",
+   "lien": "https://www.bfmtv.com/economie/entreprises/industries/le-geant-chinois-cherchait-un-site-cle-en-main-comment-byd-a-jete-son-devolu-sur-la-france-pour-implanter-sa-nouvelle-usine-automobile-europeenne_AV-202611300285.html",
+   "chapeau": "Le géant chinois cherchait un site \"clé en main\": comment BYD a jeté son dévolu sur la France pour implanter sa nouvelle usine automobile européenne BFM",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-4f7df4af5977",
-   "titre": "Le Maroc s'oriente vers une industrie de défense nationale à fort impact local et à vocation d'exportation",
+   "id": "ACT-376a1509a78a",
+   "titre": "La guerre qui est déjà là et que l'Europe refuse de voir",
    "source": "Atalayar",
    "site": "https://www.atalayar.com",
-   "date": "2026-11-25",
-   "lien": "https://www.atalayar.com/fr/politique/maroc-soriente-vers-une-industrie-defense-nationale-fort-impact-local-et-vocation-dexportation/20261125230305230782.html",
-   "chapeau": "Le Maroc s'oriente vers une industrie de défense nationale à fort impact local et à vocation d'exportation Atalayar",
+   "date": "2026-11-30",
+   "lien": "https://www.atalayar.com/fr/gustavo-aristegui/guerre-qui-est-deja-et-que-leurope-refuse-voir/20261130104016230872.html",
+   "chapeau": "La guerre qui est déjà là et que l'Europe refuse de voir Atalayar",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-531d09c62011",
-   "titre": "Présidentielle en France: “Aujourd’hui le racisme est quelque chose qui ne devrait plus arriver\"( Teddy Riner)",
-   "source": "Atlasinfo",
-   "site": "https://atlasinfo.fr",
-   "date": "2026-11-25",
-   "lien": "https://atlasinfo.fr/presidentielle-en-france-aujourdhui-le-racisme-est-quelque-chose-qui-ne-devrait-plus-arriver-teddy-riner",
-   "chapeau": "Présidentielle en France: “Aujourd’hui le racisme est quelque chose qui ne devrait plus arriver\"( Teddy Riner) Atlasinfo",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-805857a75e18",
-   "titre": "Industrie de la défense : 22 MMDH de conventions signées",
-   "source": "Medias24",
-   "site": "https://medias24.com",
-   "date": "2026-11-25",
-   "lien": "https://medias24.com/2026/11/25/deux-conventions-signees-pour-22-mmdh-comment-letat-veut-faire-financer-lindustrie-de-la-defense-par-lepargne-nationale-1795225/",
-   "chapeau": "Industrie de la défense : 22 MMDH de conventions signées Medias24",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-5cb394f97ee3",
-   "titre": "« C'est plus important que la composition d'un futur gouvernement » : le RN à l'offensive dans la haute fonction publique",
-   "source": "Les Echos",
-   "site": "https://www.lesechos.fr",
-   "date": "2026-11-25",
-   "lien": "https://www.lesechos.fr/elections/presidentielle/cest-plus-important-que-la-composition-dun-futur-gouvernement-le-rn-a-loffensive-dans-la-haute-fonction-publique-2264446",
-   "chapeau": "« C'est plus important que la composition d'un futur gouvernement » : le RN à l'offensive dans la haute fonction publique Les Echos",
-   "volet": "Presse",
-   "requetes": [
-    "DGA direction générale armement"
-   ]
-  },
-  {
-   "id": "ACT-5467de7fa322",
-   "titre": "Armée de Terre : Le Véhicule blindé d’aide à l’engagement vient de franchir une étape... mais sans garantie sur son avenir",
-   "source": "Zone Militaire",
-   "site": "https://www.opex360.com",
-   "date": "2026-11-25",
-   "lien": "https://www.opex360.com/2026/11/25/armee-de-terre-le-vehicule-blinde-daide-a-lengagement-vient-de-franchir-une-etape-mais-sans-garantie-sur-son-avenir/",
-   "chapeau": "Armée de Terre : Le Véhicule blindé d’aide à l’engagement vient de franchir une étape... mais sans garantie sur son avenir Zone Militaire",
-   "volet": "Presse",
-   "requetes": [
-    "matériels défense programme armement France"
-   ]
-  },
-  {
-   "id": "ACT-febd9949c4e4",
-   "titre": "CORRESPONDANT RECHANGES DE GRANDE PREVOYANCE F/H",
-   "source": "Ministère des Armées",
-   "site": "https://contractuels.civils.defense.gouv.fr",
-   "date": "2026-11-25",
-   "lien": "https://contractuels.civils.defense.gouv.fr/offresdemploi/correspondant-rechanges-de-grande-prevoyance-f-h",
-   "chapeau": "CORRESPONDANT RECHANGES DE GRANDE PREVOYANCE F/H Ministère des Armées",
-   "volet": "Ministère des Armées / DGA",
-   "requetes": [
-    "site:defense.gouv.fr DGA"
-   ]
-  },
-  {
-   "id": "ACT-0e900a9cf675",
-   "titre": "[Defcast] Commander la plus grande base aérienne de France",
-   "source": "Ministère des Armées",
-   "site": "https://www.defense.gouv.fr",
-   "date": "2026-11-25",
-   "lien": "https://www.defense.gouv.fr/actualites/defcast-commander-plus-grande-base-aerienne-france",
-   "chapeau": "[Defcast] Commander la plus grande base aérienne de France Ministère des Armées",
-   "volet": "Ministère des Armées / DGA",
-   "requetes": [
-    "site:defense.gouv.fr DGA"
-   ]
-  },
-  {
-   "id": "ACT-5b4b64d837cd",
-   "titre": "Sustainable Finance for the Space Sector: What We Learned - https://defence-industry-space.ec.europa.eu/",
+   "id": "ACT-762f696eb08e",
+   "titre": "The next DefTech Forges Cycle is now open for applications - https://defence-industry-space.ec.europa.eu/",
    "source": "https://defence-industry-space.ec.europa.eu/",
    "site": "https://defence-industry-space.ec.europa.eu",
-   "date": "2026-11-25",
-   "lien": "https://defence-industry-space.ec.europa.eu/sustainable-finance-space-sector-what-we-learned-2026-11-25_en",
-   "chapeau": "Sustainable Finance for the Space Sector: What We Learned https://defence-industry-space.ec.europa.eu/",
+   "date": "2026-11-30",
+   "lien": "https://defence-industry-space.ec.europa.eu/next-deftech-forges-cycle-now-open-applications-2026-11-30_en",
+   "chapeau": "The next DefTech Forges Cycle is now open for applications https://defence-industry-space.ec.europa.eu/",
    "volet": "Commission européenne — DG Industrie de défense et espace",
    "requetes": [
     "site:defence-industry-space.ec.europa.eu"
    ]
   },
   {
-   "id": "ACT-299625a3842e",
-   "titre": "Comment Rabat structure sa base industrielle et technologique de défense",
-   "source": "Conflits : Revue de Géopolitique",
-   "site": "https://www.revueconflits.com",
-   "date": "2026-11-24",
-   "lien": "https://www.revueconflits.com/comment-rabat-structure-sa-base-industrielle-et-technologique-de-defense/",
-   "chapeau": "Comment Rabat structure sa base industrielle et technologique de défense Conflits : Revue de Géopolitique",
+   "id": "ACT-56ad9606ab04",
+   "titre": "Les Suisses ont voté : ils sont favorables à un allégement des règles encadrant les exportations d’armes - Ouest-France",
+   "source": "Ouest-France",
+   "site": "https://www.ouest-france.fr",
+   "date": "2026-11-29",
+   "lien": "https://www.ouest-france.fr/europe/suisse/les-suisses-ont-vote-ils-sont-favorables-a-un-allegement-des-regles-encadrant-les-exportations-darmes-9933e5d6-ec19-11f1-8e4e-f44a9b15a834",
+   "chapeau": "Les Suisses ont voté : ils sont favorables à un allégement des règles encadrant les exportations d’armes Ouest-France",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-4ffa75637b8f",
+   "titre": "La France donne trois ans à son industrie pour structurer une filière de drones navals devenue stratégique pour l'avenir de sa Marine nationale",
+   "source": "Forum Militaire",
+   "site": "https://www.forum-militaire.fr",
+   "date": "2026-11-29",
+   "lien": "https://www.forum-militaire.fr/la-france-donne-trois-ans-a-son-industrie-pour-structurer-une-filiere-de-drones-navals-devenue-strategique-pour-lavenir-de-sa-marine-nationale/",
+   "chapeau": "La France donne trois ans à son industrie pour structurer une filière de drones navals devenue stratégique pour l'avenir de sa Marine nationale Forum Militaire",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-88b297adb604",
+   "titre": "Les Suisses approuvent par referendum la facilitation des exportations d'armes",
+   "source": "France 24",
+   "site": "https://www.france24.com",
+   "date": "2026-11-29",
+   "lien": "https://www.france24.com/fr/europe/20261129-les-suisses-approuvent-l-all%C3%A8gement-des-r%C3%A8gles-encadrant-l-exportation-d-armes",
+   "chapeau": "Les Suisses approuvent par referendum la facilitation des exportations d'armes France 24",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-2d295140a2ed",
+   "titre": "Les Suisses prêts à alléger les règles encadrant les exportations d'armes (projection)",
+   "source": "France 24",
+   "site": "https://www.france24.com",
+   "date": "2026-11-29",
+   "lien": "https://www.france24.com/fr/info-en-continu/20261129-suisse-r%C3%A9f%C3%A9rendum-d%C3%A9cisif-pour-l-avenir-des-exportations-d-armes",
+   "chapeau": "Les Suisses prêts à alléger les règles encadrant les exportations d'armes (projection) France 24",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-a3a0baf7eed0",
+   "titre": "À Tarbes, la dernière forge française des obus du canon Caesar en quête d’un sauveur",
+   "source": "Le Figaro",
+   "site": "https://www.lefigaro.fr",
+   "date": "2026-11-29",
+   "lien": "https://www.lefigaro.fr/societes/a-tarbes-la-derniere-forge-francaise-des-obus-du-canon-caesar-en-quete-d-un-sauveur-20261129",
+   "chapeau": "À Tarbes, la dernière forge française des obus du canon Caesar en quête d’un sauveur Le Figaro",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-164e1e3e88c9",
+   "titre": "La France a acheté letton avant d'acheter français : cinq mois après le BLAZE, ses premiers drones intercepteurs maison, les GOBI Zephyr, percutent leurs cibles à 350 km/h",
+   "source": "Forum Militaire",
+   "site": "https://www.forum-militaire.fr",
+   "date": "2026-11-29",
+   "lien": "https://www.forum-militaire.fr/la-france-a-achete-letton-avant-dacheter-francais-cinq-mois-apres-le-blaze-ses-premiers-drones-intercepteurs-maison-les-gobi-zephyr-percutent-leurs-cibles-a-350-km-h/",
+   "chapeau": "La France a acheté letton avant d'acheter français : cinq mois après le BLAZE, ses premiers drones intercepteurs maison, les GOBI Zephyr, percutent leurs cibles à 350 km/h Forum Militaire",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-c83d9b39c106",
+   "titre": "L’Ukraine commande des radars de surveillance aérienne Giraffe 1X à la Suède pour 450 millions d’euros",
+   "source": "Zone Militaire",
+   "site": "https://www.opex360.com",
+   "date": "2026-11-29",
+   "lien": "https://www.opex360.com/2026/11/29/lukraine-commande-des-radars-de-surveillance-aerienne-giraffe-1x-a-la-suede-pour-450-millions-deuros/",
+   "chapeau": "L’Ukraine commande des radars de surveillance aérienne Giraffe 1X à la Suède pour 450 millions d’euros Zone Militaire",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-af59a706287f",
+   "titre": "Méconnue du grand public, cette pépite française a conçu le système anti-drones utilisé aux JO de Paris 2024 et vise désormais l'international : Sopra Steria",
+   "source": "Media24.fr",
+   "site": "https://media24.fr",
+   "date": "2026-11-29",
+   "lien": "https://media24.fr/2026/11/29/meconnue-du-grand-public-cette-pepite-francaise-a-concu-le-systeme-anti-drones-utilise-aux-jo-de-paris-2024-et-vise-desormais-linternational-sopra-steria/",
+   "chapeau": "Méconnue du grand public, cette pépite française a conçu le système anti-drones utilisé aux JO de Paris 2024 et vise désormais l'international : Sopra Steria Media24.fr",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-74eaa46485d9",
+   "titre": "Propos centristes. France – Budget / Croissance / SMIC / «La guerre en Ukraine est la nôtre» / Autonomie stratégique et indépendance de l’UE / Budget européen / Souveraineté alimentaire…",
+   "source": "Le Centrisme",
+   "site": "http://www.lecentrisme.com",
+   "date": "2026-11-29",
+   "lien": "http://www.lecentrisme.com/2026/11/propos-centristes-france-budget_0144714683.html",
+   "chapeau": "Propos centristes. France – Budget / Croissance / SMIC / «La guerre en Ukraine est la nôtre» / Autonomie stratégique et indépendance de l’UE / Budget européen / Souveraineté alimentaire… Le Centrisme",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-4fca1be2b192",
+   "titre": "Le missile Anthem testé à Tan-Tan avec les Forces armées royales",
+   "source": "Atlasinfo",
+   "site": "https://atlasinfo.fr",
+   "date": "2026-11-29",
+   "lien": "https://atlasinfo.fr/le-missile-anthem-teste-a-tan-tan-avec-les-forces-armees-royales",
+   "chapeau": "Le missile Anthem testé à Tan-Tan avec les Forces armées royales Atlasinfo",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-151b2e044d09",
+   "titre": "4 865 € par foyer : le coût énorme de la guerre de l'UE en Ukraine, la paix enjeu budgétaire de la présidentielle 2027 ! [Partie 1/2] -",
+   "source": "- INITIATIVE COMMUNISTE",
+   "site": "https://initiative-communiste.fr",
+   "date": "2026-11-29",
+   "lien": "https://initiative-communiste.fr/articles/europe-capital/6-900-e-par-foyer-le-cout-enorme-de-la-guerre-de-lue-en-ukraine-la-paix-enjeu-budgetaire-de-la-presidentielle-2027-partie-1-2/",
+   "chapeau": "4 865 € par foyer : le coût énorme de la guerre de l'UE en Ukraine, la paix enjeu budgétaire de la présidentielle 2027 ! [Partie 1/2] - INITIATIVE COMMUNISTE",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-e56b19a8d284",
+   "titre": "La Direction générale de l’armement envisage d’utiliser des robots humanoïdes pour assurer la maintenance à bord des sous-marins",
+   "source": "Zone Militaire",
+   "site": "https://www.opex360.com",
+   "date": "2026-11-29",
+   "lien": "https://www.opex360.com/2026/11/29/la-direction-generale-de-larmement-envisage-dutiliser-des-robots-humanoides-pour-assurer-la-maintenance-a-bord-des-sous-marins/",
+   "chapeau": "La Direction générale de l’armement envisage d’utiliser des robots humanoïdes pour assurer la maintenance à bord des sous-marins Zone Militaire",
+   "volet": "Presse",
+   "requetes": [
+    "DGA direction générale armement"
+   ]
+  },
+  {
+   "id": "ACT-d028f64885ab",
+   "titre": "Gobi Zephyr : vitesse de 350 km / h, poids plume de 2 kilos... Tout savoir sur ces drones français conçus pour chasser les drones ennemis",
+   "source": "CNews",
+   "site": "https://www.cnews.fr",
+   "date": "2026-11-29",
+   "lien": "https://www.cnews.fr/france/2026-11-29/gobi-zephyr-vitesse-de-350-km-h-poids-plume-de-2-kilos-tout-savoir-sur-ces-drones",
+   "chapeau": "Gobi Zephyr : vitesse de 350 km / h, poids plume de 2 kilos... Tout savoir sur ces drones français conçus pour chasser les drones ennemis CNews",
+   "volet": "Presse",
+   "requetes": [
+    "DGA direction générale armement"
+   ]
+  },
+  {
+   "id": "ACT-1326abac6266",
+   "titre": "DÉCRYPTAGE. Les futurs patrouilleurs hauturiers de la Marine nationale, presque des corvettes",
+   "source": "Le marin",
+   "site": "https://lemarin.ouest-france.fr",
+   "date": "2026-11-29",
+   "lien": "https://lemarin.ouest-france.fr/defense/les-futurs-patrouilleurs-hauturiers-de-la-marine-nationale-presque-des-corvettes-6fc37f80-ea76-11f1-bb2d-c71dc7920c2a",
+   "chapeau": "DÉCRYPTAGE. Les futurs patrouilleurs hauturiers de la Marine nationale, presque des corvettes Le marin",
+   "volet": "Presse",
+   "requetes": [
+    "DGA direction générale armement"
+   ]
+  },
+  {
+   "id": "ACT-5fcc62cb4d6f",
+   "titre": "Robots humanoïdes : la DGA française ne voit pas d'utilité dans l'armée à part la maintenance des sous-marins",
+   "source": "La Nouvelle Tribune",
+   "site": "https://lanouvelletribune.info",
+   "date": "2026-11-29",
+   "lien": "https://lanouvelletribune.info/2026/11/robots-humanoides-la-dga-francaise-ne-voit-pas-dutilite-dans-larmee-a-part-la-maintenance-des-sous-marins/",
+   "chapeau": "Robots humanoïdes : la DGA française ne voit pas d'utilité dans l'armée à part la maintenance des sous-marins La Nouvelle Tribune",
+   "volet": "Presse",
+   "requetes": [
+    "DGA direction générale armement"
+   ]
+  },
+  {
+   "id": "ACT-db40f2d2acfa",
+   "titre": "Israël Signe Un Important Contrat D’armement En Argentine",
+   "source": "i24NEWS",
+   "site": "https://www.i24news.tv",
+   "date": "2026-11-29",
+   "lien": "https://www.i24news.tv/fr/actu/international/artc-israel-signe-un-important-contrat-d-armement-en-argentine",
+   "chapeau": "Israël Signe Un Important Contrat D’armement En Argentine i24NEWS",
+   "volet": "Presse",
+   "requetes": [
+    "matériels défense programme armement France"
+   ]
+  },
+  {
+   "id": "ACT-e809381ef390",
+   "titre": "Abrams M1E3 : pourquoi l’armée américaine a choisi de repenser son char plutôt que de poursuivre sa modernisation",
+   "source": "Lavoixdefrance.fr",
+   "site": "https://www.lavoixdefrance.fr",
+   "date": "2026-11-29",
+   "lien": "https://www.lavoixdefrance.fr/abrams-m1e3-pourquoi-larmee-americaine-a-choisi-de-repenser-son-char-plutot-que-de-poursuivre-sa-modernisation-21484/",
+   "chapeau": "Abrams M1E3 : pourquoi l’armée américaine a choisi de repenser son char plutôt que de poursuivre sa modernisation Lavoixdefrance.fr",
+   "volet": "Presse",
+   "requetes": [
+    "matériels défense programme armement France"
+   ]
+  },
+  {
+   "id": "ACT-d3700b3384a5",
+   "titre": "Le renforcement d’une base industrielle de technologie de défense européenne : l’angle mort des structures de financement",
+   "source": "The Conversation",
+   "site": "https://theconversation.com",
+   "date": "2026-11-28",
+   "lien": "https://theconversation.com/le-renforcement-dune-base-industrielle-de-technologie-de-defense-europeenne-langle-mort-des-structures-de-financement-294200",
+   "chapeau": "Le renforcement d’une base industrielle de technologie de défense européenne : l’angle mort des structures de financement The Conversation",
    "volet": "Presse",
    "requetes": [
     "BITD base industrielle technologique de défense",
+    "BITDE base industrielle technologique de défense européenne",
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-957796acf279",
-   "titre": "L’Europe appelée à être plus offensive pour la défense de son industrie maritime",
-   "source": "Le marin",
-   "site": "https://lemarin.ouest-france.fr",
-   "date": "2026-11-24",
-   "lien": "https://lemarin.ouest-france.fr/industries-navales/leurope-appelee-a-etre-plus-offensive-pour-la-defense-de-son-industrie-maritime-75b3b16a-e7f8-11f1-9b33-2f81462d3339",
-   "chapeau": "L’Europe appelée à être plus offensive pour la défense de son industrie maritime Le marin",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-208e7874a3b5",
-   "titre": "Arthur D. Little s’entoure de quatre anciens généraux pour muscler son expertise défense",
-   "source": "Consultor",
-   "site": "https://www.consultor.fr",
-   "date": "2026-11-24",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb2diUTV1eGpLNlZpVmVJeV9GanlkeUlXZUlGcWwzX0ZEYUdPREtsZjJoV3dRRUtnOWVXZkxXd18zUzV0bW92eFgtSjlOREF3bzc3WlZkZFROXy1ubXpzd0pEcU4yZmFzLTR0dWI2d3FvNTR1aE83MW1uX2J6NGhXNURqZUJicDhFVmt1UGJBRUVYT1RSZXVob29sOXdEVjUzMExLYk51dV9CRi13REFZbEpaUDRfLXBIMnNZeA?oc=5",
-   "chapeau": "Arthur D. Little s’entoure de quatre anciens généraux pour muscler son expertise défense Consultor",
+   "id": "ACT-b4055cd78b48",
+   "titre": "Catherine Vautrin, ministre française des Armées: «La France est une alliée fiable: l’environnement dans lequel nous évoluons impose de dépasser les échéances politiques immédiates",
+   "source": "Le Temps",
+   "site": "https://www.letemps.ch",
+   "date": "2026-11-28",
+   "lien": "https://www.letemps.ch/monde/france/catherine-vautrin-ministre-francaise-des-armees-la-france-est-une-alliee-fiable-l-environnement-strategique-dans-lequel-nous-evoluons-nous-impose-de-depasser-les-echeances-politiques-immediates",
+   "chapeau": "Catherine Vautrin, ministre française des Armées: «La France est une alliée fiable: l’environnement dans lequel nous évoluons impose de dépasser les échéances politiques immédiates Le Temps",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-308a36600d4c",
-   "titre": "Ouvrant les fonds de défense à tous les pays tiers, le mandat du PE sur le Fonds européen pour la compétitivité est confirmé",
-   "source": "Agence Europe",
-   "site": "https://agenceurope.eu",
-   "date": "2026-11-24",
-   "lien": "https://agenceurope.eu/index.php/fr/bulletin/article/13990/8",
-   "chapeau": "Ouvrant les fonds de défense à tous les pays tiers, le mandat du PE sur le Fonds européen pour la compétitivité est confirmé Agence Europe",
+   "id": "ACT-1c790460e87f",
+   "titre": "Stocks français de terres rares : \"Cette résilience est nécessaire et elle a un coût\"",
+   "source": "Yahoo Finance France",
+   "site": "https://fr.finance.yahoo.com",
+   "date": "2026-11-28",
+   "lien": "https://fr.finance.yahoo.com/actualites/stocks-fran%C3%A7ais-terres-rares-r%C3%A9silience-080234574.html",
+   "chapeau": "Stocks français de terres rares : \"Cette résilience est nécessaire et elle a un coût\" Yahoo Finance France",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-2b47e8bbdcc8",
-   "titre": "« Les terres rares sont devenues une arme économique » : la France se dote de stocks stratégiques pour contrer le chantage chinois et sécuriser son industrie.",
-   "source": "La Tribune",
-   "site": "https://www.latribune.fr",
-   "date": "2026-11-24",
-   "lien": "https://www.latribune.fr/article/entreprises-finance/industrie/5729519376206814/terres-rares-pourquoi-la-france-va-se-doter-de-stocks-strategiques-et-de-garanties-de-prix",
-   "chapeau": "« Les terres rares sont devenues une arme économique » : la France se dote de stocks stratégiques pour contrer le chantage chinois et sécuriser son industrie. La Tribune",
+   "id": "ACT-eb315da03ec1",
+   "titre": "La France fait fabriquer en usine les cages anti-drones de ses chars Leclerc, l’Allemagne laisse ses soldats découper les leurs à la meuleuse pour ses Leopard 2",
+   "source": "Forum Militaire",
+   "site": "https://www.forum-militaire.fr",
+   "date": "2026-11-28",
+   "lien": "https://www.forum-militaire.fr/la-france-fait-fabriquer-en-usine-les-cages-anti-drones-de-ses-chars-leclerc-lallemagne-laisse-ses-soldats-decouper-les-leurs-a-la-meuleuse-pour-ses-leopard-2/",
+   "chapeau": "La France fait fabriquer en usine les cages anti-drones de ses chars Leclerc, l’Allemagne laisse ses soldats découper les leurs à la meuleuse pour ses Leopard 2 Forum Militaire",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-079da33c4078",
-   "titre": "«On n’est pas du tout dans une réindustrialisation» en France, estime Anthony Morlet-Lavidalie",
-   "source": "Europe 1",
-   "site": "https://www.europe1.fr",
-   "date": "2026-11-24",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2R6a1FFcXhFREt1c2NBLVJmVC1kVFdleGtBaE5VRzAtNG1tSlo0TV9TdXc4Tk5YeFF6VTRaQV8tcXNUUEgya1lJanYzOGRERkpaOFhIenVUR0ZFSl9RT3VXNlh3VWNUQmJmX0hiMjVyNTBzem5iejA0TnlUZG9ZYVR2QXdmQ28xcHJNZm1adzI0V19Ib1F4NmtvbzdYMXV5bzVoaWppZ2Z3MmZjb21yNVhiWklYd3QxZlozQTkwNTFKQlJwc3NETTd30gHPAUFVX3lxTE5tbmhBd0tMcFFwQUx1dlNlcUJwbVdoMGhRbldZX1NfTlB3TFVTSnRuazlzdWNDUEF3YURvWnRvQ2xCVlEzckJvUm14cVVyd3E3N3gtNUo5SE9JRzE1a2trZHh1RXZnT2xiNER4b1FLcDZ0bnRhdDIySmR1Y3NkYU1WaWw1Wlg3TVhBanVMMjdpUVFwb0M3cUY2TC1STXlISkV1by1zT0QxcTNyM2s3UFRrTHUteUVraG9sUTFya1plVjRyWDdrczM2LTIwLWlaWQ?oc=5",
-   "chapeau": "«On n’est pas du tout dans une réindustrialisation» en France, estime Anthony Morlet-Lavidalie Europe 1",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-503a01554533",
-   "titre": "Pourquoi BMW s’allie à un géant de l’armement pour réduire sa dépendance à la Chine",
-   "source": "L'Automobile Magazine",
-   "site": "https://www.automobile-magazine.fr",
-   "date": "2026-11-24",
-   "lien": "https://www.automobile-magazine.fr/toute-l-actualite/article/53961-pourquoi-bmw-s-allie-a-un-geant-de-l-armement-pour-reduire-sa-dependance-a-la-chine",
-   "chapeau": "Pourquoi BMW s’allie à un géant de l’armement pour réduire sa dépendance à la Chine L'Automobile Magazine",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-d316c5fd0c98",
-   "titre": "Matériaux critiques : la France veut desserrer le nœud coulant chinois en constituant des stocks",
-   "source": "l'Opinion",
-   "site": "https://www.lopinion.fr",
-   "date": "2026-11-24",
-   "lien": "https://www.lopinion.fr/economie/materiaux-critiques-la-france-veut-desserrer-le-n%C5%93ud-coulant-chinois-en-constituant-des-stocks",
-   "chapeau": "Matériaux critiques : la France veut desserrer le nœud coulant chinois en constituant des stocks l'Opinion",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-83ccb9b90017",
-   "titre": "Vague de grèves dans toute l’Europe : préparez une grève générale européenne !",
-   "source": "World Socialist Web Site",
-   "site": "https://www.wsws.org",
-   "date": "2026-11-24",
-   "lien": "https://www.wsws.org/fr/articles/2026/11/24/pers-n24.html",
-   "chapeau": "Vague de grèves dans toute l’Europe : préparez une grève générale européenne ! World Socialist Web Site",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-72acce3dcc95",
-   "titre": "Airbus : entre innovations, enjeux industriels et ambitions stratégiques",
-   "source": "Europe Infos",
-   "site": "https://www.europe-infos.fr",
-   "date": "2026-11-24",
-   "lien": "https://www.europe-infos.fr/actualites/12241/airbus-entre-innovations-enjeux-industriels-et-ambitions-strategiques/",
-   "chapeau": "Airbus : entre innovations, enjeux industriels et ambitions stratégiques Europe Infos",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-565395288fdb",
-   "titre": "Murtra se rend à Toulouse à la plénière d’automne de l’ERT aux côtés des grands dirigeants industriels européens",
-   "source": "Demócrata",
-   "site": "https://www.democrata.es",
-   "date": "2026-11-24",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRGlEaE9ZUjlXN2dXUVJTVWMzSnp1enVVTzhuVXE0eTJYNDhVaWhoLXhRVkxMWjJKZERyRTlLRzJmVWVFUGpxV0tzSk1FZHFDNy15MTVXX3UzdGVUbXVUOXJpRmJOdVN5Sk5BVjhGaVJjaVVUNWZTNkcxd2VlcHh2RzFvUlBRVndvaUNBZ3VjMjJmZ2owczhXSDd2eEp2dTRqeGw2RjlwOEJxWUhjalYwY2djd0RSTjRRUklkYndqMElLR2ZlUXNKU3dyZ3BZaDVSd0U3SkdUeTc2d0xjUnk2c00yUWLSAeoBQVVfeXFMT2FoeXZIVkF0S0FmbzR1QmVaZmk0cjJmS2lrbmJtdmdRb1REc0lXU1ViYWtyaXNFc0FDN3Y0VkVtRGwxX0JkUlo1QlZEWTUzbzN6dmI0Zkg1bWFmZDllTE1qNm9iOFh1eHU3UzVVZ3VMVy1zRjJHSm9WVlhQTnNfUGNTVk9McDBxZERydU5OTnQxX19fR2ROTDdCLUJSYVJDYXAtcFV1aTJKMWtuSzRvY2VGdUtTdGxXaldobUJXeENNb293VmxCX19NQWdESWxnbE84WklJUTRvYXBtcUVYeWZER1Q5UHhnVzVR?oc=5",
-   "chapeau": "Murtra se rend à Toulouse à la plénière d’automne de l’ERT aux côtés des grands dirigeants industriels européens Demócrata",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-9cd5082a561c",
-   "titre": "Minerais critiques : la riposte française à l’emprise chinoise",
-   "source": "Armees.com",
-   "site": "https://armees.com",
-   "date": "2026-11-24",
-   "lien": "https://armees.com/minerais-critiques-france-2027-emmanuel-macron-pilotee-strategiques-stocks/",
-   "chapeau": "Minerais critiques : la riposte française à l’emprise chinoise Armees.com",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-713910eac519",
-   "titre": "La Section technique de l’armée de Terre évalue de nouveaux équipements de protection contre les menaces NRBC",
-   "source": "Zone Militaire",
-   "site": "https://www.opex360.com",
-   "date": "2026-11-24",
-   "lien": "https://www.opex360.com/2026/11/24/la-section-technique-de-larmee-de-terre-evalue-de-nouveaux-equipements-de-protection-contre-les-menaces-nrbc/",
-   "chapeau": "La Section technique de l’armée de Terre évalue de nouveaux équipements de protection contre les menaces NRBC Zone Militaire",
-   "volet": "Presse",
-   "requetes": [
-    "matériels défense programme armement France"
-   ]
-  },
-  {
-   "id": "ACT-971d08ffaa13",
-   "titre": "POINT DE VUE-De la puissance motrice à la puissance de feu, le Japon entraîne les équipementiers automobiles d",
-   "source": "Boursorama",
-   "site": "https://www.boursorama.com",
-   "date": "2026-11-24",
-   "lien": "https://www.boursorama.com/bourse/actualites-amp/point-de-vue-de-la-puissance-motrice-a-la-puissance-de-feu-le-japon-entraine-les-equipementiers-automobiles-dans-un-vaste-programme-de-rearmement-d652b40b61574eb30a384514835a3d6f",
-   "chapeau": "POINT DE VUE-De la puissance motrice à la puissance de feu, le Japon entraîne les équipementiers automobiles d Boursorama",
-   "volet": "Presse",
-   "requetes": [
-    "matériels défense programme armement France"
-   ]
-  },
-  {
-   "id": "ACT-aea5820b70e8",
-   "titre": "European Cyber Week 2026 : le COMCYBER appelle à renforcer la puissance d'action collective face aux cybermenaces",
+   "id": "ACT-167f20f6714c",
+   "titre": "Résultats de votre recherche sur \"infanterie\" (page 1/1)",
    "source": "Ministère des Armées",
    "site": "https://www.defense.gouv.fr",
-   "date": "2026-11-24",
-   "lien": "https://www.defense.gouv.fr/comcyber/actualites/european-cyber-week-2026-comcyber-appelle-renforcer-puissance-daction-collective-face-aux",
-   "chapeau": "European Cyber Week 2026 : le COMCYBER appelle à renforcer la puissance d'action collective face aux cybermenaces Ministère des Armées",
+   "date": "2026-11-28",
+   "lien": "https://www.defense.gouv.fr/recherche?f%5B0%5D=organisme%3ASparteX&search_api_fulltext=infanterie",
+   "chapeau": "Résultats de votre recherche sur \"infanterie\" (page 1/1) Ministère des Armées",
    "volet": "Ministère des Armées / DGA",
    "requetes": [
     "site:defense.gouv.fr DGA"
    ]
   },
   {
-   "id": "ACT-a29954d24a02",
-   "titre": "European Defence Matters",
-   "source": "European Defence Agency",
-   "site": "https://eda.europa.eu",
-   "date": "2026-11-24",
-   "lien": "https://eda.europa.eu/ScriptResource.axd?d=tnjsL9H2V4vjJ0zJ3LkOxd_AqrXsDs-zHgfXOfpSlXS0nrBQ_3adugt0EZnjvrukf4p7r9Ik-N8A68c-GNkdaq6BOfsNHlYV4o6JQN9vh_41",
-   "chapeau": "European Defence Matters European Defence Agency",
-   "volet": "Agence européenne de défense",
-   "requetes": [
-    "site:eda.europa.eu"
-   ]
-  },
-  {
-   "id": "ACT-b2bc097e31f1",
-   "titre": "Arnaud Marthey désigné rapporteur d’une mission sénatoriale sur les PME et la défense",
-   "source": "maCommune.info",
-   "site": "https://www.macommune.info",
-   "date": "2026-11-23",
-   "lien": "https://www.macommune.info/arnaud-marthey-designe-rapporteur-dune-mission-senatoriale-sur-les-pme-et-la-defense/",
-   "chapeau": "Arnaud Marthey désigné rapporteur d’une mission sénatoriale sur les PME et la défense maCommune.info",
+   "id": "ACT-69407e4153a4",
+   "titre": "Thales s'offre la pépite Lumibird, leader européen des technologies laser",
+   "source": "La Tribune",
+   "site": "https://www.latribune.fr",
+   "date": "2026-11-27",
+   "lien": "https://www.latribune.fr/article/defense-aerospatiale/defense/191609233376614/thales-soffre-la-pepite-lumibird-leader-europeen-des-technologies-laser",
+   "chapeau": "Thales s'offre la pépite Lumibird, leader européen des technologies laser La Tribune",
    "volet": "Presse",
    "requetes": [
     "BITD base industrielle technologique de défense"
    ]
   },
   {
-   "id": "ACT-9cf3b2dda876",
-   "titre": "Face aux bouleversements géopolitiques, l’Europe doit renforcer sa défense et son autonomie",
-   "source": "RCF",
-   "site": "https://www.rcf.fr",
-   "date": "2026-11-23",
-   "lien": "https://www.rcf.fr/articles/economie-et-societe/face-aux-bouleversements-geopolitiques-leurope-doit-renforcer-sa",
-   "chapeau": "Face aux bouleversements géopolitiques, l’Europe doit renforcer sa défense et son autonomie RCF",
+   "id": "ACT-3d41f8838b25",
+   "titre": "« La Défense est un secteur très rentable » : Invest in Toulon rapproche investisseurs et startups innovantes - Nice-Matin",
+   "source": "Nice-Matin",
+   "site": "https://www.nicematin.com",
+   "date": "2026-11-27",
+   "lien": "https://www.nicematin.com/economie/la-defense-est-un-secteur-tres-rentable-invest-in-toulon-rapproche-investisseurs-et-startups-innovantes-10769338",
+   "chapeau": "« La Défense est un secteur très rentable » : Invest in Toulon rapproche investisseurs et startups innovantes Nice-Matin",
+   "volet": "Presse",
+   "requetes": [
+    "BITD base industrielle technologique de défense"
+   ]
+  },
+  {
+   "id": "ACT-537b853ff4d3",
+   "titre": "La France veut que l'argent européen finance des armes européennes, l'Allemagne veut pouvoir acheter américain: Paris et Berlin se déchirent encore (après le fiasco du Scaf)",
+   "source": "BFM",
+   "site": "https://www.bfmtv.com",
+   "date": "2026-11-27",
+   "lien": "https://www.bfmtv.com/economie/entreprises/defense/la-france-veut-que-l-argent-europeen-finance-des-armes-europeennes-l-allemagne-veut-pouvoir-acheter-americain-paris-et-berlin-se-dechirent-encore-apres-le-fiasco-du-scaf_AN-202611270152.html",
+   "chapeau": "La France veut que l'argent européen finance des armes européennes, l'Allemagne veut pouvoir acheter américain: Paris et Berlin se déchirent encore (après le fiasco du Scaf) BFM",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-0b2499bce4bc",
-   "titre": "\"La France est confrontée à de forts vents de face\" : malgré les alertes, ces patrons qui investissent des millions pour l'usine France.",
-   "source": "La Tribune",
-   "site": "https://www.latribune.fr",
-   "date": "2026-11-23",
-   "lien": "https://www.latribune.fr/article/entreprises-finance/industrie/1880040158449/souverainete-industrielle-ces-patrons-dusine-qui-misent-encore-sur-le-made-in-france",
-   "chapeau": "\"La France est confrontée à de forts vents de face\" : malgré les alertes, ces patrons qui investissent des millions pour l'usine France. La Tribune",
+   "id": "ACT-7d428a56c954",
+   "titre": "La Suisse veut exporter plus d’armes même si elle est neutre",
+   "source": "TRT Français",
+   "site": "https://www.trtfrancais.com",
+   "date": "2026-11-27",
+   "lien": "https://www.trtfrancais.com/article/798d1152a48c",
+   "chapeau": "La Suisse veut exporter plus d’armes même si elle est neutre TRT Français",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-a9b15697573e",
-   "titre": "Terres rares : Emmanuel Macron annonce que la France va se doter de \"stocks stratégiques\"",
-   "source": "France 24",
-   "site": "https://www.france24.com",
-   "date": "2026-11-23",
-   "lien": "https://www.france24.com/fr/france/20261123-terres-rares-macron-annonce-france-doter-stocks-strat%C3%A9giques",
-   "chapeau": "Terres rares : Emmanuel Macron annonce que la France va se doter de \"stocks stratégiques\" France 24",
+   "id": "ACT-7d7621a3b4b7",
+   "titre": "En Suisse, une industrie du drone de défense bridée par la neutralité",
+   "source": "Le Monde.fr",
+   "site": "https://www.lemonde.fr",
+   "date": "2026-11-27",
+   "lien": "https://www.lemonde.fr/economie/article/2026/11/27/en-suisse-une-industrie-du-drone-de-defense-bridee-par-la-neutralite_6815811_3234.html",
+   "chapeau": "En Suisse, une industrie du drone de défense bridée par la neutralité Le Monde.fr",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-33e6c8c0d041",
-   "titre": "La France va se doter de \"stocks stratégiques\" de terres rares et \"métaux prioritaires\", annonce l'Elysée",
-   "source": "franceinfo",
-   "site": "https://www.franceinfo.fr",
-   "date": "2026-11-23",
-   "lien": "https://www.franceinfo.fr/economie/industrie/la-france-va-se-doter-de-stocks-strategiques-de-terres-rares-et-metaux-prioritaires-annonce-l-elysee_8296749.html",
-   "chapeau": "La France va se doter de \"stocks stratégiques\" de terres rares et \"métaux prioritaires\", annonce l'Elysée franceinfo",
+   "id": "ACT-7346c188ab2b",
+   "titre": "Thales confirme son statut de nouvel ogre de l’industrie française de défense en rachetant Lumibird",
+   "source": "Le Monde.fr",
+   "site": "https://www.lemonde.fr",
+   "date": "2026-11-27",
+   "lien": "https://www.lemonde.fr/economie/article/2026/11/27/thales-confirme-son-statut-de-nouvel-ogre-de-l-industrie-francaise-de-defense-en-rachetant-lumibird_6815892_3234.html",
+   "chapeau": "Thales confirme son statut de nouvel ogre de l’industrie française de défense en rachetant Lumibird Le Monde.fr",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-08a7387b54e4",
-   "titre": "Le comité d’entreprise allemand d’Airbus exige le lancement immédiat d’un projet d’avion de combat de 6e génération",
-   "source": "Zone Militaire",
-   "site": "https://www.opex360.com",
-   "date": "2026-11-23",
-   "lien": "https://www.opex360.com/2026/11/23/le-comite-dentreprise-allemand-dairbus-exige-le-lancement-immediat-dun-projet-davion-de-combat-de-6e-generation/",
-   "chapeau": "Le comité d’entreprise allemand d’Airbus exige le lancement immédiat d’un projet d’avion de combat de 6e génération Zone Militaire",
+   "id": "ACT-e1f39aaf0665",
+   "titre": "Maroc: deux conventions-cadres signées pour développer l’industrie de défense du pays",
+   "source": "RFI",
+   "site": "https://www.rfi.fr",
+   "date": "2026-11-27",
+   "lien": "https://www.rfi.fr/fr/afrique/20261127-maroc-deux-conventions-cadres-sign%C3%A9es-pour-d%C3%A9velopper-l-industrie-de-d%C3%A9fense-du-pays",
+   "chapeau": "Maroc: deux conventions-cadres signées pour développer l’industrie de défense du pays RFI",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-60018668d3f3",
-   "titre": "Industrie : la France va se doter de « stocks stratégiques » de minerais critiques dès 2027",
-   "source": "Sud Ouest",
-   "site": "https://www.sudouest.fr",
-   "date": "2026-11-23",
-   "lien": "https://www.sudouest.fr/france/industrie-la-france-va-se-doter-de-stocks-strategiques-de-minerais-critiques-31630520.php",
-   "chapeau": "Industrie : la France va se doter de « stocks stratégiques » de minerais critiques dès 2027 Sud Ouest",
+   "id": "ACT-89a3d9ae7797",
+   "titre": "Le Royaume-Uni s'aligne sur l'Europe face à la menace russe et actualise le recensement des 100 000 anciens militaires d'ici 2030",
+   "source": "Atalayar",
+   "site": "https://www.atalayar.com",
+   "date": "2026-11-27",
+   "lien": "https://www.atalayar.com/fr/politique/royaume-uni-saligne-sur-leurope-face-menace-russe-et-actualise-recensement-des-100-000-anciens-militaires-dici-2030/20261127115814230823.html",
+   "chapeau": "Le Royaume-Uni s'aligne sur l'Europe face à la menace russe et actualise le recensement des 100 000 anciens militaires d'ici 2030 Atalayar",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-d08000e8db40",
-   "titre": "Industrie de défense : ce que l’Europe simplifie dès maintenant, et ce qui attendra 2028",
-   "source": "Armees.com",
-   "site": "https://armees.com",
-   "date": "2026-11-23",
-   "lien": "https://armees.com/industrie-defense-ue-simplification-calendrier-2026-2028/",
-   "chapeau": "Industrie de défense : ce que l’Europe simplifie dès maintenant, et ce qui attendra 2028 Armees.com",
+   "id": "ACT-fb4cd836f40c",
+   "titre": "«Former un leader européen de la photonique» : Thales veut prendre le contrôle de la pépite bretonne des lasers civils et militaires Lumibird",
+   "source": "L'Usine Nouvelle",
+   "site": "https://www.usinenouvelle.com",
+   "date": "2026-11-27",
+   "lien": "https://www.usinenouvelle.com/aero-spatial/thales/former-un-leader-europeen-de-la-photonique-thales-veut-prendre-le-controle-de-la-pepite-bretonne-des-lasers-civils-et-militaires-lumibird.25OUEFETPVGU3PYLAHKK65CFEQ.html",
+   "chapeau": "«Former un leader européen de la photonique» : Thales veut prendre le contrôle de la pépite bretonne des lasers civils et militaires Lumibird L'Usine Nouvelle",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-2c1836d1e596",
-   "titre": "L’offensive aéronautique de Washington contre la Chine",
-   "source": "AeroMorning.com",
-   "site": "https://aeromorning.com",
-   "date": "2026-11-23",
-   "lien": "https://aeromorning.com/loffensive-aeronautique-de-washington-contre-la-chine/",
-   "chapeau": "L’offensive aéronautique de Washington contre la Chine AeroMorning.com",
-   "volet": "Presse",
-   "requetes": [
-    "KNDS Thales Airbus Defence Safran Dassault Naval Group"
-   ]
-  },
-  {
-   "id": "ACT-c2565ab5a3a4",
-   "titre": "Budget européen : Costa propose 34,5 milliards de moins pour la sécurité, la défense et l’espace",
-   "source": "Armees.com",
-   "site": "https://armees.com",
-   "date": "2026-11-22",
-   "lien": "https://armees.com/budget-ue-2028-2034-costa-securite-defense-espace-22-novembre-2026-0833/",
-   "chapeau": "Budget européen : Costa propose 34,5 milliards de moins pour la sécurité, la défense et l’espace Armees.com",
+   "id": "ACT-0750a8565a6a",
+   "titre": "Sabotages, ingérences, déstabilisation : comment la Russie mène sa guerre de l’ombre en Europe et cible la France",
+   "source": "ladepeche.fr",
+   "site": "https://www.ladepeche.fr",
+   "date": "2026-11-27",
+   "lien": "https://www.ladepeche.fr/2026/11/27/sabotages-ingerences-destabilisation-comment-la-russie-mene-sa-guerre-de-lombre-en-europe-et-cible-la-france-13674996.php",
+   "chapeau": "Sabotages, ingérences, déstabilisation : comment la Russie mène sa guerre de l’ombre en Europe et cible la France ladepeche.fr",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-33485604fa64",
-   "titre": "MBDA : Exocet, MdCN Mk2, Aster, HYDIS, la DGA commande",
-   "source": "Revue économique de France",
-   "site": "https://refrance.fr",
-   "date": "2026-11-22",
-   "lien": "https://refrance.fr/mbda-missiles-dga-exocet-mdcn-aster-hydis/",
-   "chapeau": "MBDA : Exocet, MdCN Mk2, Aster, HYDIS, la DGA commande Revue économique de France",
-   "volet": "Presse",
-   "requetes": [
-    "DGA direction générale armement"
-   ]
-  },
-  {
-   "id": "ACT-d3d903a9f050",
-   "titre": "Natacha Polony présidentielle 2027 : programme, sondages et actualité",
-   "source": "L'Hémicycle",
-   "site": "https://lhemicycle.com",
-   "date": "2026-11-21",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BMEdwWm1CRDZxdURZX3kwTllLdHBEWnVabFQ5NU85a0dFTjBZUWRtM0Y3YjZpNkhwQVc5Tm02VmJzNjlhY1dfOXY3TmxNWXA1RkxMZUlCaTBkbTA?oc=5",
-   "chapeau": "Natacha Polony présidentielle 2027 : programme, sondages et actualité L'Hémicycle",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-f662d790dee3",
-   "titre": "Nicolas Dupont-Aignan présidentielle 2027 : programme, sondages et actualité",
-   "source": "L'Hémicycle",
-   "site": "https://lhemicycle.com",
-   "date": "2026-11-21",
-   "lien": "https://lhemicycle.com/candidat/nicolas-dupont-aignan/",
-   "chapeau": "Nicolas Dupont-Aignan présidentielle 2027 : programme, sondages et actualité L'Hémicycle",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-e583076e8b52",
-   "titre": "La France et le Royaume-Uni préparent une «feuille de route» pour développer le successeur du missile air-air METEOR",
-   "source": "Zone Militaire",
-   "site": "https://www.opex360.com",
-   "date": "2026-11-21",
-   "lien": "https://www.opex360.com/2026/11/21/la-france-et-le-royaume-uni-preparent-une-feuille-de-route-pour-developper-le-successeur-du-missile-air-air-meteor/",
-   "chapeau": "La France et le Royaume-Uni préparent une «feuille de route» pour développer le successeur du missile air-air METEOR Zone Militaire",
-   "volet": "Presse",
-   "requetes": [
-    "matériels défense programme armement France"
-   ]
-  },
-  {
-   "id": "ACT-d6ac40f7efda",
-   "titre": "La Finlande achète des explosifs pour 462 millions d'euros",
-   "source": "Nordic Defence Sector",
-   "site": "https://nordicdefencesector.com",
-   "date": "2026-11-20",
-   "lien": "https://nordicdefencesector.com/fr/article/finland-buys-explosives-for-462-million-euros",
-   "chapeau": "La Finlande achète des explosifs pour 462 millions d'euros Nordic Defence Sector",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-18183a733c74",
-   "titre": "La caisse de ce char européen a été dessinée pour l'armée indonésienne et testée chez elle, avant de recevoir un canon italien de 120 mm",
+   "id": "ACT-865660bb6cff",
+   "titre": "Les États-Unis ont enfin un missile hypersonique prêt au combat, mais ont renoncé à l’envoyer en Allemagne, et la France n’en est qu’aux essais : le Dark Eagle",
    "source": "Forum Militaire",
    "site": "https://www.forum-militaire.fr",
-   "date": "2026-11-20",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUTlsdXV5RExBcXhselFVTFBYLWZrZlBRRXhWdW1iMWVuRDg3ODJtT2hPRnc0b0hyU281eWZhcjg0TFl6alhSdC05ZXZ2cXR1SHQ3ZU5LREo3OFhvN0NEdW5xel9zZ2ZsZ0ZLUHEwck1SRGM0aldoTVVnd3BoZ0ZXZGpMdGtaNHg3VFF5WWJkejBEUWduSEFUY1hWQk43R3FIOFZZS0JVRUYwdUY5WG5HTTM5TXN5U3J6SHhabGNWcU9EdlIxQ0MxRUlQQVpSN2ZVOXRWNGh0cTV5NGdXYmMxQzFJLWZLNlpsQWlzbFBwc1BsZldJYmpmeVJn?oc=5",
-   "chapeau": "La caisse de ce char européen a été dessinée pour l'armée indonésienne et testée chez elle, avant de recevoir un canon italien de 120 mm Forum Militaire",
+   "date": "2026-11-27",
+   "lien": "https://www.forum-militaire.fr/les-etats-unis-ont-enfin-un-missile-hypersonique-pret-au-combat-mais-ont-renonce-a-lenvoyer-en-allemagne-et-la-france-nen-est-quaux-essais-le-dark-eagle/",
+   "chapeau": "Les États-Unis ont enfin un missile hypersonique prêt au combat, mais ont renoncé à l’envoyer en Allemagne, et la France n’en est qu’aux essais : le Dark Eagle Forum Militaire",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-747dad4adc10",
-   "titre": "Avec cette fusion franco-norvégienne, l'Europe donne naissance à KDTC, son nouveau champion high-tech des réseaux cryptés haut de gamme",
-   "source": "Media24.fr",
-   "site": "https://media24.fr",
-   "date": "2026-11-20",
-   "lien": "https://media24.fr/2026/11/20/avec-cette-fusion-franco-norvegienne-leurope-donne-naissance-a-kdtc-son-nouveau-champion-high-tech-des-reseaux-cryptes-haut-de-gamme/",
-   "chapeau": "Avec cette fusion franco-norvégienne, l'Europe donne naissance à KDTC, son nouveau champion high-tech des réseaux cryptés haut de gamme Media24.fr",
+   "id": "ACT-820265491021",
+   "titre": "Armement : avec Israël, le Maroc vise le marché européen",
+   "source": "Afrik",
+   "site": "https://www.afrik.com",
+   "date": "2026-11-27",
+   "lien": "https://www.afrik.com/armement-avec-israel-le-maroc-vise-le-marche-europeen",
+   "chapeau": "Armement : avec Israël, le Maroc vise le marché européen Afrik",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-0bd8d8d809ad",
-   "titre": "EUROGUARD : l’Europe finance à hauteur de 65 millions d’euros un prototype naval semi-autonome",
-   "source": "Armees.com",
-   "site": "https://armees.com",
-   "date": "2026-11-20",
-   "lien": "https://armees.com/euroguard-navire-semi-autonome-estonie-financement-europeen-2026/",
-   "chapeau": "EUROGUARD : l’Europe finance à hauteur de 65 millions d’euros un prototype naval semi-autonome Armees.com",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-1e0e15d41b40",
-   "titre": "L'armée française commande 72 000 fusils HK416F de plus, et cette fois avec des silencieux",
-   "source": "Clubic.com",
-   "site": "https://www.clubic.com",
-   "date": "2026-11-20",
-   "lien": "https://www.clubic.com/actualite-640183-l-armee-francaise-commande-72-000-fusils-hk416f-de-plus-et-cette-fois-avec-des-silencieux.html",
-   "chapeau": "L'armée française commande 72 000 fusils HK416F de plus, et cette fois avec des silencieux Clubic.com",
+   "id": "ACT-b209934a3ad6",
+   "titre": "Le ministère des armées intègre un volet «lutte antidrone» au pacte «drones aériens de défense» de la DGA",
+   "source": "Zone Militaire",
+   "site": "https://www.opex360.com",
+   "date": "2026-11-27",
+   "lien": "https://www.opex360.com/2026/11/27/le-ministere-des-armees-integre-un-volet-lutte-antidrone-au-pacte-drones-aeriens-de-defense-de-la-dga/",
+   "chapeau": "Le ministère des armées intègre un volet «lutte antidrone» au pacte «drones aériens de défense» de la DGA Zone Militaire",
    "volet": "Presse",
    "requetes": [
     "DGA direction générale armement"
    ]
   },
   {
-   "id": "ACT-63aad102ec75",
-   "titre": "Occar : 25 ans de coopération, 28 programmes et le SAMP/T NG en vedette",
-   "source": "Revue économique de France",
-   "site": "https://refrance.fr",
-   "date": "2026-11-20",
-   "lien": "https://refrance.fr/occar-25-ans-de-cooperation-28-programmes-et-le-samp-t-ng-en-vedette/",
-   "chapeau": "Occar : 25 ans de coopération, 28 programmes et le SAMP/T NG en vedette Revue économique de France",
+   "id": "ACT-c3deeaf4a65c",
+   "titre": "Helma LP (High Energy Laser Multiple Application – Laser Portable)",
+   "source": "Ministère des Armées",
+   "site": "http://www.defense.gouv.fr",
+   "date": "2026-11-27",
+   "lien": "http://www.defense.gouv.fr/en/eurosatory/stand-and-equipment/eurosatory-2026-equipements-exposes/combat-profondeur/helma-lp-high-energy-laser",
+   "chapeau": "Helma LP (High Energy Laser Multiple Application – Laser Portable) Ministère des Armées",
+   "volet": "Ministère des Armées / DGA",
+   "requetes": [
+    "site:defense.gouv.fr DGA"
+   ]
+  },
+  {
+   "id": "ACT-bf91048800e0",
+   "titre": "European Defence Agency - Vacancies",
+   "source": "Vacancies - European Defence Agency",
+   "site": "https://vacancies.eda.europa.eu",
+   "date": "2026-11-27",
+   "lien": "https://vacancies.eda.europa.eu/vacanciesnotice/1155",
+   "chapeau": "European Defence Agency Vacancies - European Defence Agency",
+   "volet": "Agence européenne de défense",
+   "requetes": [
+    "site:eda.europa.eu"
+   ]
+  },
+  {
+   "id": "ACT-764ce864427a",
+   "titre": "BATTLEVERSE's first open cascade call attracts over 400 proposals from across Europe - https://defence-industry-space.ec.europa.eu/",
+   "source": "https://defence-industry-space.ec.europa.eu/",
+   "site": "https://defence-industry-space.ec.europa.eu",
+   "date": "2026-11-27",
+   "lien": "https://defence-industry-space.ec.europa.eu/battleverses-first-open-cascade-call-attracts-over-400-proposals-across-europe-2026-11-27_en",
+   "chapeau": "BATTLEVERSE's first open cascade call attracts over 400 proposals from across Europe https://defence-industry-space.ec.europa.eu/",
+   "volet": "Commission européenne — DG Industrie de défense et espace",
+   "requetes": [
+    "site:defence-industry-space.ec.europa.eu"
+   ]
+  },
+  {
+   "id": "ACT-731a4087e0e4",
+   "titre": "Alain Rousset : « Les PME sous-traitantes de l’ASD ont besoin de visibilité pluriannuelle pour investir »",
+   "source": "Placéco",
+   "site": "https://www.placeco.fr",
+   "date": "2026-11-26",
+   "lien": "https://www.placeco.fr/nouvelle-aquitaine/ecosysteme/article/alain-rousset-les-pme-sous-traitantes-de-lasd-ont-besoin-de-visibilite-pluriannuelle-pour-investir-11351",
+   "chapeau": "Alain Rousset : « Les PME sous-traitantes de l’ASD ont besoin de visibilité pluriannuelle pour investir » Placéco",
+   "volet": "Presse",
+   "requetes": [
+    "BITD base industrielle technologique de défense"
+   ]
+  },
+  {
+   "id": "ACT-12f2054e50b6",
+   "titre": "En Europe, seules la France et la Pologne s’inquiètent du réarmement allemand",
+   "source": "Le Monde.fr",
+   "site": "https://www.lemonde.fr",
+   "date": "2026-11-26",
+   "lien": "https://www.lemonde.fr/international/article/2026/11/26/en-europe-seules-la-france-et-la-pologne-s-inquietent-du-rearmement-allemand_6815598_3210.html",
+   "chapeau": "En Europe, seules la France et la Pologne s’inquiètent du réarmement allemand Le Monde.fr",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-0d4341206a5a",
+   "titre": "Attaques russes en Europe : « Le risque d'un incident meurtrier augmente à mesure que la marge d'erreur se réduit",
+   "source": "Les Echos",
+   "site": "https://www.lesechos.fr",
+   "date": "2026-11-26",
+   "lien": "https://www.lesechos.fr/monde/europe/attaques-russes-en-europe-le-risque-dun-incident-meurtrier-augmente-a-mesure-que-la-marge-derreur-se-reduit-2264852",
+   "chapeau": "Attaques russes en Europe : « Le risque d'un incident meurtrier augmente à mesure que la marge d'erreur se réduit Les Echos",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-047573f8c690",
+   "titre": "Futurapolis Souveraineté : énergie, santé, défense… Ce qu’il faut retenir des débats",
+   "source": "Le Point",
+   "site": "https://www.lepoint.fr",
+   "date": "2026-11-26",
+   "lien": "https://www.lepoint.fr/evenements/futurapolis-souverainete-2026-a-toulouse-suivez-les-debats-en-direct-WNGHIR2T7ZEWBBOJVLGV4R227U/",
+   "chapeau": "Futurapolis Souveraineté : énergie, santé, défense… Ce qu’il faut retenir des débats Le Point",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-2a9f72976b4d",
+   "titre": "Présidentielle 2027 : le GICAN appelle à une stratégie maritime française inscrite dans une Europe de puissance",
+   "source": "Mer et Marine",
+   "site": "https://www.meretmarine.com",
+   "date": "2026-11-26",
+   "lien": "https://www.meretmarine.com/fr/defense/presidentielle-2027-le-gican-appelle-a-une-strategie-maritime-francaise-inscrite-dans-une-europe-de",
+   "chapeau": "Présidentielle 2027 : le GICAN appelle à une stratégie maritime française inscrite dans une Europe de puissance Mer et Marine",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-02ff0c1c32b2",
+   "titre": "Livraison des premiers drones intercepteurs de drones souverains aux forces armées",
+   "source": "Ministère des Armées",
+   "site": "https://www.defense.gouv.fr",
+   "date": "2026-11-26",
+   "lien": "https://www.defense.gouv.fr/dga/actualites/livraison-premiers-drones-intercepteurs-drones-souverains-aux-forces-armees",
+   "chapeau": "Livraison des premiers drones intercepteurs de drones souverains aux forces armées Ministère des Armées",
+   "volet": "Presse",
+   "requetes": [
+    "DGA direction générale armement",
+    "site:defense.gouv.fr DGA"
+   ]
+  },
+  {
+   "id": "ACT-33b194f64ce3",
+   "titre": "Défense : l'armée française reçoit des drones intercepteurs produits par Harmattan AI",
+   "source": "Boursorama",
+   "site": "https://www.boursorama.com",
+   "date": "2026-11-26",
+   "lien": "https://www.boursorama.com/bourse/actualites-amp/defense-l-armee-francaise-recoit-des-drones-intercepteurs-produits-par-harmattan-ai-2d9fce872eaada82e8b467857334e791",
+   "chapeau": "Défense : l'armée française reçoit des drones intercepteurs produits par Harmattan AI Boursorama",
    "volet": "Presse",
    "requetes": [
     "DGA direction générale armement"
    ]
   },
   {
-   "id": "ACT-80c462e43278",
-   "titre": "Aide à l’Ukraine : combien chaque Français paie vraiment",
-   "source": "L'Essentiel de l'Éco",
-   "site": "https://lessentieldeleco.fr",
-   "date": "2026-11-20",
-   "lien": "https://lessentieldeleco.fr/9597-aide-a-lukraine-combien-chaque-francais-paie-vraiment/",
-   "chapeau": "Aide à l’Ukraine : combien chaque Français paie vraiment L'Essentiel de l'Éco",
+   "id": "ACT-939b61e7e3c4",
+   "titre": "Les forces françaises ont reçu leurs premiers drones intercepteurs GOBI Zephyr, commandés il y a deux mois",
+   "source": "Zone Militaire",
+   "site": "https://www.opex360.com",
+   "date": "2026-11-26",
+   "lien": "https://www.opex360.com/2026/11/26/les-forces-francaises-ont-recu-leurs-premiers-drones-intercepteurs-gobi-zephyr/",
+   "chapeau": "Les forces françaises ont reçu leurs premiers drones intercepteurs GOBI Zephyr, commandés il y a deux mois Zone Militaire",
    "volet": "Presse",
    "requetes": [
-    "matériels défense programme armement France"
+    "DGA direction générale armement"
    ]
   },
   {
-   "id": "ACT-8746ae66e598",
-   "titre": "Financement européen de la défense : ce que les 23,9 milliards d’euros de STEP couvrent vraiment",
-   "source": "Armees.com",
-   "site": "https://armees.com",
-   "date": "2026-11-20",
-   "lien": "https://armees.com/defense-step-bilan-2025-239-milliards-financement-technologies-20-novembre-2026/",
-   "chapeau": "Financement européen de la défense : ce que les 23,9 milliards d’euros de STEP couvrent vraiment Armees.com",
-   "volet": "Presse",
+   "id": "ACT-ceef25eb53e1",
+   "titre": "Résultats de votre recherche sur (page 166/166)",
+   "source": "Ministère des Armées",
+   "site": "https://www.defense.gouv.fr",
+   "date": "2026-11-26",
+   "lien": "https://www.defense.gouv.fr/recherche?f%5B0%5D=organisme%3AAir&f%5B1%5D=organisme%3AGarde%20nationale&search_api_fulltext=&sort_by=search_api_relevance&sort_order=DESC&page=165",
+   "chapeau": "Résultats de votre recherche sur (page 166/166) Ministère des Armées",
+   "volet": "Ministère des Armées / DGA",
    "requetes": [
-    "matériels défense programme armement France"
+    "site:defense.gouv.fr DGA"
    ]
   },
   {
-   "id": "ACT-a4773199fa7a",
-   "titre": "Macron demande aux alliés de l'Ukraine de \"rouvrir la question de son adhésion à l'Otan\"",
-   "source": "France 24",
-   "site": "https://www.france24.com",
-   "date": "2026-11-19",
-   "lien": "https://www.france24.com/fr/europe/20261119-macron-demande-alli%C3%A9s-ukraine-rouvrir-question-son-adh%C3%A9sion-otan",
-   "chapeau": "Macron demande aux alliés de l'Ukraine de \"rouvrir la question de son adhésion à l'Otan\" France 24",
+   "id": "ACT-9e95cc14d3e7",
+   "titre": "Résultats de votre recherche sur (page 144/144)",
+   "source": "Ministère des Armées",
+   "site": "https://www.defense.gouv.fr",
+   "date": "2026-11-26",
+   "lien": "https://www.defense.gouv.fr/recherche?f%5B0%5D=organisme%3AArchives%20-%20nos%20bless%C3%A9s&f%5B1%5D=organisme%3ABEA-%C3%89&f%5B2%5D=organisme%3ASGA&search_api_fulltext=&page=143",
+   "chapeau": "Résultats de votre recherche sur (page 144/144) Ministère des Armées",
+   "volet": "Ministère des Armées / DGA",
+   "requetes": [
+    "site:defense.gouv.fr DGA"
+   ]
+  },
+  {
+   "id": "ACT-e8637d7b183c",
+   "titre": "Le Maroc consolide le Plan d’autonomie au Sahara grâce à des investissements français à Dakhla et au désarmement du Polisario en Mauritanie",
+   "source": "Atalayar",
+   "site": "https://www.atalayar.com",
+   "date": "2026-11-24",
+   "lien": "https://www.atalayar.com/fr/politique/maroc-consolide-plan-d-autonomie-au-sahara-grace-des-investissements-francais-dakhla-et-au-desarmement-du-polisario-mauritanie/20261124125130230702.html",
+   "chapeau": "Le Maroc consolide le Plan d’autonomie au Sahara grâce à des investissements français à Dakhla et au désarmement du Polisario en Mauritanie Atalayar",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-1ecfcb75a572",
-   "titre": "LA MALAISIE REMET A KNDS UNE LETTRE D’INTENTION POUR L’ACQUISITION DE SYSTÈMES D’ARTILLERIE LÉGERS 105LG",
-   "source": "KNDS Group",
-   "site": "https://knds.com",
-   "date": "2026-11-19",
-   "lien": "https://knds.com/fr/communiques-de-presse/la-malaisie-remet-a-knds-une-lettre-d-intention-pour-l-acquisition-de-systemes-d-artillerie-legers-105-lg",
-   "chapeau": "LA MALAISIE REMET A KNDS UNE LETTRE D’INTENTION POUR L’ACQUISITION DE SYSTÈMES D’ARTILLERIE LÉGERS 105LG KNDS Group",
+   "id": "ACT-a925e1099ffa",
+   "titre": "Caroline Krykwinski : “Adapter nos modes de recrutement, en regardant les viviers qui correspondent à chaque compétence”",
+   "source": "acteurspublics.fr",
+   "site": "https://acteurspublics.fr",
+   "date": "2026-11-24",
+   "lien": "https://acteurspublics.fr/articles/caroline-krykwinski-contractuels-metallurgie/",
+   "chapeau": "Caroline Krykwinski : “Adapter nos modes de recrutement, en regardant les viviers qui correspondent à chaque compétence” acteurspublics.fr",
    "volet": "Presse",
    "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-accdb0f260c7",
-   "titre": "Dépendance numérique : un rapport alerte sur le manque d'autonomie de la France et de l'UE",
-   "source": "TradingView",
-   "site": "https://fr.tradingview.com",
-   "date": "2026-11-19",
-   "lien": "https://fr.tradingview.com/news/afp:c1bc36d9e90db:0/",
-   "chapeau": "Dépendance numérique : un rapport alerte sur le manque d'autonomie de la France et de l'UE TradingView",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-8a90d08fe7ff",
-   "titre": "Budget de l'armée 2027 : LFI surenchérit dans le militarisme au nom de « l'autonomie de la France »",
-   "source": "Revolution Permanente",
-   "site": "https://www.revolutionpermanente.fr",
-   "date": "2026-11-19",
-   "lien": "https://www.revolutionpermanente.fr/Budget-de-l-armee-2027-LFI-surencherit-dans-le-militarisme-au-nom-de-l-autonomie-de-la-France",
-   "chapeau": "Budget de l'armée 2027 : LFI surenchérit dans le militarisme au nom de « l'autonomie de la France » Revolution Permanente",
-   "volet": "Presse",
-   "requetes": [
-    "matériels défense programme armement France"
+    "DGA direction générale armement"
    ]
   }
  ],
