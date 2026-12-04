@@ -1,20 +1,20 @@
 {
- "genere_le": "2026-11-30T15:57:17+00:00",
+ "genere_le": "2026-12-04T05:27:03+00:00",
  "periode": {
-  "du": "2026-11-23",
-  "au": "2026-11-30"
+  "du": "2026-11-27",
+  "au": "2026-12-04"
  },
  "sources": {
   "Actualités (Google Actualités)": {
    "statut": "ok",
-   "retenus": 65,
-   "deja_transmis": 31
+   "retenus": 74,
+   "deja_transmis": 29
   },
   "Journal officiel (DILA)": {
    "statut": "ok",
-   "retenus": 0,
+   "retenus": 1,
    "deja_transmis": 0,
-   "documents_lus": 1666
+   "documents_lus": 1667
   },
   "Journal officiel de l'Union": {
    "statut": "ok",
@@ -23,9 +23,9 @@
   },
   "Justice administrative": {
    "statut": "ok",
-   "retenus": 0,
+   "retenus": 7,
    "deja_transmis": 0,
-   "documents_lus": 66069
+   "documents_lus": 46756
   },
   "Conseil constitutionnel": {
    "statut": "ok",
@@ -40,769 +40,743 @@
  },
  "actualites": [
   {
-   "id": "ACT-75eb5ded9863",
-   "titre": "Défense, protection et souveraineté : la Nouvelle-Aquitaine en première ligne face aux nouvelles menaces",
-   "source": "Placéco",
-   "site": "https://www.placeco.fr",
-   "date": "2026-11-30",
-   "lien": "https://www.placeco.fr/nouvelle-aquitaine/ecosysteme/article/defense-protection-et-souverainete-la-nouvelle-aquitaine-en-premiere-ligne-face-aux-nouvelles-menaces-11359",
-   "chapeau": "Défense, protection et souveraineté : la Nouvelle-Aquitaine en première ligne face aux nouvelles menaces Placéco",
-   "volet": "Presse",
-   "requetes": [
-    "BITD base industrielle technologique de défense"
-   ]
-  },
-  {
-   "id": "ACT-5a6f4f087ed4",
-   "titre": "Défense : l'Union européenne déploie ses armes financières",
-   "source": "France 24",
-   "site": "https://www.france24.com",
-   "date": "2026-11-30",
-   "lien": "https://www.france24.com/fr/europe/20261130-d%C3%A9fense-l-union-europ%C3%A9enne-d%C3%A9ploie-ses-armes-financi%C3%A8res",
-   "chapeau": "Défense : l'Union européenne déploie ses armes financières France 24",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-648396306d6f",
-   "titre": "La garantie de sécurité la plus forte consiste à disposer de sa propre autonomie",
-   "source": "La Revue politique et Parlementaire",
-   "site": "https://www.revuepolitique.fr",
-   "date": "2026-11-30",
-   "lien": "https://www.revuepolitique.fr/la-garantie-de-securite-la-plus-forte-consiste-a-disposer-de-sa-propre-autonomie/",
-   "chapeau": "La garantie de sécurité la plus forte consiste à disposer de sa propre autonomie La Revue politique et Parlementaire",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-a7ec61bd3acd",
-   "titre": "L'Europe a un nouveau char moyen sur le marché et il n'est malheureusement pas franco-allemand : le CFL-120 Karpat",
-   "source": "Forum Militaire",
-   "site": "https://www.forum-militaire.fr",
-   "date": "2026-11-30",
-   "lien": "https://www.forum-militaire.fr/leurope-a-un-nouveau-char-moyen-sur-le-marche-et-il-nest-malheureusement-pas-franco-allemand-comme-attendu-le-cfl-120-karpat/",
-   "chapeau": "L'Europe a un nouveau char moyen sur le marché et il n'est malheureusement pas franco-allemand : le CFL-120 Karpat Forum Militaire",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-c342f6aebdac",
-   "titre": "Conférence navale de Paris 2027 | Systèmes habités et dronisés : repenser les marines de demain",
-   "source": "l'Institut français des relations internationales (IFRI)",
-   "site": "https://www.ifri.org",
-   "date": "2026-11-30",
-   "lien": "https://www.ifri.org/fr/conference-navale-de-paris-2027-systemes-habites-et-dronises-repenser-les-marines-de-demain",
-   "chapeau": "Conférence navale de Paris 2027 | Systèmes habités et dronisés : repenser les marines de demain l'Institut français des relations internationales (IFRI)",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-982596fb7c7d",
-   "titre": "Défense, nucléaire, aéronautique, le Berry veut connecter ses TPE-PME aux filières stratégiques",
-   "source": "Le Berry Républicain",
-   "site": "https://www.leberry.fr",
-   "date": "2026-11-30",
-   "lien": "https://www.leberry.fr/france-monde/economie/defense-nucleaire-aeronautique-le-berry-veut-connecter-ses-tpe-pme-aux-filieres-strategiques_15095897/",
-   "chapeau": "Défense, nucléaire, aéronautique, le Berry veut connecter ses TPE-PME aux filières stratégiques Le Berry Républicain",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-140f800e5c0f",
-   "titre": "Frégates suédoises : la France doit se montrer digne de la confiance de Stockholm",
-   "source": "La Vigie",
-   "site": "https://www.lettrevigie.com",
-   "date": "2026-11-30",
-   "lien": "https://www.lettrevigie.com/fregates-suedoises-la-france-doit-se-montrer-digne-de-la-confiance-de-stockholm/",
-   "chapeau": "Frégates suédoises : la France doit se montrer digne de la confiance de Stockholm La Vigie",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-3aa26f4e65d0",
-   "titre": "L'Allemagne devient le seul pays hors des États-Unis à fabriquer le cœur du chasseur furtif américain F-35, avec au moins 400 exemplaires à la clé",
-   "source": "Forum Militaire",
-   "site": "https://www.forum-militaire.fr",
-   "date": "2026-11-30",
-   "lien": "https://www.forum-militaire.fr/lallemagne-devient-le-seul-pays-hors-des-etats-unis-a-fabriquer-le-coeur-du-chasseur-furtif-americain-f-35-avec-au-moins-400-exemplaires-a-la-cle/",
-   "chapeau": "L'Allemagne devient le seul pays hors des États-Unis à fabriquer le cœur du chasseur furtif américain F-35, avec au moins 400 exemplaires à la clé Forum Militaire",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-e512efb0a536",
-   "titre": "BYD avance ses pions pour conquérir l'industrie automobile européenne",
-   "source": "Le Revenu",
-   "site": "https://www.lerevenu.com",
-   "date": "2026-11-30",
-   "lien": "https://www.lerevenu.com/actualite-economique/actualite-europe/byd-avance-ses-pions-pour-conquerir-l-industrie-automobile-europeenne/",
-   "chapeau": "BYD avance ses pions pour conquérir l'industrie automobile européenne Le Revenu",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-a47c97ba0adc",
-   "titre": "Pologne: Trump réaffirme l’engagement des États-Unis envers la défense collective de l’OTAN",
-   "source": "Anadolu Ajansı",
-   "site": "https://aa.com.tr",
-   "date": "2026-11-30",
-   "lien": "https://aa.com.tr/fr/politique/pologne-trump-r%C3%A9affirme-l-engagement-des-%C3%A9tats-unis-envers-la-d%C3%A9fense-collective-de-l-otan/4142886",
-   "chapeau": "Pologne: Trump réaffirme l’engagement des États-Unis envers la défense collective de l’OTAN Anadolu Ajansı",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-b34f2056f9b7",
-   "titre": "ABX Dynamics et SWEBAL signent un accord de coopération",
-   "source": "Nordic Defence Sector",
-   "site": "https://nordicdefencesector.com",
-   "date": "2026-11-30",
-   "lien": "https://nordicdefencesector.com/fr/article/abx-dynamics-and-swebal-sign-cooperation-agreement",
-   "chapeau": "ABX Dynamics et SWEBAL signent un accord de coopération Nordic Defence Sector",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-737e722d5fea",
-   "titre": "Chine : l'industrie manufacturière peine toujours à retrouver son élan",
-   "source": "Le Revenu",
-   "site": "https://www.lerevenu.com",
-   "date": "2026-11-30",
-   "lien": "https://www.lerevenu.com/actualite-economique/monde/chine-l-industrie-manufacturiere-peine-toujours-a-retrouver-son-elan/",
-   "chapeau": "Chine : l'industrie manufacturière peine toujours à retrouver son élan Le Revenu",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-ba1097ec0477",
-   "titre": "Le géant chinois cherchait un site \"clé en main\": comment BYD a jeté son dévolu sur la France pour implanter sa nouvelle usine automobile européenne",
-   "source": "BFM",
-   "site": "https://www.bfmtv.com",
-   "date": "2026-11-30",
-   "lien": "https://www.bfmtv.com/economie/entreprises/industries/le-geant-chinois-cherchait-un-site-cle-en-main-comment-byd-a-jete-son-devolu-sur-la-france-pour-implanter-sa-nouvelle-usine-automobile-europeenne_AV-202611300285.html",
-   "chapeau": "Le géant chinois cherchait un site \"clé en main\": comment BYD a jeté son dévolu sur la France pour implanter sa nouvelle usine automobile européenne BFM",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-376a1509a78a",
-   "titre": "La guerre qui est déjà là et que l'Europe refuse de voir",
-   "source": "Atalayar",
-   "site": "https://www.atalayar.com",
-   "date": "2026-11-30",
-   "lien": "https://www.atalayar.com/fr/gustavo-aristegui/guerre-qui-est-deja-et-que-leurope-refuse-voir/20261130104016230872.html",
-   "chapeau": "La guerre qui est déjà là et que l'Europe refuse de voir Atalayar",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-762f696eb08e",
-   "titre": "The next DefTech Forges Cycle is now open for applications - https://defence-industry-space.ec.europa.eu/",
-   "source": "https://defence-industry-space.ec.europa.eu/",
-   "site": "https://defence-industry-space.ec.europa.eu",
-   "date": "2026-11-30",
-   "lien": "https://defence-industry-space.ec.europa.eu/next-deftech-forges-cycle-now-open-applications-2026-11-30_en",
-   "chapeau": "The next DefTech Forges Cycle is now open for applications https://defence-industry-space.ec.europa.eu/",
-   "volet": "Commission européenne — DG Industrie de défense et espace",
-   "requetes": [
-    "site:defence-industry-space.ec.europa.eu"
-   ]
-  },
-  {
-   "id": "ACT-56ad9606ab04",
-   "titre": "Les Suisses ont voté : ils sont favorables à un allégement des règles encadrant les exportations d’armes - Ouest-France",
-   "source": "Ouest-France",
-   "site": "https://www.ouest-france.fr",
-   "date": "2026-11-29",
-   "lien": "https://www.ouest-france.fr/europe/suisse/les-suisses-ont-vote-ils-sont-favorables-a-un-allegement-des-regles-encadrant-les-exportations-darmes-9933e5d6-ec19-11f1-8e4e-f44a9b15a834",
-   "chapeau": "Les Suisses ont voté : ils sont favorables à un allégement des règles encadrant les exportations d’armes Ouest-France",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-4ffa75637b8f",
-   "titre": "La France donne trois ans à son industrie pour structurer une filière de drones navals devenue stratégique pour l'avenir de sa Marine nationale",
-   "source": "Forum Militaire",
-   "site": "https://www.forum-militaire.fr",
-   "date": "2026-11-29",
-   "lien": "https://www.forum-militaire.fr/la-france-donne-trois-ans-a-son-industrie-pour-structurer-une-filiere-de-drones-navals-devenue-strategique-pour-lavenir-de-sa-marine-nationale/",
-   "chapeau": "La France donne trois ans à son industrie pour structurer une filière de drones navals devenue stratégique pour l'avenir de sa Marine nationale Forum Militaire",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-88b297adb604",
-   "titre": "Les Suisses approuvent par referendum la facilitation des exportations d'armes",
-   "source": "France 24",
-   "site": "https://www.france24.com",
-   "date": "2026-11-29",
-   "lien": "https://www.france24.com/fr/europe/20261129-les-suisses-approuvent-l-all%C3%A8gement-des-r%C3%A8gles-encadrant-l-exportation-d-armes",
-   "chapeau": "Les Suisses approuvent par referendum la facilitation des exportations d'armes France 24",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-2d295140a2ed",
-   "titre": "Les Suisses prêts à alléger les règles encadrant les exportations d'armes (projection)",
-   "source": "France 24",
-   "site": "https://www.france24.com",
-   "date": "2026-11-29",
-   "lien": "https://www.france24.com/fr/info-en-continu/20261129-suisse-r%C3%A9f%C3%A9rendum-d%C3%A9cisif-pour-l-avenir-des-exportations-d-armes",
-   "chapeau": "Les Suisses prêts à alléger les règles encadrant les exportations d'armes (projection) France 24",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-a3a0baf7eed0",
-   "titre": "À Tarbes, la dernière forge française des obus du canon Caesar en quête d’un sauveur",
-   "source": "Le Figaro",
-   "site": "https://www.lefigaro.fr",
-   "date": "2026-11-29",
-   "lien": "https://www.lefigaro.fr/societes/a-tarbes-la-derniere-forge-francaise-des-obus-du-canon-caesar-en-quete-d-un-sauveur-20261129",
-   "chapeau": "À Tarbes, la dernière forge française des obus du canon Caesar en quête d’un sauveur Le Figaro",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-164e1e3e88c9",
-   "titre": "La France a acheté letton avant d'acheter français : cinq mois après le BLAZE, ses premiers drones intercepteurs maison, les GOBI Zephyr, percutent leurs cibles à 350 km/h",
-   "source": "Forum Militaire",
-   "site": "https://www.forum-militaire.fr",
-   "date": "2026-11-29",
-   "lien": "https://www.forum-militaire.fr/la-france-a-achete-letton-avant-dacheter-francais-cinq-mois-apres-le-blaze-ses-premiers-drones-intercepteurs-maison-les-gobi-zephyr-percutent-leurs-cibles-a-350-km-h/",
-   "chapeau": "La France a acheté letton avant d'acheter français : cinq mois après le BLAZE, ses premiers drones intercepteurs maison, les GOBI Zephyr, percutent leurs cibles à 350 km/h Forum Militaire",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-c83d9b39c106",
-   "titre": "L’Ukraine commande des radars de surveillance aérienne Giraffe 1X à la Suède pour 450 millions d’euros",
-   "source": "Zone Militaire",
-   "site": "https://www.opex360.com",
-   "date": "2026-11-29",
-   "lien": "https://www.opex360.com/2026/11/29/lukraine-commande-des-radars-de-surveillance-aerienne-giraffe-1x-a-la-suede-pour-450-millions-deuros/",
-   "chapeau": "L’Ukraine commande des radars de surveillance aérienne Giraffe 1X à la Suède pour 450 millions d’euros Zone Militaire",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-af59a706287f",
-   "titre": "Méconnue du grand public, cette pépite française a conçu le système anti-drones utilisé aux JO de Paris 2024 et vise désormais l'international : Sopra Steria",
-   "source": "Media24.fr",
-   "site": "https://media24.fr",
-   "date": "2026-11-29",
-   "lien": "https://media24.fr/2026/11/29/meconnue-du-grand-public-cette-pepite-francaise-a-concu-le-systeme-anti-drones-utilise-aux-jo-de-paris-2024-et-vise-desormais-linternational-sopra-steria/",
-   "chapeau": "Méconnue du grand public, cette pépite française a conçu le système anti-drones utilisé aux JO de Paris 2024 et vise désormais l'international : Sopra Steria Media24.fr",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-74eaa46485d9",
-   "titre": "Propos centristes. France – Budget / Croissance / SMIC / «La guerre en Ukraine est la nôtre» / Autonomie stratégique et indépendance de l’UE / Budget européen / Souveraineté alimentaire…",
-   "source": "Le Centrisme",
-   "site": "http://www.lecentrisme.com",
-   "date": "2026-11-29",
-   "lien": "http://www.lecentrisme.com/2026/11/propos-centristes-france-budget_0144714683.html",
-   "chapeau": "Propos centristes. France – Budget / Croissance / SMIC / «La guerre en Ukraine est la nôtre» / Autonomie stratégique et indépendance de l’UE / Budget européen / Souveraineté alimentaire… Le Centrisme",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-4fca1be2b192",
-   "titre": "Le missile Anthem testé à Tan-Tan avec les Forces armées royales",
-   "source": "Atlasinfo",
-   "site": "https://atlasinfo.fr",
-   "date": "2026-11-29",
-   "lien": "https://atlasinfo.fr/le-missile-anthem-teste-a-tan-tan-avec-les-forces-armees-royales",
-   "chapeau": "Le missile Anthem testé à Tan-Tan avec les Forces armées royales Atlasinfo",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-151b2e044d09",
-   "titre": "4 865 € par foyer : le coût énorme de la guerre de l'UE en Ukraine, la paix enjeu budgétaire de la présidentielle 2027 ! [Partie 1/2] -",
-   "source": "- INITIATIVE COMMUNISTE",
-   "site": "https://initiative-communiste.fr",
-   "date": "2026-11-29",
-   "lien": "https://initiative-communiste.fr/articles/europe-capital/6-900-e-par-foyer-le-cout-enorme-de-la-guerre-de-lue-en-ukraine-la-paix-enjeu-budgetaire-de-la-presidentielle-2027-partie-1-2/",
-   "chapeau": "4 865 € par foyer : le coût énorme de la guerre de l'UE en Ukraine, la paix enjeu budgétaire de la présidentielle 2027 ! [Partie 1/2] - INITIATIVE COMMUNISTE",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-e56b19a8d284",
-   "titre": "La Direction générale de l’armement envisage d’utiliser des robots humanoïdes pour assurer la maintenance à bord des sous-marins",
-   "source": "Zone Militaire",
-   "site": "https://www.opex360.com",
-   "date": "2026-11-29",
-   "lien": "https://www.opex360.com/2026/11/29/la-direction-generale-de-larmement-envisage-dutiliser-des-robots-humanoides-pour-assurer-la-maintenance-a-bord-des-sous-marins/",
-   "chapeau": "La Direction générale de l’armement envisage d’utiliser des robots humanoïdes pour assurer la maintenance à bord des sous-marins Zone Militaire",
-   "volet": "Presse",
-   "requetes": [
-    "DGA direction générale armement"
-   ]
-  },
-  {
-   "id": "ACT-d028f64885ab",
-   "titre": "Gobi Zephyr : vitesse de 350 km / h, poids plume de 2 kilos... Tout savoir sur ces drones français conçus pour chasser les drones ennemis",
-   "source": "CNews",
-   "site": "https://www.cnews.fr",
-   "date": "2026-11-29",
-   "lien": "https://www.cnews.fr/france/2026-11-29/gobi-zephyr-vitesse-de-350-km-h-poids-plume-de-2-kilos-tout-savoir-sur-ces-drones",
-   "chapeau": "Gobi Zephyr : vitesse de 350 km / h, poids plume de 2 kilos... Tout savoir sur ces drones français conçus pour chasser les drones ennemis CNews",
-   "volet": "Presse",
-   "requetes": [
-    "DGA direction générale armement"
-   ]
-  },
-  {
-   "id": "ACT-1326abac6266",
-   "titre": "DÉCRYPTAGE. Les futurs patrouilleurs hauturiers de la Marine nationale, presque des corvettes",
-   "source": "Le marin",
-   "site": "https://lemarin.ouest-france.fr",
-   "date": "2026-11-29",
-   "lien": "https://lemarin.ouest-france.fr/defense/les-futurs-patrouilleurs-hauturiers-de-la-marine-nationale-presque-des-corvettes-6fc37f80-ea76-11f1-bb2d-c71dc7920c2a",
-   "chapeau": "DÉCRYPTAGE. Les futurs patrouilleurs hauturiers de la Marine nationale, presque des corvettes Le marin",
-   "volet": "Presse",
-   "requetes": [
-    "DGA direction générale armement"
-   ]
-  },
-  {
-   "id": "ACT-5fcc62cb4d6f",
-   "titre": "Robots humanoïdes : la DGA française ne voit pas d'utilité dans l'armée à part la maintenance des sous-marins",
-   "source": "La Nouvelle Tribune",
-   "site": "https://lanouvelletribune.info",
-   "date": "2026-11-29",
-   "lien": "https://lanouvelletribune.info/2026/11/robots-humanoides-la-dga-francaise-ne-voit-pas-dutilite-dans-larmee-a-part-la-maintenance-des-sous-marins/",
-   "chapeau": "Robots humanoïdes : la DGA française ne voit pas d'utilité dans l'armée à part la maintenance des sous-marins La Nouvelle Tribune",
-   "volet": "Presse",
-   "requetes": [
-    "DGA direction générale armement"
-   ]
-  },
-  {
-   "id": "ACT-db40f2d2acfa",
-   "titre": "Israël Signe Un Important Contrat D’armement En Argentine",
-   "source": "i24NEWS",
-   "site": "https://www.i24news.tv",
-   "date": "2026-11-29",
-   "lien": "https://www.i24news.tv/fr/actu/international/artc-israel-signe-un-important-contrat-d-armement-en-argentine",
-   "chapeau": "Israël Signe Un Important Contrat D’armement En Argentine i24NEWS",
-   "volet": "Presse",
-   "requetes": [
-    "matériels défense programme armement France"
-   ]
-  },
-  {
-   "id": "ACT-e809381ef390",
-   "titre": "Abrams M1E3 : pourquoi l’armée américaine a choisi de repenser son char plutôt que de poursuivre sa modernisation",
-   "source": "Lavoixdefrance.fr",
-   "site": "https://www.lavoixdefrance.fr",
-   "date": "2026-11-29",
-   "lien": "https://www.lavoixdefrance.fr/abrams-m1e3-pourquoi-larmee-americaine-a-choisi-de-repenser-son-char-plutot-que-de-poursuivre-sa-modernisation-21484/",
-   "chapeau": "Abrams M1E3 : pourquoi l’armée américaine a choisi de repenser son char plutôt que de poursuivre sa modernisation Lavoixdefrance.fr",
-   "volet": "Presse",
-   "requetes": [
-    "matériels défense programme armement France"
-   ]
-  },
-  {
-   "id": "ACT-d3700b3384a5",
-   "titre": "Le renforcement d’une base industrielle de technologie de défense européenne : l’angle mort des structures de financement",
-   "source": "The Conversation",
-   "site": "https://theconversation.com",
-   "date": "2026-11-28",
-   "lien": "https://theconversation.com/le-renforcement-dune-base-industrielle-de-technologie-de-defense-europeenne-langle-mort-des-structures-de-financement-294200",
-   "chapeau": "Le renforcement d’une base industrielle de technologie de défense européenne : l’angle mort des structures de financement The Conversation",
-   "volet": "Presse",
-   "requetes": [
-    "BITD base industrielle technologique de défense",
-    "BITDE base industrielle technologique de défense européenne",
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-b4055cd78b48",
-   "titre": "Catherine Vautrin, ministre française des Armées: «La France est une alliée fiable: l’environnement dans lequel nous évoluons impose de dépasser les échéances politiques immédiates",
-   "source": "Le Temps",
-   "site": "https://www.letemps.ch",
-   "date": "2026-11-28",
-   "lien": "https://www.letemps.ch/monde/france/catherine-vautrin-ministre-francaise-des-armees-la-france-est-une-alliee-fiable-l-environnement-strategique-dans-lequel-nous-evoluons-nous-impose-de-depasser-les-echeances-politiques-immediates",
-   "chapeau": "Catherine Vautrin, ministre française des Armées: «La France est une alliée fiable: l’environnement dans lequel nous évoluons impose de dépasser les échéances politiques immédiates Le Temps",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-1c790460e87f",
-   "titre": "Stocks français de terres rares : \"Cette résilience est nécessaire et elle a un coût\"",
-   "source": "Yahoo Finance France",
-   "site": "https://fr.finance.yahoo.com",
-   "date": "2026-11-28",
-   "lien": "https://fr.finance.yahoo.com/actualites/stocks-fran%C3%A7ais-terres-rares-r%C3%A9silience-080234574.html",
-   "chapeau": "Stocks français de terres rares : \"Cette résilience est nécessaire et elle a un coût\" Yahoo Finance France",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-eb315da03ec1",
-   "titre": "La France fait fabriquer en usine les cages anti-drones de ses chars Leclerc, l’Allemagne laisse ses soldats découper les leurs à la meuleuse pour ses Leopard 2",
-   "source": "Forum Militaire",
-   "site": "https://www.forum-militaire.fr",
-   "date": "2026-11-28",
-   "lien": "https://www.forum-militaire.fr/la-france-fait-fabriquer-en-usine-les-cages-anti-drones-de-ses-chars-leclerc-lallemagne-laisse-ses-soldats-decouper-les-leurs-a-la-meuleuse-pour-ses-leopard-2/",
-   "chapeau": "La France fait fabriquer en usine les cages anti-drones de ses chars Leclerc, l’Allemagne laisse ses soldats découper les leurs à la meuleuse pour ses Leopard 2 Forum Militaire",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-167f20f6714c",
-   "titre": "Résultats de votre recherche sur \"infanterie\" (page 1/1)",
-   "source": "Ministère des Armées",
-   "site": "https://www.defense.gouv.fr",
-   "date": "2026-11-28",
-   "lien": "https://www.defense.gouv.fr/recherche?f%5B0%5D=organisme%3ASparteX&search_api_fulltext=infanterie",
-   "chapeau": "Résultats de votre recherche sur \"infanterie\" (page 1/1) Ministère des Armées",
-   "volet": "Ministère des Armées / DGA",
-   "requetes": [
-    "site:defense.gouv.fr DGA"
-   ]
-  },
-  {
-   "id": "ACT-69407e4153a4",
-   "titre": "Thales s'offre la pépite Lumibird, leader européen des technologies laser",
-   "source": "La Tribune",
-   "site": "https://www.latribune.fr",
-   "date": "2026-11-27",
-   "lien": "https://www.latribune.fr/article/defense-aerospatiale/defense/191609233376614/thales-soffre-la-pepite-lumibird-leader-europeen-des-technologies-laser",
-   "chapeau": "Thales s'offre la pépite Lumibird, leader européen des technologies laser La Tribune",
-   "volet": "Presse",
-   "requetes": [
-    "BITD base industrielle technologique de défense"
-   ]
-  },
-  {
-   "id": "ACT-3d41f8838b25",
-   "titre": "« La Défense est un secteur très rentable » : Invest in Toulon rapproche investisseurs et startups innovantes - Nice-Matin",
-   "source": "Nice-Matin",
-   "site": "https://www.nicematin.com",
-   "date": "2026-11-27",
-   "lien": "https://www.nicematin.com/economie/la-defense-est-un-secteur-tres-rentable-invest-in-toulon-rapproche-investisseurs-et-startups-innovantes-10769338",
-   "chapeau": "« La Défense est un secteur très rentable » : Invest in Toulon rapproche investisseurs et startups innovantes Nice-Matin",
-   "volet": "Presse",
-   "requetes": [
-    "BITD base industrielle technologique de défense"
-   ]
-  },
-  {
-   "id": "ACT-537b853ff4d3",
-   "titre": "La France veut que l'argent européen finance des armes européennes, l'Allemagne veut pouvoir acheter américain: Paris et Berlin se déchirent encore (après le fiasco du Scaf)",
-   "source": "BFM",
-   "site": "https://www.bfmtv.com",
-   "date": "2026-11-27",
-   "lien": "https://www.bfmtv.com/economie/entreprises/defense/la-france-veut-que-l-argent-europeen-finance-des-armes-europeennes-l-allemagne-veut-pouvoir-acheter-americain-paris-et-berlin-se-dechirent-encore-apres-le-fiasco-du-scaf_AN-202611270152.html",
-   "chapeau": "La France veut que l'argent européen finance des armes européennes, l'Allemagne veut pouvoir acheter américain: Paris et Berlin se déchirent encore (après le fiasco du Scaf) BFM",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-7d428a56c954",
-   "titre": "La Suisse veut exporter plus d’armes même si elle est neutre",
-   "source": "TRT Français",
-   "site": "https://www.trtfrancais.com",
-   "date": "2026-11-27",
-   "lien": "https://www.trtfrancais.com/article/798d1152a48c",
-   "chapeau": "La Suisse veut exporter plus d’armes même si elle est neutre TRT Français",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-7d7621a3b4b7",
-   "titre": "En Suisse, une industrie du drone de défense bridée par la neutralité",
-   "source": "Le Monde.fr",
-   "site": "https://www.lemonde.fr",
-   "date": "2026-11-27",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/27/en-suisse-une-industrie-du-drone-de-defense-bridee-par-la-neutralite_6815811_3234.html",
-   "chapeau": "En Suisse, une industrie du drone de défense bridée par la neutralité Le Monde.fr",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-7346c188ab2b",
-   "titre": "Thales confirme son statut de nouvel ogre de l’industrie française de défense en rachetant Lumibird",
-   "source": "Le Monde.fr",
-   "site": "https://www.lemonde.fr",
-   "date": "2026-11-27",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/27/thales-confirme-son-statut-de-nouvel-ogre-de-l-industrie-francaise-de-defense-en-rachetant-lumibird_6815892_3234.html",
-   "chapeau": "Thales confirme son statut de nouvel ogre de l’industrie française de défense en rachetant Lumibird Le Monde.fr",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-e1f39aaf0665",
-   "titre": "Maroc: deux conventions-cadres signées pour développer l’industrie de défense du pays",
+   "id": "ACT-cb7846764f86",
+   "titre": "Défense: trois géants israéliens de l'armement apportent leur soutien aux ambitions du Maroc dans le secteur",
    "source": "RFI",
    "site": "https://www.rfi.fr",
-   "date": "2026-11-27",
-   "lien": "https://www.rfi.fr/fr/afrique/20261127-maroc-deux-conventions-cadres-sign%C3%A9es-pour-d%C3%A9velopper-l-industrie-de-d%C3%A9fense-du-pays",
-   "chapeau": "Maroc: deux conventions-cadres signées pour développer l’industrie de défense du pays RFI",
+   "date": "2026-12-04",
+   "lien": "https://www.rfi.fr/fr/afrique/20261204-d%C3%A9fense-trois-g%C3%A9ants-isra%C3%A9liens-de-l-armement-apportent-leur-soutien-aux-ambitions-du-maroc-dans-le-secteur",
+   "chapeau": "Défense: trois géants israéliens de l'armement apportent leur soutien aux ambitions du Maroc dans le secteur RFI",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-89a3d9ae7797",
-   "titre": "Le Royaume-Uni s'aligne sur l'Europe face à la menace russe et actualise le recensement des 100 000 anciens militaires d'ici 2030",
-   "source": "Atalayar",
-   "site": "https://www.atalayar.com",
-   "date": "2026-11-27",
-   "lien": "https://www.atalayar.com/fr/politique/royaume-uni-saligne-sur-leurope-face-menace-russe-et-actualise-recensement-des-100-000-anciens-militaires-dici-2030/20261127115814230823.html",
-   "chapeau": "Le Royaume-Uni s'aligne sur l'Europe face à la menace russe et actualise le recensement des 100 000 anciens militaires d'ici 2030 Atalayar",
+   "id": "ACT-96d2487209ed",
+   "titre": "La Banque de la défense prend forme sous le leadership canadien",
+   "source": "Le Devoir",
+   "site": "https://www.ledevoir.com",
+   "date": "2026-12-04",
+   "lien": "https://www.ledevoir.com/economie/1030082/banque-defense-prend-forme-sous-leadership-canadien",
+   "chapeau": "La Banque de la défense prend forme sous le leadership canadien Le Devoir",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-fb4cd836f40c",
-   "titre": "«Former un leader européen de la photonique» : Thales veut prendre le contrôle de la pépite bretonne des lasers civils et militaires Lumibird",
-   "source": "L'Usine Nouvelle",
-   "site": "https://www.usinenouvelle.com",
-   "date": "2026-11-27",
-   "lien": "https://www.usinenouvelle.com/aero-spatial/thales/former-un-leader-europeen-de-la-photonique-thales-veut-prendre-le-controle-de-la-pepite-bretonne-des-lasers-civils-et-militaires-lumibird.25OUEFETPVGU3PYLAHKK65CFEQ.html",
-   "chapeau": "«Former un leader européen de la photonique» : Thales veut prendre le contrôle de la pépite bretonne des lasers civils et militaires Lumibird L'Usine Nouvelle",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-0750a8565a6a",
-   "titre": "Sabotages, ingérences, déstabilisation : comment la Russie mène sa guerre de l’ombre en Europe et cible la France",
-   "source": "ladepeche.fr",
-   "site": "https://www.ladepeche.fr",
-   "date": "2026-11-27",
-   "lien": "https://www.ladepeche.fr/2026/11/27/sabotages-ingerences-destabilisation-comment-la-russie-mene-sa-guerre-de-lombre-en-europe-et-cible-la-france-13674996.php",
-   "chapeau": "Sabotages, ingérences, déstabilisation : comment la Russie mène sa guerre de l’ombre en Europe et cible la France ladepeche.fr",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-865660bb6cff",
-   "titre": "Les États-Unis ont enfin un missile hypersonique prêt au combat, mais ont renoncé à l’envoyer en Allemagne, et la France n’en est qu’aux essais : le Dark Eagle",
-   "source": "Forum Militaire",
-   "site": "https://www.forum-militaire.fr",
-   "date": "2026-11-27",
-   "lien": "https://www.forum-militaire.fr/les-etats-unis-ont-enfin-un-missile-hypersonique-pret-au-combat-mais-ont-renonce-a-lenvoyer-en-allemagne-et-la-france-nen-est-quaux-essais-le-dark-eagle/",
-   "chapeau": "Les États-Unis ont enfin un missile hypersonique prêt au combat, mais ont renoncé à l’envoyer en Allemagne, et la France n’en est qu’aux essais : le Dark Eagle Forum Militaire",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-820265491021",
-   "titre": "Armement : avec Israël, le Maroc vise le marché européen",
-   "source": "Afrik",
-   "site": "https://www.afrik.com",
-   "date": "2026-11-27",
-   "lien": "https://www.afrik.com/armement-avec-israel-le-maroc-vise-le-marche-europeen",
-   "chapeau": "Armement : avec Israël, le Maroc vise le marché européen Afrik",
-   "volet": "Presse",
-   "requetes": [
-    "industrie défense France Europe"
-   ]
-  },
-  {
-   "id": "ACT-b209934a3ad6",
-   "titre": "Le ministère des armées intègre un volet «lutte antidrone» au pacte «drones aériens de défense» de la DGA",
-   "source": "Zone Militaire",
-   "site": "https://www.opex360.com",
-   "date": "2026-11-27",
-   "lien": "https://www.opex360.com/2026/11/27/le-ministere-des-armees-integre-un-volet-lutte-antidrone-au-pacte-drones-aeriens-de-defense-de-la-dga/",
-   "chapeau": "Le ministère des armées intègre un volet «lutte antidrone» au pacte «drones aériens de défense» de la DGA Zone Militaire",
-   "volet": "Presse",
-   "requetes": [
-    "DGA direction générale armement"
-   ]
-  },
-  {
-   "id": "ACT-c3deeaf4a65c",
-   "titre": "Helma LP (High Energy Laser Multiple Application – Laser Portable)",
-   "source": "Ministère des Armées",
-   "site": "http://www.defense.gouv.fr",
-   "date": "2026-11-27",
-   "lien": "http://www.defense.gouv.fr/en/eurosatory/stand-and-equipment/eurosatory-2026-equipements-exposes/combat-profondeur/helma-lp-high-energy-laser",
-   "chapeau": "Helma LP (High Energy Laser Multiple Application – Laser Portable) Ministère des Armées",
-   "volet": "Ministère des Armées / DGA",
-   "requetes": [
-    "site:defense.gouv.fr DGA"
-   ]
-  },
-  {
-   "id": "ACT-bf91048800e0",
-   "titre": "European Defence Agency - Vacancies",
-   "source": "Vacancies - European Defence Agency",
-   "site": "https://vacancies.eda.europa.eu",
-   "date": "2026-11-27",
-   "lien": "https://vacancies.eda.europa.eu/vacanciesnotice/1155",
-   "chapeau": "European Defence Agency Vacancies - European Defence Agency",
-   "volet": "Agence européenne de défense",
-   "requetes": [
-    "site:eda.europa.eu"
-   ]
-  },
-  {
-   "id": "ACT-764ce864427a",
-   "titre": "BATTLEVERSE's first open cascade call attracts over 400 proposals from across Europe - https://defence-industry-space.ec.europa.eu/",
-   "source": "https://defence-industry-space.ec.europa.eu/",
-   "site": "https://defence-industry-space.ec.europa.eu",
-   "date": "2026-11-27",
-   "lien": "https://defence-industry-space.ec.europa.eu/battleverses-first-open-cascade-call-attracts-over-400-proposals-across-europe-2026-11-27_en",
-   "chapeau": "BATTLEVERSE's first open cascade call attracts over 400 proposals from across Europe https://defence-industry-space.ec.europa.eu/",
-   "volet": "Commission européenne — DG Industrie de défense et espace",
-   "requetes": [
-    "site:defence-industry-space.ec.europa.eu"
-   ]
-  },
-  {
-   "id": "ACT-731a4087e0e4",
-   "titre": "Alain Rousset : « Les PME sous-traitantes de l’ASD ont besoin de visibilité pluriannuelle pour investir »",
-   "source": "Placéco",
-   "site": "https://www.placeco.fr",
-   "date": "2026-11-26",
-   "lien": "https://www.placeco.fr/nouvelle-aquitaine/ecosysteme/article/alain-rousset-les-pme-sous-traitantes-de-lasd-ont-besoin-de-visibilite-pluriannuelle-pour-investir-11351",
-   "chapeau": "Alain Rousset : « Les PME sous-traitantes de l’ASD ont besoin de visibilité pluriannuelle pour investir » Placéco",
+   "id": "ACT-fc7a0eac0960",
+   "titre": "Vallet : Selva passe sous pavillon Ciclad pour devenir une ETI de la défense",
+   "source": "Lyon Capitale",
+   "site": "https://www.lyoncapitale.fr",
+   "date": "2026-12-03",
+   "lien": "https://www.lyoncapitale.fr/actualite/vallet-selva-passe-sous-pavillon-ciclad-pour-devenir-une-eti-de-la-defense",
+   "chapeau": "Vallet : Selva passe sous pavillon Ciclad pour devenir une ETI de la défense Lyon Capitale",
    "volet": "Presse",
    "requetes": [
     "BITD base industrielle technologique de défense"
    ]
   },
   {
-   "id": "ACT-12f2054e50b6",
-   "titre": "En Europe, seules la France et la Pologne s’inquiètent du réarmement allemand",
-   "source": "Le Monde.fr",
-   "site": "https://www.lemonde.fr",
-   "date": "2026-11-26",
-   "lien": "https://www.lemonde.fr/international/article/2026/11/26/en-europe-seules-la-france-et-la-pologne-s-inquietent-du-rearmement-allemand_6815598_3210.html",
-   "chapeau": "En Europe, seules la France et la Pologne s’inquiètent du réarmement allemand Le Monde.fr",
+   "id": "ACT-36161e4c5d0a",
+   "titre": "Industrie de défense : le modus operandi du trio AMDIE-CDG-AMMC",
+   "source": "EcoActu",
+   "site": "https://ecoactu.ma",
+   "date": "2026-12-03",
+   "lien": "https://ecoactu.ma/de-lamorcage-a-la-bourse-le-modus-operandi-du-trio-amdie-cdg-ammc-pour-batir-une-industrie-de-defense/",
+   "chapeau": "Industrie de défense : le modus operandi du trio AMDIE-CDG-AMMC EcoActu",
+   "volet": "Presse",
+   "requetes": [
+    "BITD base industrielle technologique de défense"
+   ]
+  },
+  {
+   "id": "ACT-c57a3d5de049",
+   "titre": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal",
+   "source": "Touteleurope.eu",
+   "site": "https://www.touteleurope.eu",
+   "date": "2026-12-03",
+   "lien": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+   "chapeau": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal Touteleurope.eu",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-0d4341206a5a",
-   "titre": "Attaques russes en Europe : « Le risque d'un incident meurtrier augmente à mesure que la marge d'erreur se réduit",
-   "source": "Les Echos",
-   "site": "https://www.lesechos.fr",
-   "date": "2026-11-26",
-   "lien": "https://www.lesechos.fr/monde/europe/attaques-russes-en-europe-le-risque-dun-incident-meurtrier-augmente-a-mesure-que-la-marge-derreur-se-reduit-2264852",
-   "chapeau": "Attaques russes en Europe : « Le risque d'un incident meurtrier augmente à mesure que la marge d'erreur se réduit Les Echos",
+   "id": "ACT-7130aa271198",
+   "titre": "Au titre de la dissuasion avancée, les Pays-Bas et le Danemark renforcent leur coopération militaire avec la France",
+   "source": "Zone Militaire",
+   "site": "https://www.opex360.com",
+   "date": "2026-12-03",
+   "lien": "https://www.opex360.com/2026/12/03/au-titre-de-la-dissuasion-avancee-les-pays-bas-et-le-danemark-renforcent-leur-cooperation-militaire-avec-la-france/",
+   "chapeau": "Au titre de la dissuasion avancée, les Pays-Bas et le Danemark renforcent leur coopération militaire avec la France Zone Militaire",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-047573f8c690",
-   "titre": "Futurapolis Souveraineté : énergie, santé, défense… Ce qu’il faut retenir des débats",
-   "source": "Le Point",
-   "site": "https://www.lepoint.fr",
-   "date": "2026-11-26",
-   "lien": "https://www.lepoint.fr/evenements/futurapolis-souverainete-2026-a-toulouse-suivez-les-debats-en-direct-WNGHIR2T7ZEWBBOJVLGV4R227U/",
-   "chapeau": "Futurapolis Souveraineté : énergie, santé, défense… Ce qu’il faut retenir des débats Le Point",
+   "id": "ACT-99f76640058b",
+   "titre": "Le Var, une place centrale dans l’architecture de défense française",
+   "source": "Petites Affiches",
+   "site": "https://www.petitesaffiches.fr",
+   "date": "2026-12-03",
+   "lien": "https://www.petitesaffiches.fr/actualites,069/economie,045/politique,104/le-var-une-place-centrale-dans-l,48045.html",
+   "chapeau": "Le Var, une place centrale dans l’architecture de défense française Petites Affiches",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-2a9f72976b4d",
-   "titre": "Présidentielle 2027 : le GICAN appelle à une stratégie maritime française inscrite dans une Europe de puissance",
-   "source": "Mer et Marine",
-   "site": "https://www.meretmarine.com",
-   "date": "2026-11-26",
-   "lien": "https://www.meretmarine.com/fr/defense/presidentielle-2027-le-gican-appelle-a-une-strategie-maritime-francaise-inscrite-dans-une-europe-de",
-   "chapeau": "Présidentielle 2027 : le GICAN appelle à une stratégie maritime française inscrite dans une Europe de puissance Mer et Marine",
+   "id": "ACT-9f5b2cda7259",
+   "titre": "L'Europe marque le pas, la défense se distingue à Paris",
+   "source": "Boursorama",
+   "site": "https://www.boursorama.com",
+   "date": "2026-12-03",
+   "lien": "https://www.boursorama.com/bourse/actualites-amp/l-europe-marque-le-pas-la-defense-se-distingue-a-paris-7a769db191e3e06d3cecbfc25f1b3da4",
+   "chapeau": "L'Europe marque le pas, la défense se distingue à Paris Boursorama",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-02ff0c1c32b2",
-   "titre": "Livraison des premiers drones intercepteurs de drones souverains aux forces armées",
+   "id": "ACT-660d11cd385e",
+   "titre": "Tinder, drones et menaces : l'industrie norvégienne de la défense relève la garde",
+   "source": "France 24",
+   "site": "https://www.france24.com",
+   "date": "2026-12-03",
+   "lien": "https://www.france24.com/fr/info-en-continu/20261203-tinder-drones-et-menaces-l-industrie-norv%C3%A9gienne-de-la-d%C3%A9fense-rel%C3%A8ve-la-garde",
+   "chapeau": "Tinder, drones et menaces : l'industrie norvégienne de la défense relève la garde France 24",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-a0bec3a00e5b",
+   "titre": "L’Europe sans la protection américaine : peut-elle dissuader seule la Russie ?",
+   "source": "Mezha.net",
+   "site": "https://mezha.net",
+   "date": "2026-12-03",
+   "lien": "https://mezha.net/fr/mysli/4cbdb93d_europe_without_american_protection/",
+   "chapeau": "L’Europe sans la protection américaine : peut-elle dissuader seule la Russie ? Mezha.net",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-134b5aba8bd4",
+   "titre": "Défense : les métiers qui recrutent et les salaires proposés",
+   "source": "L'Essentiel de l'Éco",
+   "site": "https://lessentieldeleco.fr",
+   "date": "2026-12-03",
+   "lien": "https://lessentieldeleco.fr/9927-defense-les-metiers-qui-recrutent-et-les-salaires-proposes/",
+   "chapeau": "Défense : les métiers qui recrutent et les salaires proposés L'Essentiel de l'Éco",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-df499c3daf42",
+   "titre": "Airbus, Dassault, Safran, Thales : pourquoi ces entreprises sont en train de choisir la stabilité pour la période complexe 2027-2030",
+   "source": "La Tribune",
+   "site": "https://www.latribune.fr",
+   "date": "2026-12-03",
+   "lien": "https://www.latribune.fr/article/defense-aerospatiale/2639201972646/airbus-dassault-safran-thales-pourquoi-ces-entreprises-sont-en-train-de-choisir-la-stabilite-pour-la-periode-complexe-2027-2030",
+   "chapeau": "Airbus, Dassault, Safran, Thales : pourquoi ces entreprises sont en train de choisir la stabilité pour la période complexe 2027-2030 La Tribune",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-04e5a2c16b5b",
+   "titre": "L’industrie aéronautique américaine va t-elle profiter du changement en Espagne ?",
+   "source": "Avionslegendaires.net",
+   "site": "https://www.avionslegendaires.net",
+   "date": "2026-12-03",
+   "lien": "https://www.avionslegendaires.net/2026/12/actu/lindustrie-aeronautique-americaine-va-t-elle-profiter-du-changement-en-espagne/",
+   "chapeau": "L’industrie aéronautique américaine va t-elle profiter du changement en Espagne ? Avionslegendaires.net",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-3704bb481864",
+   "titre": "Safran rachète Theon pour mener la vision nocturne en Europe",
+   "source": "AeroMorning.com",
+   "site": "https://aeromorning.com",
+   "date": "2026-12-03",
+   "lien": "https://aeromorning.com/le-projet-dacquisition-de-theon-par-safran-une-manoeuvre-strategique-pour-controler-lindustrie-europeenne-de-la-vision-nocturne/",
+   "chapeau": "Safran rachète Theon pour mener la vision nocturne en Europe AeroMorning.com",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-5f8771215cda",
+   "titre": "Aéronautique, spatial, défense : « Attirer plus d’élèves, filles comme garçons » vers l’industrie, le pari de l’académie de Bordeaux",
+   "source": "Sud Ouest",
+   "site": "https://www.sudouest.fr",
+   "date": "2026-12-03",
+   "lien": "https://www.sudouest.fr/gironde/talence/aeronautique-spatial-defense-attirer-plus-d-eleves-filles-comme-garcons-vers-l-industrie-le-pari-de-l-academie-de-bordeaux-31697383.php",
+   "chapeau": "Aéronautique, spatial, défense : « Attirer plus d’élèves, filles comme garçons » vers l’industrie, le pari de l’académie de Bordeaux Sud Ouest",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-65c92edddf53",
+   "titre": "Au procès des \"Dubaï Papers\", la défense s'indigne de réquisitions \"excessives\"",
+   "source": "France 24",
+   "site": "https://www.france24.com",
+   "date": "2026-12-03",
+   "lien": "https://www.france24.com/fr/info-en-continu/20261203-au-proc%C3%A8s-des-duba%C3%AF-papers-la-d%C3%A9fense-s-indigne-de-r%C3%A9quisitions-excessives",
+   "chapeau": "Au procès des \"Dubaï Papers\", la défense s'indigne de réquisitions \"excessives\" France 24",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-17559d5ac3ab",
+   "titre": "\"Ce nouveau monde exige que nous renforcions notre puissance\": après avoir rejoint la \"dissuasion nucléaire avancée\", le Danemark va signer un accord de coopération avec la France",
+   "source": "BFM",
+   "site": "https://www.bfmtv.com",
+   "date": "2026-12-03",
+   "lien": "https://www.bfmtv.com/economie/entreprises/defense/ce-nouveau-monde-exige-que-nous-renforcions-notre-puissance-apres-les-pays-bas-mercredi-le-danemark-rejoint-a-son-tour-la-dissuasion-nucleaire-avancee-proposee-par-emmanuel-macron_AV-202612030320.html",
+   "chapeau": "\"Ce nouveau monde exige que nous renforcions notre puissance\": après avoir rejoint la \"dissuasion nucléaire avancée\", le Danemark va signer un accord de coopération avec la France BFM",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-eff4d031c949",
+   "titre": "Pour tenir ce vétéran jusqu'à l'âge record de 100 ans, les États-Unis investissent 20 milliards d'euros pour notamment changer ses moteurs antédiluviens : le B-52",
+   "source": "Forum Militaire",
+   "site": "https://www.forum-militaire.fr",
+   "date": "2026-12-03",
+   "lien": "https://www.forum-militaire.fr/pour-tenir-ce-veteran-jusqua-lage-record-de-100-ans-les-etats-unis-investissent-20-milliards-deuros-pour-notamment-changer-ses-moteurs-antediluviens-le-b-52/",
+   "chapeau": "Pour tenir ce vétéran jusqu'à l'âge record de 100 ans, les États-Unis investissent 20 milliards d'euros pour notamment changer ses moteurs antédiluviens : le B-52 Forum Militaire",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-1d64e7084458",
+   "titre": "Drones de combat, robots humanoïdes : pourquoi la France risque d’importer les innovations qu’elle tarde à développer ? - Meta-Defense",
+   "source": "Meta-Defense",
+   "site": "https://meta-defense.fr",
+   "date": "2026-12-03",
+   "lien": "https://meta-defense.fr/2026/12/03/robots-humanoides-cca-france-tempo/",
+   "chapeau": "Drones de combat, robots humanoïdes : pourquoi la France risque d’importer les innovations qu’elle tarde à développer ? Meta-Defense",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-a3b5ae7687e2",
+   "titre": "L’Europe a-t-elle vraiment intérêt à voir l’Allemagne se réarmer ? - https://www.avion-chasse.fr/",
+   "source": "https://www.avion-chasse.fr/",
+   "site": "https://www.avion-chasse.fr",
+   "date": "2026-12-03",
+   "lien": "https://www.avion-chasse.fr/leurope-a-t-elle-vraiment-interet-a-voir-lallemagne-se-rearmer/",
+   "chapeau": "L’Europe a-t-elle vraiment intérêt à voir l’Allemagne se réarmer ? https://www.avion-chasse.fr/",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-ee69cd82823b",
+   "titre": "«Une lâche trahison» Jean-Noël Barrot dénonce les positions de Marine Le Pen et Jean-Luc Mélenchon sur l'Otan",
+   "source": "Gentside",
+   "site": "https://www.gentside.com",
+   "date": "2026-12-03",
+   "lien": "https://www.gentside.com/news/politique/art122601-une-lache-trahison-jean-noel-barrot-denonce-les-positions-de-marine-le-pen-et-jean-luc.html",
+   "chapeau": "«Une lâche trahison» Jean-Noël Barrot dénonce les positions de Marine Le Pen et Jean-Luc Mélenchon sur l'Otan Gentside",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-71d48b843092",
+   "titre": "Industrie de défense. Comment l’UM6P compte servir l’Offre Maroc (Hicham El Habti)",
+   "source": "Medias24",
+   "site": "https://medias24.com",
+   "date": "2026-12-03",
+   "lien": "https://medias24.com/2026/12/03/industrie-de-defense-comment-lum6p-compte-servir-loffre-maroc-hicham-el-habti-1798468/",
+   "chapeau": "Industrie de défense. Comment l’UM6P compte servir l’Offre Maroc (Hicham El Habti) Medias24",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-67d0a52fd97f",
+   "titre": "Défense: Safran signe un protocole d'accord pour acquérir 70,1 % du grec Theon",
+   "source": "Medias24",
+   "site": "https://medias24.com",
+   "date": "2026-12-03",
+   "lien": "https://medias24.com/agence-presse/defense-safran-signe-un-protocole-daccord-pour-acquerir-701-du-grec-theon/",
+   "chapeau": "Défense: Safran signe un protocole d'accord pour acquérir 70,1 % du grec Theon Medias24",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-9ae6d803259a",
+   "titre": "Gaz : la souveraineté énergétique européenne face au risque stratégique",
+   "source": "Armees.com",
+   "site": "https://armees.com",
+   "date": "2026-12-03",
+   "lien": "https://armees.com/gaz-souverainete-energetique-defense-europe/",
+   "chapeau": "Gaz : la souveraineté énergétique européenne face au risque stratégique Armees.com",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-1cd5801a2322",
+   "titre": "Propos centristes. France – La vocation du Centre n'est pas d'être le supplétif de la Droite /Il faut un Budget, maintenant / Le projet de société d’Attal / Pour une IA européenne / Protection des animaux / Police municipale / Voitures électriques en tête des vente",
+   "source": "Le Centrisme",
+   "site": "http://www.lecentrisme.com",
+   "date": "2026-12-03",
+   "lien": "http://www.lecentrisme.com/2026/12/propos-centristes-france-la-vocation-du.html",
+   "chapeau": "Propos centristes. France – La vocation du Centre n'est pas d'être le supplétif de la Droite /Il faut un Budget, maintenant / Le projet de société d’Attal / Pour une IA européenne / Protection des animaux / Police municipale / Voitures électriques en tête des vente Le Centrisme",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-798064dc0277",
+   "titre": "La tentation américaine du général Bellanger met Dassault sur la défensive",
+   "source": "La Lettre",
+   "site": "https://www.lalettre.fr",
+   "date": "2026-12-03",
+   "lien": "https://www.lalettre.fr/fr/entreprises_defense-et-aeronautique/2026/12/03/la-tentation-americaine-du-general-bellanger-met-dassault-sur-la-defensive,110943212-art",
+   "chapeau": "La tentation américaine du général Bellanger met Dassault sur la défensive La Lettre",
+   "volet": "Presse",
+   "requetes": [
+    "DGA direction générale armement"
+   ]
+  },
+  {
+   "id": "ACT-3da66a5cbad2",
+   "titre": "Le Maroc augmente de 76 % le montant d’une commande militaire aux États-Unis",
+   "source": "Bladi.net",
+   "site": "https://www.bladi.net",
+   "date": "2026-12-03",
+   "lien": "https://www.bladi.net/maroc-augmente-montant-commande-militaire-etats-unis,125366.html",
+   "chapeau": "Le Maroc augmente de 76 % le montant d’une commande militaire aux États-Unis Bladi.net",
+   "volet": "Presse",
+   "requetes": [
+    "matériels défense programme armement France"
+   ]
+  },
+  {
+   "id": "ACT-8185a736c222",
+   "titre": "Succès du tir Aster depuis le Languedoc",
    "source": "Ministère des Armées",
    "site": "https://www.defense.gouv.fr",
-   "date": "2026-11-26",
-   "lien": "https://www.defense.gouv.fr/dga/actualites/livraison-premiers-drones-intercepteurs-drones-souverains-aux-forces-armees",
-   "chapeau": "Livraison des premiers drones intercepteurs de drones souverains aux forces armées Ministère des Armées",
+   "date": "2026-12-03",
+   "lien": "https://www.defense.gouv.fr/marine/actualites/succes-du-tir-aster-languedoc",
+   "chapeau": "Succès du tir Aster depuis le Languedoc Ministère des Armées",
+   "volet": "Ministère des Armées / DGA",
+   "requetes": [
+    "site:defense.gouv.fr DGA"
+   ]
+  },
+  {
+   "id": "ACT-45b98e89498a",
+   "titre": "Défense 2040 : anticiper les menaces et préparer les armées de demain",
+   "source": "Ministère des Armées",
+   "site": "https://www.defense.gouv.fr",
+   "date": "2026-12-03",
+   "lien": "https://www.defense.gouv.fr/actualites/defense-2040-anticiper-menaces-preparer-armees-demain",
+   "chapeau": "Défense 2040 : anticiper les menaces et préparer les armées de demain Ministère des Armées",
+   "volet": "Ministère des Armées / DGA",
+   "requetes": [
+    "site:defense.gouv.fr DGA"
+   ]
+  },
+  {
+   "id": "ACT-edfa1c9e0c94",
+   "titre": "Info Session for civilian companies - EDIP Industrial Reinforcement Actions (IRA) - defence-industry-space.ec.europa.eu",
+   "source": "defence-industry-space.ec.europa.eu",
+   "site": "https://defence-industry-space.ec.europa.eu",
+   "date": "2026-12-03",
+   "lien": "https://defence-industry-space.ec.europa.eu/info-session-civilian-companies-edip-industrial-reinforcement-actions-ira-2026-12-17_en",
+   "chapeau": "Info Session for civilian companies - EDIP Industrial Reinforcement Actions (IRA) defence-industry-space.ec.europa.eu",
+   "volet": "Commission européenne — DG Industrie de défense et espace",
+   "requetes": [
+    "site:defence-industry-space.ec.europa.eu"
+   ]
+  },
+  {
+   "id": "ACT-0d0082023be6",
+   "titre": "Des discussions avec Theon qui pourraient mener à Exosens pour Safran",
+   "source": "Les Echos",
+   "site": "https://investir.lesechos.fr",
+   "date": "2026-12-02",
+   "lien": "https://investir.lesechos.fr/conseils-boursiers/conseils-actions/des-discussions-avec-theon-qui-pourraient-mener-a-exosens-pour-safran-2265820",
+   "chapeau": "Des discussions avec Theon qui pourraient mener à Exosens pour Safran Les Echos",
+   "volet": "Presse",
+   "requetes": [
+    "BITD base industrielle technologique de défense"
+   ]
+  },
+  {
+   "id": "ACT-ef41370a01fe",
+   "titre": "Europe de la défense :le moteur franco-allemand en panne",
+   "source": "La Revue politique et Parlementaire",
+   "site": "https://www.revuepolitique.fr",
+   "date": "2026-12-02",
+   "lien": "https://www.revuepolitique.fr/europe-de-la-defense-le-moteur-franco-allemand-en-panne/",
+   "chapeau": "Europe de la défense :le moteur franco-allemand en panne La Revue politique et Parlementaire",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-14b6fea3bd0f",
+   "titre": "Le Maroc veut produire du matériel militaire à grande échelle avec l’appui d’Israël",
+   "source": "Le Monde.fr",
+   "site": "https://www.lemonde.fr",
+   "date": "2026-12-02",
+   "lien": "https://www.lemonde.fr/afrique/article/2026/12/02/le-maroc-veut-produire-du-materiel-militaire-a-grande-echelle-avec-l-appui-d-israel_6817523_3212.html",
+   "chapeau": "Le Maroc veut produire du matériel militaire à grande échelle avec l’appui d’Israël Le Monde.fr",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe",
+    "matériels défense programme armement France"
+   ]
+  },
+  {
+   "id": "ACT-dcd4fc79b440",
+   "titre": "« Je veux faire de la Défense un moteur de réindustrialisation dans le Var » : les ambitions de François de Canson pour la souveraineté et l’économie - Nice-Matin",
+   "source": "Nice-Matin",
+   "site": "https://www.nicematin.com",
+   "date": "2026-12-02",
+   "lien": "https://www.nicematin.com/societe/defense/je-veux-faire-de-la-defense-un-moteur-de-reindustrialisation-dans-le-var-les-ambitions-de-francois-de-canson-pour-la-souverainete-et-l-economie-10771131",
+   "chapeau": "« Je veux faire de la Défense un moteur de réindustrialisation dans le Var » : les ambitions de François de Canson pour la souveraineté et l’économie Nice-Matin",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-80ebf06f7d07",
+   "titre": "Défense : Safran met 3,7 milliards d'euros sur la table pour s'offrir le spécialiste de l'optronique Theon",
+   "source": "Les Echos",
+   "site": "https://www.lesechos.fr",
+   "date": "2026-12-02",
+   "lien": "https://www.lesechos.fr/industrie-services/air-defense/defense-safran-met-37-milliards-deuros-sur-la-table-pour-soffrir-le-specialiste-de-loptronique-theon-2265732",
+   "chapeau": "Défense : Safran met 3,7 milliards d'euros sur la table pour s'offrir le spécialiste de l'optronique Theon Les Echos",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-f4d9020e9ac3",
+   "titre": "Fusion nucléaire : l'Europe veut gagner la course aux premières centrales",
+   "source": "Les Echos",
+   "site": "https://www.lesechos.fr",
+   "date": "2026-12-02",
+   "lien": "https://www.lesechos.fr/industrie-services/energie-environnement/fusion-nucleaire-leurope-veut-gagner-la-course-aux-premieres-centrales-2265816",
+   "chapeau": "Fusion nucléaire : l'Europe veut gagner la course aux premières centrales Les Echos",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-c2396896e8ce",
+   "titre": "« Pendant huit ans, les gens nous ont pris pour des fous » : Isar Aerospace, le fabricant de fusées qui redonne confiance à l'Allemagne",
+   "source": "Les Echos",
+   "site": "https://www.lesechos.fr",
+   "date": "2026-12-02",
+   "lien": "https://www.lesechos.fr/industrie-services/air-defense/pendant-huit-ans-les-gens-nous-ont-pris-pour-des-fous-isar-aerospace-le-fabricant-de-fusees-qui-redonne-confiance-a-lallemagne-2265617",
+   "chapeau": "« Pendant huit ans, les gens nous ont pris pour des fous » : Isar Aerospace, le fabricant de fusées qui redonne confiance à l'Allemagne Les Echos",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-c39f8fc2260d",
+   "titre": "Objectif 150 milliards d'euros de PIB par an : ASML, Mistral, Airbus, BMW et Siemens donnent un coup d'accélérateur à l'IA européenne",
+   "source": "Les Echos",
+   "site": "https://www.lesechos.fr",
+   "date": "2026-12-02",
+   "lien": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/objectif-150-milliards-deuros-de-pib-par-an-asml-mistral-airbus-bmw-et-siemens-donnent-un-coup-daccelerateur-a-lia-europeenne-2265865",
+   "chapeau": "Objectif 150 milliards d'euros de PIB par an : ASML, Mistral, Airbus, BMW et Siemens donnent un coup d'accélérateur à l'IA européenne Les Echos",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-b5bb1b5a17bd",
+   "titre": "La ministre des Armées va visiter la chaîne d’assemblage du Falcon 10X, pourtant écarté du programme PATMAR futur",
+   "source": "Zone Militaire",
+   "site": "https://www.opex360.com",
+   "date": "2026-12-02",
+   "lien": "https://www.opex360.com/2026/12/02/la-ministre-des-armees-va-visiter-la-chaine-dassemblage-du-falcon-10x-pourtant-ecarte-du-programme-patmar-futur/",
+   "chapeau": "La ministre des Armées va visiter la chaîne d’assemblage du Falcon 10X, pourtant écarté du programme PATMAR futur Zone Militaire",
+   "volet": "Presse",
+   "requetes": [
+    "DGA direction générale armement",
+    "matériels défense programme armement France"
+   ]
+  },
+  {
+   "id": "ACT-64c19d1055bc",
+   "titre": "Guide ECLAIRCIR",
+   "source": "Ministère des Armées",
+   "site": "https://armement.defense.gouv.fr",
+   "date": "2026-12-02",
+   "lien": "https://armement.defense.gouv.fr/securite-et-habilitation/securite-numerique/guide-eclaircir",
+   "chapeau": "Guide ECLAIRCIR Ministère des Armées",
+   "volet": "Ministère des Armées / DGA",
+   "requetes": [
+    "site:defense.gouv.fr DGA"
+   ]
+  },
+  {
+   "id": "ACT-b9099dbf2650",
+   "titre": "Architecte technique référent cloud natif F/H",
+   "source": "Ministère des Armées",
+   "site": "https://contractuels.civils.defense.gouv.fr",
+   "date": "2026-12-02",
+   "lien": "https://contractuels.civils.defense.gouv.fr/offresdemploi/architecte-technique-referent-cloud-natif-f-h",
+   "chapeau": "Architecte technique référent cloud natif F/H Ministère des Armées",
+   "volet": "Ministère des Armées / DGA",
+   "requetes": [
+    "site:defense.gouv.fr DGA"
+   ]
+  },
+  {
+   "id": "ACT-e7678f1184fa",
+   "titre": "SID2483 ASSISTANT CONDUCTEUR D’OPERATIONS F/H",
+   "source": "Ministère des Armées",
+   "site": "https://contractuels.civils.defense.gouv.fr",
+   "date": "2026-12-02",
+   "lien": "https://contractuels.civils.defense.gouv.fr/offresdemploi/assistant-conducteur-d-operations-f-h",
+   "chapeau": "SID2483 ASSISTANT CONDUCTEUR D’OPERATIONS F/H Ministère des Armées",
+   "volet": "Ministère des Armées / DGA",
+   "requetes": [
+    "site:defense.gouv.fr DGA"
+   ]
+  },
+  {
+   "id": "ACT-33ec7d5f0752",
+   "titre": "Chargé d’évaluation et d’expertise intégration systèmes Guerre Electronique navale F/H",
+   "source": "Ministère des Armées",
+   "site": "https://contractuels.civils.defense.gouv.fr",
+   "date": "2026-12-02",
+   "lien": "https://contractuels.civils.defense.gouv.fr/offresdemploi/charge-d-evaluation-et-d-expertise-integration-systemes-guerre-electronique-navale-f-h",
+   "chapeau": "Chargé d’évaluation et d’expertise intégration systèmes Guerre Electronique navale F/H Ministère des Armées",
+   "volet": "Ministère des Armées / DGA",
+   "requetes": [
+    "site:defense.gouv.fr DGA"
+   ]
+  },
+  {
+   "id": "ACT-88b1ba548707",
+   "titre": "Technicien d’expérimentation des systèmes de guerre électronique F/H",
+   "source": "Ministère des Armées",
+   "site": "https://contractuels.civils.defense.gouv.fr",
+   "date": "2026-12-02",
+   "lien": "https://contractuels.civils.defense.gouv.fr/offresdemploi/technicien-d-experimentation-des-systemes-de-guerre-electronique-f-h-525444c6-3c67-4f18-a6a7-5c76888661f4",
+   "chapeau": "Technicien d’expérimentation des systèmes de guerre électronique F/H Ministère des Armées",
+   "volet": "Ministère des Armées / DGA",
+   "requetes": [
+    "site:defense.gouv.fr DGA"
+   ]
+  },
+  {
+   "id": "ACT-added7c40b84",
+   "titre": "Commission receives expressions of interest from 9 Member States to allocate remaining SAFE loans - https://defence-industry-space.ec.europa.eu/",
+   "source": "https://defence-industry-space.ec.europa.eu/",
+   "site": "https://defence-industry-space.ec.europa.eu",
+   "date": "2026-12-02",
+   "lien": "https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en",
+   "chapeau": "Commission receives expressions of interest from 9 Member States to allocate remaining SAFE loans https://defence-industry-space.ec.europa.eu/",
+   "volet": "Commission européenne — DG Industrie de défense et espace",
+   "requetes": [
+    "site:defence-industry-space.ec.europa.eu"
+   ]
+  },
+  {
+   "id": "ACT-2740cda07ed7",
+   "titre": "INFO JDD. Sabotage : un transformateur électrique incendié près d’un fleuron français de la défense en Corrèze",
+   "source": "lejdd.fr",
+   "site": "https://www.lejdd.fr",
+   "date": "2026-12-01",
+   "lien": "https://www.lejdd.fr/Societe/info-jdd-sabotage-un-transformateur-electrique-incendie-pres-dun-fleuron-francais-de-la-defense-en-correze-190134",
+   "chapeau": "INFO JDD. Sabotage : un transformateur électrique incendié près d’un fleuron français de la défense en Corrèze lejdd.fr",
+   "volet": "Presse",
+   "requetes": [
+    "BITD base industrielle technologique de défense"
+   ]
+  },
+  {
+   "id": "ACT-5d158a7d0a04",
+   "titre": "Défense: les PME devront prouver leur valeur stratégique",
+   "source": "Les Affaires",
+   "site": "https://www.lesaffaires.com",
+   "date": "2026-12-01",
+   "lien": "https://www.lesaffaires.com/dossiers/300-pme-la-consolidation-fait-la-force/defense-les-pme-devront-prouver-leur-valeur-strategique/",
+   "chapeau": "Défense: les PME devront prouver leur valeur stratégique Les Affaires",
+   "volet": "Presse",
+   "requetes": [
+    "BITD base industrielle technologique de défense"
+   ]
+  },
+  {
+   "id": "ACT-6a970fb79595",
+   "titre": "\"La collaboration la plus importante entre la Défense et la finance privée depuis la Deuxième guerre mondiale\": le Royaume-Uni veut mobiliser la City pour financer son industrie militaire",
+   "source": "BFM",
+   "site": "https://www.bfmtv.com",
+   "date": "2026-12-01",
+   "lien": "https://www.bfmtv.com/economie/entreprises/defense/la-collaboration-la-plus-importante-entre-la-defense-et-la-finance-privee-depuis-la-deuxieme-guerre-mondiale-le-royaume-uni-veut-mobiliser-la-city-pour-financer-son-industrie-militaire_AD-202612010513.html",
+   "chapeau": "\"La collaboration la plus importante entre la Défense et la finance privée depuis la Deuxième guerre mondiale\": le Royaume-Uni veut mobiliser la City pour financer son industrie militaire BFM",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-bdaf03cec6bd",
+   "titre": "Programmes de la présidentielle 2027 : l'Europe combative d'Édouard Philippe",
+   "source": "Touteleurope.eu",
+   "site": "https://www.touteleurope.eu",
+   "date": "2026-12-01",
+   "lien": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-combative-d-edouard-philippe/",
+   "chapeau": "Programmes de la présidentielle 2027 : l'Europe combative d'Édouard Philippe Touteleurope.eu",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-b5c84caac11c",
+   "titre": "Des pièces automobiles fabriquées au Japon et en Corée du Sud qui touchent des subventions européennes? L'Europe y songe, la France dit non",
+   "source": "BFM",
+   "site": "https://www.bfmtv.com",
+   "date": "2026-12-01",
+   "lien": "https://www.bfmtv.com/economie/economie-social/union-europeenne/des-pieces-automobiles-fabriquees-au-japon-et-en-coree-du-sud-qui-touchent-des-subventions-europeennes-l-europe-y-songe-la-france-dit-non_AV-202612010738.html",
+   "chapeau": "Des pièces automobiles fabriquées au Japon et en Corée du Sud qui touchent des subventions européennes? L'Europe y songe, la France dit non BFM",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-e9a138d9bc77",
+   "titre": "La France sort le grand jeu pour vendre deux frégates à la Belgique avec une promesse rare dans l'industrie militaire : un prix et un délai fermes",
+   "source": "Forum Militaire",
+   "site": "https://www.forum-militaire.fr",
+   "date": "2026-12-01",
+   "lien": "https://www.forum-militaire.fr/la-france-sort-le-grand-jeu-pour-vendre-deux-fregates-a-la-belgique-avec-une-promesse-rare-dans-lindustrie-militaire-un-prix-et-un-delai-fermes/",
+   "chapeau": "La France sort le grand jeu pour vendre deux frégates à la Belgique avec une promesse rare dans l'industrie militaire : un prix et un délai fermes Forum Militaire",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-59dd24ed9e87",
+   "titre": "Industrie de défense : Toulon au service de la souveraineté",
+   "source": "Presse Agence",
+   "site": "https://presseagence.fr",
+   "date": "2026-12-01",
+   "lien": "https://presseagence.fr/toulon-industrie-de-defense-universites-et-industriels-sallient-pour-la-souverainete-nationale/",
+   "chapeau": "Industrie de défense : Toulon au service de la souveraineté Presse Agence",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-26ed352c6478",
+   "titre": "Voitures «made in Europe» : la France menace de bloquer les règles proposées à Bruxelles",
+   "source": "Capital.fr",
+   "site": "https://www.capital.fr",
+   "date": "2026-12-01",
+   "lien": "https://www.capital.fr/auto/voitures-made-in-europe-la-france-refuse-les-pieces-japonaises-et-coreennes-1532305",
+   "chapeau": "Voitures «made in Europe» : la France menace de bloquer les règles proposées à Bruxelles Capital.fr",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-d990b516b6b7",
+   "titre": "«L’Europe c’est l’Europe» : Sébastien Martin et la filière automobile font bloc pour défendre l’accord franco-allemand sur la préférence européenne",
+   "source": "L'Usine Nouvelle",
+   "site": "https://www.usinenouvelle.com",
+   "date": "2026-12-01",
+   "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPNkdsOUs5UkxuRmRfZWpKVE1ZdENlc01hX3FlUDNIa2lHMFNxRjNwd0thN21yYVBrWW9IZmE0SDB6ME5EQ3ByM0tldmswZmIwTmFXSmlQOG1nWEEyc0syc25Wal9RT0hSa0o3QVFDNENRV1FaUUhTT1phUHJvR3NreWJ2YzR1NkEtUjdENUJaOFNDQVlGTzJyZUV5amxxNmZuRVV4cFp4b08tRGtvZENkOGMwQ0l5R083RmhkaDVYd2lJTGxUWVd0ZHNhaHBndW1ZRnRmQnpNREI1Z1FoaGpTMDNueTlvaDVsTzc1Zk5HY2hHZENTN0YwWDQ4T1JtbXRMbE5JcW9FUkhNNWFiX0lPR1YtN1RERURfMHpmc0o3NnBGY2JPU1JfbFY4bHlZWUE?oc=5",
+   "chapeau": "«L’Europe c’est l’Europe» : Sébastien Martin et la filière automobile font bloc pour défendre l’accord franco-allemand sur la préférence européenne L'Usine Nouvelle",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-9674542fdf74",
+   "titre": "Le PDG de Palantir estime que l'Europe, \"dirigée sur le plan technologique par des semi-idiots\", n'a aucune alternative à sa technologie",
+   "source": "BFM",
+   "site": "https://www.bfmtv.com",
+   "date": "2026-12-01",
+   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOYlVfM0tZMEY1YzBUY05KZ3U2S21jRlpwUnVEcTNBVGdtRHFadjRadWZfWEpVaUlySW43ZlRKVDZUQUQ2TV9YSTV1WXl0RlpNdjIybHl6YTN4SlpmVUw0bFdpT3MzLXFsN0tDRHhEYW4zcVpjbGZDZUp6WWZMQmRMMkdveFRfNkJ2N25Lem1HX3lzNENlV1BuU2o4WWdaN0xPZVpweVNBS3BJNThYUXJ0RTVMWDRza29FNFk1NzZuNjFPX01uSDdKR3lKSmw1c1R3TGhmR1JaRVRuOEp1YXZWN25YSE5sNXFxSy1TNXdnVVI2eGJ1TmFlSjRUNk9qaE1PRHhyTlpvc2pBdllWTkhwY2NTZm1WQ1I1NTVIVmFnUXNmRFBRMEwxWXNMSXM?oc=5",
+   "chapeau": "Le PDG de Palantir estime que l'Europe, \"dirigée sur le plan technologique par des semi-idiots\", n'a aucune alternative à sa technologie BFM",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-247d63fcce46",
+   "titre": "De l’Élysée au Grand Palais, la folle semaine de l’intelligence artificielle à Paris",
+   "source": "Le Point",
+   "site": "https://www.lepoint.fr",
+   "date": "2026-12-01",
+   "lien": "https://www.lepoint.fr/high-tech-internet/de-lelysee-au-grand-palais-la-folle-semaine-de-lintelligence-artificielle-a-paris-U3OVLMV7SBAZ7JU4AWJLRSQOPQ/",
+   "chapeau": "De l’Élysée au Grand Palais, la folle semaine de l’intelligence artificielle à Paris Le Point",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-d0715d18aa18",
+   "titre": "Parcours de carrière cyber croisés, un levier pour renforcer les compétences de l'État",
+   "source": "Ministère des Armées",
+   "site": "https://www.defense.gouv.fr",
+   "date": "2026-12-01",
+   "lien": "https://www.defense.gouv.fr/comcyber/actualites/parcours-carriere-cyber-croises-levier-renforcer-competences-letat",
+   "chapeau": "Parcours de carrière cyber croisés, un levier pour renforcer les compétences de l'État Ministère des Armées",
    "volet": "Presse",
    "requetes": [
     "DGA direction générale armement",
@@ -810,84 +784,373 @@
    ]
   },
   {
-   "id": "ACT-33b194f64ce3",
-   "titre": "Défense : l'armée française reçoit des drones intercepteurs produits par Harmattan AI",
-   "source": "Boursorama",
-   "site": "https://www.boursorama.com",
-   "date": "2026-11-26",
-   "lien": "https://www.boursorama.com/bourse/actualites-amp/defense-l-armee-francaise-recoit-des-drones-intercepteurs-produits-par-harmattan-ai-2d9fce872eaada82e8b467857334e791",
-   "chapeau": "Défense : l'armée française reçoit des drones intercepteurs produits par Harmattan AI Boursorama",
+   "id": "ACT-e9a65ecc883d",
+   "titre": "Red Team Défense : quand l'armée confie l'avenir à la science-fiction",
+   "source": "Placéco",
+   "site": "https://www.placeco.fr",
+   "date": "2026-12-01",
+   "lien": "https://www.placeco.fr/nouvelle-aquitaine/inspiration/article/red-team-defense-quand-larmee-confie-lavenir-a-la-science-fiction-11273",
+   "chapeau": "Red Team Défense : quand l'armée confie l'avenir à la science-fiction Placéco",
    "volet": "Presse",
    "requetes": [
     "DGA direction générale armement"
    ]
   },
   {
-   "id": "ACT-939b61e7e3c4",
-   "titre": "Les forces françaises ont reçu leurs premiers drones intercepteurs GOBI Zephyr, commandés il y a deux mois",
-   "source": "Zone Militaire",
-   "site": "https://www.opex360.com",
-   "date": "2026-11-26",
-   "lien": "https://www.opex360.com/2026/11/26/les-forces-francaises-ont-recu-leurs-premiers-drones-intercepteurs-gobi-zephyr/",
-   "chapeau": "Les forces françaises ont reçu leurs premiers drones intercepteurs GOBI Zephyr, commandés il y a deux mois Zone Militaire",
-   "volet": "Presse",
-   "requetes": [
-    "DGA direction générale armement"
-   ]
-  },
-  {
-   "id": "ACT-ceef25eb53e1",
-   "titre": "Résultats de votre recherche sur (page 166/166)",
+   "id": "ACT-54083052e5a3",
+   "titre": "Résultats de votre recherche sur \"emploi\" (page 1/1)",
    "source": "Ministère des Armées",
    "site": "https://www.defense.gouv.fr",
-   "date": "2026-11-26",
-   "lien": "https://www.defense.gouv.fr/recherche?f%5B0%5D=organisme%3AAir&f%5B1%5D=organisme%3AGarde%20nationale&search_api_fulltext=&sort_by=search_api_relevance&sort_order=DESC&page=165",
-   "chapeau": "Résultats de votre recherche sur (page 166/166) Ministère des Armées",
+   "date": "2026-12-01",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMS1oYVNqd05wZUxKVS1jZFlTZzBjb05LWnd3bVJ6cDRaSGxNbDc0M3BZRFVaaVFHRXQwa3JpRnVIb1AxNzZPVkpIdzJ3VEY1WGo2Q0RJbGtGS09fWm55VEtMdmQzWmllZnlDdFBJZGJnaE9WQ0Z6SVdVYkEyZVpCbTVjc0lOMlBBTUZ2TWwtdGtTYm8wZjVsR1lyTVVQdGFtUHRiQ2dWVXBUeGFISEIya1o5OUh0RHJFYmh3ejhYa2VIemhSQmZDU0drajdiWWVTcmtXc2NlQU1Xb2ZaOGd2TnQtV3lJOTBuMkZ5em1tRFBXUVZxbVVab19zNU02YkdGenc?oc=5",
+   "chapeau": "Résultats de votre recherche sur \"emploi\" (page 1/1) Ministère des Armées",
    "volet": "Ministère des Armées / DGA",
    "requetes": [
     "site:defense.gouv.fr DGA"
    ]
   },
   {
-   "id": "ACT-9e95cc14d3e7",
-   "titre": "Résultats de votre recherche sur (page 144/144)",
+   "id": "ACT-b9fdac26a782",
+   "titre": "Résultats de votre recherche sur \"emploi\" (page 42/42)",
    "source": "Ministère des Armées",
    "site": "https://www.defense.gouv.fr",
-   "date": "2026-11-26",
-   "lien": "https://www.defense.gouv.fr/recherche?f%5B0%5D=organisme%3AArchives%20-%20nos%20bless%C3%A9s&f%5B1%5D=organisme%3ABEA-%C3%89&f%5B2%5D=organisme%3ASGA&search_api_fulltext=&page=143",
-   "chapeau": "Résultats de votre recherche sur (page 144/144) Ministère des Armées",
+   "date": "2026-12-01",
+   "lien": "https://www.defense.gouv.fr/recherche?f%5B0%5D=organisme%3AD%C3%A9fense%20Sud-Est&f%5B1%5D=organisme%3AMarine&f%5B2%5D=organisme%3AMinist%C3%A8re%20des%20Arm%C3%A9es&search_api_fulltext=emploi&page=41",
+   "chapeau": "Résultats de votre recherche sur \"emploi\" (page 42/42) Ministère des Armées",
    "volet": "Ministère des Armées / DGA",
    "requetes": [
     "site:defense.gouv.fr DGA"
    ]
   },
   {
-   "id": "ACT-e8637d7b183c",
-   "titre": "Le Maroc consolide le Plan d’autonomie au Sahara grâce à des investissements français à Dakhla et au désarmement du Polisario en Mauritanie",
-   "source": "Atalayar",
-   "site": "https://www.atalayar.com",
-   "date": "2026-11-24",
-   "lien": "https://www.atalayar.com/fr/politique/maroc-consolide-plan-d-autonomie-au-sahara-grace-des-investissements-francais-dakhla-et-au-desarmement-du-polisario-mauritanie/20261124125130230702.html",
-   "chapeau": "Le Maroc consolide le Plan d’autonomie au Sahara grâce à des investissements français à Dakhla et au désarmement du Polisario en Mauritanie Atalayar",
+   "id": "ACT-7a8f3179302b",
+   "titre": "Contenus associés",
+   "source": "Ministère des Armées",
+   "site": "https://www.defense.gouv.fr",
+   "date": "2026-12-01",
+   "lien": "https://www.defense.gouv.fr/contenus-associes?label%5B0%5D=737&label%5B1%5D=34&label%5B2%5D=78&page=4",
+   "chapeau": "Contenus associés Ministère des Armées",
+   "volet": "Ministère des Armées / DGA",
+   "requetes": [
+    "site:defense.gouv.fr DGA"
+   ]
+  },
+  {
+   "id": "ACT-74b66c5af5c7",
+   "titre": "Résultats de votre recherche sur \"cfmt\" (page 1/1)",
+   "source": "Ministère des Armées",
+   "site": "https://www.defense.gouv.fr",
+   "date": "2026-12-01",
+   "lien": "https://www.defense.gouv.fr/recherche?f%5B0%5D=organisme%3ASant%C3%A9&f%5B1%5D=type_de_contenu%3Acold_content&search_api_fulltext=cfmt",
+   "chapeau": "Résultats de votre recherche sur \"cfmt\" (page 1/1) Ministère des Armées",
+   "volet": "Ministère des Armées / DGA",
+   "requetes": [
+    "site:defense.gouv.fr DGA"
+   ]
+  },
+  {
+   "id": "ACT-33182c05347e",
+   "titre": "Call for General Members of the EU-Ukraine Drone Alliance - defence-industry-space.ec.europa.eu",
+   "source": "defence-industry-space.ec.europa.eu",
+   "site": "https://defence-industry-space.ec.europa.eu",
+   "date": "2026-12-01",
+   "lien": "https://defence-industry-space.ec.europa.eu/funding-opportunities/calls-proposals/call-general-members-eu-ukraine-drone-alliance_en",
+   "chapeau": "Call for General Members of the EU-Ukraine Drone Alliance defence-industry-space.ec.europa.eu",
+   "volet": "Commission européenne — DG Industrie de défense et espace",
+   "requetes": [
+    "site:defence-industry-space.ec.europa.eu"
+   ]
+  },
+  {
+   "id": "ACT-8a039f9702be",
+   "titre": "Launch Tour: Commissioner Kubilius visited Sweden and Italy in November - https://defence-industry-space.ec.europa.eu/",
+   "source": "https://defence-industry-space.ec.europa.eu/",
+   "site": "https://defence-industry-space.ec.europa.eu",
+   "date": "2026-12-01",
+   "lien": "https://defence-industry-space.ec.europa.eu/launch-tour-commissioner-kubilius-visited-sweden-and-italy-november-2026-12-01_en",
+   "chapeau": "Launch Tour: Commissioner Kubilius visited Sweden and Italy in November https://defence-industry-space.ec.europa.eu/",
+   "volet": "Commission européenne — DG Industrie de défense et espace",
+   "requetes": [
+    "site:defence-industry-space.ec.europa.eu"
+   ]
+  },
+  {
+   "id": "ACT-f8632b084428",
+   "titre": "DG DEFIS presents results of two highly anticipated STM studies to its stakeholders - https://defence-industry-space.ec.europa.eu/",
+   "source": "https://defence-industry-space.ec.europa.eu/",
+   "site": "https://defence-industry-space.ec.europa.eu",
+   "date": "2026-12-01",
+   "lien": "https://defence-industry-space.ec.europa.eu/dg-defis-presents-results-two-highly-anticipated-stm-studies-its-stakeholders-2026-12-01_en",
+   "chapeau": "DG DEFIS presents results of two highly anticipated STM studies to its stakeholders https://defence-industry-space.ec.europa.eu/",
+   "volet": "Commission européenne — DG Industrie de défense et espace",
+   "requetes": [
+    "site:defence-industry-space.ec.europa.eu"
+   ]
+  },
+  {
+   "id": "ACT-bed792d51d5c",
+   "titre": "Sabotages russes : l’ex-président estonien déplore l'inaction de l’Europe",
+   "source": "Yahoo Actualités",
+   "site": "https://fr.news.yahoo.com",
+   "date": "2026-11-30",
+   "lien": "https://fr.news.yahoo.com/sport/sabotages-russes-l-ex-pr%C3%A9sident-063237162.html",
+   "chapeau": "Sabotages russes : l’ex-président estonien déplore l'inaction de l’Europe Yahoo Actualités",
    "volet": "Presse",
    "requetes": [
     "industrie défense France Europe"
    ]
   },
   {
-   "id": "ACT-a925e1099ffa",
-   "titre": "Caroline Krykwinski : “Adapter nos modes de recrutement, en regardant les viviers qui correspondent à chaque compétence”",
-   "source": "acteurspublics.fr",
-   "site": "https://acteurspublics.fr",
-   "date": "2026-11-24",
-   "lien": "https://acteurspublics.fr/articles/caroline-krykwinski-contractuels-metallurgie/",
-   "chapeau": "Caroline Krykwinski : “Adapter nos modes de recrutement, en regardant les viviers qui correspondent à chaque compétence” acteurspublics.fr",
+   "id": "ACT-79c86c7218ae",
+   "titre": "« Le groupe ADP ne croît plus en France » : le plan du patron des aéroports parisiens pour remettre Orly et Roissy au centre du jeu",
+   "source": "Les Echos",
+   "site": "https://www.lesechos.fr",
+   "date": "2026-11-30",
+   "lien": "https://www.lesechos.fr/industrie-services/air-defense/le-groupe-adp-ne-croit-plus-en-france-le-plan-du-patron-des-aeroports-parisiens-pour-remettre-orly-et-roissy-au-centre-du-jeu-2265346",
+   "chapeau": "« Le groupe ADP ne croît plus en France » : le plan du patron des aéroports parisiens pour remettre Orly et Roissy au centre du jeu Les Echos",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-f9f662b4e364",
+   "titre": "Dépenses militaires en Europe : Quand la fuite en avant pèse sur la société et l’économie",
+   "source": "Le Jeune Indépendant",
+   "site": "https://www.jeune-independant.net",
+   "date": "2026-11-30",
+   "lien": "https://www.jeune-independant.net/depenses-militaires-en-europe-quand-la-fuite-en-avant-pese-sur-la-societe-et-leconomie/",
+   "chapeau": "Dépenses militaires en Europe : Quand la fuite en avant pèse sur la société et l’économie Le Jeune Indépendant",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-27100e93682a",
+   "titre": "La DGA évoque la piste de « robots humanoïdes dans des sous-marins »",
+   "source": "20 Minutes",
+   "site": "https://www.20minutes.fr",
+   "date": "2026-11-30",
+   "lien": "https://www.20minutes.fr/societe/4266928-20261130-robots-humanoides-sous-marins-piste-envisagee-direction-generale-armement",
+   "chapeau": "La DGA évoque la piste de « robots humanoïdes dans des sous-marins » 20 Minutes",
+   "volet": "Presse",
+   "requetes": [
+    "DGA direction générale armement"
+   ]
+  },
+  {
+   "id": "ACT-048c72860bbf",
+   "titre": "Commission launches call for General Members of the EU-Ukraine Drone Alliance - https://defence-industry-space.ec.europa.eu/",
+   "source": "https://defence-industry-space.ec.europa.eu/",
+   "site": "https://defence-industry-space.ec.europa.eu",
+   "date": "2026-11-30",
+   "lien": "https://defence-industry-space.ec.europa.eu/commission-launches-call-general-members-eu-ukraine-drone-alliance-2026-11-30_en",
+   "chapeau": "Commission launches call for General Members of the EU-Ukraine Drone Alliance https://defence-industry-space.ec.europa.eu/",
+   "volet": "Commission européenne — DG Industrie de défense et espace",
+   "requetes": [
+    "site:defence-industry-space.ec.europa.eu"
+   ]
+  },
+  {
+   "id": "ACT-c21d4b161c0d",
+   "titre": "Israël signe un important contrat d’armement en Argentine au détriment de la France",
+   "source": "i24NEWS",
+   "site": "https://www.i24news.tv",
+   "date": "2026-11-29",
+   "lien": "https://www.i24news.tv/fr/actu/international/artc-israel-signe-un-important-contrat-d-armement-en-argentine",
+   "chapeau": "Israël signe un important contrat d’armement en Argentine au détriment de la France i24NEWS",
+   "volet": "Presse",
+   "requetes": [
+    "matériels défense programme armement France"
+   ]
+  },
+  {
+   "id": "ACT-94997a0afcc5",
+   "titre": "PATMAR : le surcoût de 65 % de l’Airbus A321XLR impose-t-il de réexaminer le Falcon 10X de Dassault ? - Meta-Defense",
+   "source": "Meta-Defense",
+   "site": "https://meta-defense.fr",
+   "date": "2026-11-29",
+   "lien": "https://meta-defense.fr/2026/11/29/a321xlr-cout-patmar-hausse-65/",
+   "chapeau": "PATMAR : le surcoût de 65 % de l’Airbus A321XLR impose-t-il de réexaminer le Falcon 10X de Dassault ? Meta-Defense",
+   "volet": "Presse",
+   "requetes": [
+    "matériels défense programme armement France"
+   ]
+  },
+  {
+   "id": "ACT-e157baaee8c7",
+   "titre": "Pourquoi Harmattan AI mise sur le Maroc pour concevoir les armées du futur",
+   "source": "Medias24",
+   "site": "https://medias24.com",
+   "date": "2026-11-28",
+   "lien": "https://medias24.com/2026/11/28/pourquoi-harmattan-ai-mise-sur-le-maroc-pour-concevoir-les-armees-du-futur-1795985/",
+   "chapeau": "Pourquoi Harmattan AI mise sur le Maroc pour concevoir les armées du futur Medias24",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-419df6c45cce",
+   "titre": "CLIP ONERA 80 ANS",
+   "source": "Aerocontact.com",
+   "site": "https://www.aerocontact.com",
+   "date": "2026-11-27",
+   "lien": "https://www.aerocontact.com/videos/149397-clip-onera-80-ans",
+   "chapeau": "CLIP ONERA 80 ANS Aerocontact.com",
    "volet": "Presse",
    "requetes": [
     "DGA direction générale armement"
    ]
   }
  ],
- "textes": [],
- "jurisprudence": []
+ "textes": [
+  {
+   "id": "JORF-ECOM2631249V",
+   "origine": "JORF",
+   "nature": "AVIS",
+   "titre": "Avis relatif aux seuils de procédure et à la liste des autorités publiques centrales en droit de la commande publique (1)",
+   "date_publication": "2026-12-04",
+   "date_signature": "2999-01-01",
+   "ministere": "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique",
+   "nor": "ECOM2631249V",
+   "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055182842"
+  }
+ ],
+ "jurisprudence": [
+  {
+   "id": "JA-TA-2407371-2026-11-25",
+   "juridiction": "Tribunal Administratif de MELUN",
+   "niveau": "TA",
+   "numero": "2407371",
+   "date_decision": "2026-11-25",
+   "date_mise_en_ligne": "2026-11-28",
+   "type": "Décision",
+   "formation": "7ème chambre",
+   "publication_recueil": "",
+   "ecli": "",
+   "criteres": [
+    "L2322-7 CCP"
+   ],
+   "debut": "Vu la procédure suivante : I. Sous le n° 2407371, par une requête et trois mémoires, enregistrés les 17 juin 2024, 21 janvier 2026, 11 mars 2026 et 1er avril 2026, l’Association pour la préservation du cadre de vie à Noiseau et Mme T... O..., représentées par Me Phan, demandent au tribunal : 1°) d’annuler la délibération du 24 janvier 2024 par laquelle le conseil d’administration de l’Agence publique pour l’immobilier de la justice (APIJ) a arrêté le principe et les conditions de réalisation de l’établissement pénitentiaire de Noiseau ; 2°) d’annuler l’arrêté du 18 mai 2024 par lequel la préfète du Val-de-Marne a qualifié de projet d’intérêt général la construction de l’établissement pénitentiaire du Val‑de‑Marne sur le territoire des communes de Noiseau et de La Queue‑en‑Brie ; 3°) de mettre à la charge solidaire de l’Etat et de l’APIJ une somme de 3 000 euros au titre des dispositions de l’article L. 761-1 du code de justice administrative. Elles soutiennent que : En ce qui concerne la légalité de la délibération du 24 janvier 2024 : - cette délibération est entachée d’un vice d’incompétence : elle aurait dû émaner d’un membre du gouvernement ; en tout état de cause, l’APIJ n’a pas été régulièrement habilitée pour adopter la délibération contestée ; - elle est entachée de vices de procédure : la composition du conseil d’administration était irrégulière ; il n’est pas justifié que les membres du conseil d’administration auraient été régulièrement convoqués et auraient pu pre",
+   "passage": "e l’article 4 du décret du 22 février 2006 relatif au statut de l'agence publique pour l'immobilier de la justice : « Lorsque l'agence agit pour le compte de l'Etat ou d'un de ses établissements publics, en qualité de mandataire, les missions qui lui sont confiées sont définies, dans les conditions mentionnées aux articles L. 2422-5 à L. 2322-7 du code de la commande publique, par une convention de mandat conclue entre l'agence et le garde des sceaux, ministre de la justice, ainsi que, le cas échéant, le ministre dont dépend le service auquel l'immeuble est affecté ou l'établissement public intéressé. / (…) / Lorsque l'agence agit en qualité de maître d'ouvrage pour le compte de l'Etat ou ré",
+   "dispositif": " Article 1er : Les interventions de la commune d’Ormesson-sur-Marne au soutien des requêtes n°s 2407371, 2408057, 2408058 et 2413189 sont admises. Article 2 : L’intervention de la commune de Sucy-en-Brie au soutien de la requête n° 2407371 est admise. Article 3 : Les requêtes n°s 2407371, 2408057, 2408058, 2408102, 2408825, 2413189 et 2414127 sont rejetées. Article 4 : Les conclusions présentées par l’APIJ sur le fondement des dispositions de l’article L. 761-1 du code de justice administrative sont rejetées. Article 5 : Les conclusions présentées par l’Etat sur le fondement des dispositions de l’article L. 761-1 du code de justice administrative sont rejetées. Article 6 : Le présent jugement sera notifié à l’Association pour la préservation du cadre de vie à Noiseau, à Mme O..., à la commune de Noiseau, à la commune de La Queue-en-Brie, à l’établissement public territorial Grand Paris Sud Est Avenir, à la commune de Sucy-en-Brie, au département du Val-de-Marne, à l’Association rurale de protection du cadre de vie, de l’habitat et de l’environnement, désignée requérante unique dans l’instance n° 2414127, à la commune d’Ormesson-sur-Marne, à l’Agence publique pour l’immobilier de la",
+   "lien": "https://opendata.justice-administrative.fr/"
+  },
+  {
+   "id": "JA-TA-2408057-2026-11-25",
+   "juridiction": "Tribunal Administratif de MELUN",
+   "niveau": "TA",
+   "numero": "2408057",
+   "date_decision": "2026-11-25",
+   "date_mise_en_ligne": "2026-11-28",
+   "type": "Décision",
+   "formation": "7ème chambre",
+   "publication_recueil": "",
+   "ecli": "",
+   "criteres": [
+    "L2322-7 CCP"
+   ],
+   "debut": "Vu la procédure suivante : I. Sous le n° 2407371, par une requête et trois mémoires, enregistrés les 17 juin 2024, 21 janvier 2026, 11 mars 2026 et 1er avril 2026, l’Association pour la préservation du cadre de vie à Noiseau et Mme W... G..., représentées par Me Phan, demandent au tribunal : 1°) d’annuler la délibération du 24 janvier 2024 par laquelle le conseil d’administration de l’Agence publique pour l’immobilier de la justice (APIJ) a arrêté le principe et les conditions de réalisation de l’établissement pénitentiaire de Noiseau ; 2°) d’annuler l’arrêté du 18 mai 2024 par lequel la préfète du Val-de-Marne a qualifié de projet d’intérêt général la construction de l’établissement pénitentiaire du Val‑de‑Marne sur le territoire des communes de Noiseau et de La Queue‑en‑Brie ; 3°) de mettre à la charge solidaire de l’Etat et de l’APIJ une somme de 3 000 euros au titre des dispositions de l’article L. 761-1 du code de justice administrative. Elles soutiennent que : En ce qui concerne la légalité de la délibération du 24 janvier 2024 : - cette délibération est entachée d’un vice d’incompétence : elle aurait dû émaner d’un membre du gouvernement ; en tout état de cause, l’APIJ n’a pas été régulièrement habilitée pour adopter la délibération contestée ; - elle est entachée de vices de procédure : la composition du conseil d’administration était irrégulière ; il n’est pas justifié que les membres du conseil d’administration auraient été régulièrement convoqués et auraient pu pre",
+   "passage": "e l’article 4 du décret du 22 février 2006 relatif au statut de l'agence publique pour l'immobilier de la justice : « Lorsque l'agence agit pour le compte de l'Etat ou d'un de ses établissements publics, en qualité de mandataire, les missions qui lui sont confiées sont définies, dans les conditions mentionnées aux articles L. 2422-5 à L. 2322-7 du code de la commande publique, par une convention de mandat conclue entre l'agence et le garde des sceaux, ministre de la justice, ainsi que, le cas échéant, le ministre dont dépend le service auquel l'immeuble est affecté ou l'établissement public intéressé. / (…) / Lorsque l'agence agit en qualité de maître d'ouvrage pour le compte de l'Etat ou ré",
+   "dispositif": " Article 1er : Les interventions de la commune d’Ormesson-sur-Marne au soutien des requêtes n°s 2407371, 2408057, 2408058 et 2413189 sont admises. Article 2 : L’intervention de la commune de Sucy-en-Brie au soutien de la requête n° 2407371 est admise. Article 3 : Les requêtes n°s 2407371, 2408057, 2408058, 2408102, 2408825, 2413189 et 2414127 sont rejetées. Article 4 : Les conclusions présentées par l’APIJ sur le fondement des dispositions de l’article L. 761-1 du code de justice administrative sont rejetées. Article 5 : Les conclusions présentées par l’Etat sur le fondement des dispositions de l’article L. 761-1 du code de justice administrative sont rejetées. Article 6 : Le présent jugement sera notifié à l’Association pour la préservation du cadre de vie à Noiseau, à Mme G..., à la commune de Noiseau, à la commune de La Queue-en-Brie, à l’établissement public territorial Grand Paris Sud Est Avenir, à la commune de Sucy-en-Brie, au département du Val-de-Marne, à l’Association rurale de protection du cadre de vie, de l’habitat et de l’environnement, désignée requérante unique dans l’instance n° 2414127, à la commune d’Ormesson-sur-Marne, à l’Agence publique pour l’immobilier de la",
+   "lien": "https://opendata.justice-administrative.fr/"
+  },
+  {
+   "id": "JA-TA-2408058-2026-11-25",
+   "juridiction": "Tribunal Administratif de MELUN",
+   "niveau": "TA",
+   "numero": "2408058",
+   "date_decision": "2026-11-25",
+   "date_mise_en_ligne": "2026-11-28",
+   "type": "Décision",
+   "formation": "7ème chambre",
+   "publication_recueil": "",
+   "ecli": "",
+   "criteres": [
+    "L2322-7 CCP"
+   ],
+   "debut": "Vu la procédure suivante : I. Sous le n° 2407371, par une requête et trois mémoires, enregistrés les 17 juin 2024, 21 janvier 2026, 11 mars 2026 et 1er avril 2026, l’Association pour la préservation du cadre de vie à Noiseau et Mme F... P..., représentées par Me Phan, demandent au tribunal : 1°) d’annuler la délibération du 24 janvier 2024 par laquelle le conseil d’administration de l’Agence publique pour l’immobilier de la justice (APIJ) a arrêté le principe et les conditions de réalisation de l’établissement pénitentiaire de Noiseau ; 2°) d’annuler l’arrêté du 18 mai 2024 par lequel la préfète du Val-de-Marne a qualifié de projet d’intérêt général la construction de l’établissement pénitentiaire du Val‑de‑Marne sur le territoire des communes de Noiseau et de La Queue‑en‑Brie ; 3°) de mettre à la charge solidaire de l’Etat et de l’APIJ une somme de 3 000 euros au titre des dispositions de l’article L. 761-1 du code de justice administrative. Elles soutiennent que : En ce qui concerne la légalité de la délibération du 24 janvier 2024 : - cette délibération est entachée d’un vice d’incompétence : elle aurait dû émaner d’un membre du gouvernement ; en tout état de cause, l’APIJ n’a pas été régulièrement habilitée pour adopter la délibération contestée ; - elle est entachée de vices de procédure : la composition du conseil d’administration était irrégulière ; il n’est pas justifié que les membres du conseil d’administration auraient été régulièrement convoqués et auraient pu pre",
+   "passage": "e l’article 4 du décret du 22 février 2006 relatif au statut de l'agence publique pour l'immobilier de la justice : « Lorsque l'agence agit pour le compte de l'Etat ou d'un de ses établissements publics, en qualité de mandataire, les missions qui lui sont confiées sont définies, dans les conditions mentionnées aux articles L. 2422-5 à L. 2322-7 du code de la commande publique, par une convention de mandat conclue entre l'agence et le garde des sceaux, ministre de la justice, ainsi que, le cas échéant, le ministre dont dépend le service auquel l'immeuble est affecté ou l'établissement public intéressé. / (…) / Lorsque l'agence agit en qualité de maître d'ouvrage pour le compte de l'Etat ou ré",
+   "dispositif": " Article 1er : Les interventions de la commune d’Ormesson-sur-Marne au soutien des requêtes n°s 2407371, 2408057, 2408058 et 2413189 sont admises. Article 2 : L’intervention de la commune de Sucy-en-Brie au soutien de la requête n° 2407371 est admise. Article 3 : Les requêtes n°s 2407371, 2408057, 2408058, 2408102, 2408825, 2413189 et 2414127 sont rejetées. Article 4 : Les conclusions présentées par l’APIJ sur le fondement des dispositions de l’article L. 761-1 du code de justice administrative sont rejetées. Article 5 : Les conclusions présentées par l’Etat sur le fondement des dispositions de l’article L. 761-1 du code de justice administrative sont rejetées. Article 6 : Le présent jugement sera notifié à l’Association pour la préservation du cadre de vie à Noiseau, à Mme P..., à la commune de Noiseau, à la commune de La Queue-en-Brie, à l’établissement public territorial Grand Paris Sud Est Avenir, à la commune de Sucy-en-Brie, au département du Val-de-Marne, à l’Association rurale de protection du cadre de vie, de l’habitat et de l’environnement, désignée requérante unique dans l’instance n° 2414127, à la commune d’Ormesson-sur-Marne, à l’Agence publique pour l’immobilier de la",
+   "lien": "https://opendata.justice-administrative.fr/"
+  },
+  {
+   "id": "JA-TA-2408102-2026-11-25",
+   "juridiction": "Tribunal Administratif de MELUN",
+   "niveau": "TA",
+   "numero": "2408102",
+   "date_decision": "2026-11-25",
+   "date_mise_en_ligne": "2026-11-28",
+   "type": "Décision",
+   "formation": "7ème chambre",
+   "publication_recueil": "",
+   "ecli": "",
+   "criteres": [
+    "L2322-7 CCP"
+   ],
+   "debut": "Vu la procédure suivante : I. Sous le n° 2407371, par une requête et trois mémoires, enregistrés les 17 juin 2024, 21 janvier 2026, 11 mars 2026 et 1er avril 2026, l’Association pour la préservation du cadre de vie à Noiseau et Mme T... E..., représentées par Me Phan, demandent au tribunal : 1°) d’annuler la délibération du 24 janvier 2024 par laquelle le conseil d’administration de l’Agence publique pour l’immobilier de la justice (APIJ) a arrêté le principe et les conditions de réalisation de l’établissement pénitentiaire de Noiseau ; 2°) d’annuler l’arrêté du 18 mai 2024 par lequel la préfète du Val-de-Marne a qualifié de projet d’intérêt général la construction de l’établissement pénitentiaire du Val‑de‑Marne sur le territoire des communes de Noiseau et de La Queue‑en‑Brie ; 3°) de mettre à la charge solidaire de l’Etat et de l’APIJ une somme de 3 000 euros au titre des dispositions de l’article L. 761-1 du code de justice administrative. Elles soutiennent que : En ce qui concerne la légalité de la délibération du 24 janvier 2024 : - cette délibération est entachée d’un vice d’incompétence : elle aurait dû émaner d’un membre du gouvernement ; en tout état de cause, l’APIJ n’a pas été régulièrement habilitée pour adopter la délibération contestée ; - elle est entachée de vices de procédure : la composition du conseil d’administration était irrégulière ; il n’est pas justifié que les membres du conseil d’administration auraient été régulièrement convoqués et auraient pu pre",
+   "passage": "e l’article 4 du décret du 22 février 2006 relatif au statut de l'agence publique pour l'immobilier de la justice : « Lorsque l'agence agit pour le compte de l'Etat ou d'un de ses établissements publics, en qualité de mandataire, les missions qui lui sont confiées sont définies, dans les conditions mentionnées aux articles L. 2422-5 à L. 2322-7 du code de la commande publique, par une convention de mandat conclue entre l'agence et le garde des sceaux, ministre de la justice, ainsi que, le cas échéant, le ministre dont dépend le service auquel l'immeuble est affecté ou l'établissement public intéressé. / (…) / Lorsque l'agence agit en qualité de maître d'ouvrage pour le compte de l'Etat ou ré",
+   "dispositif": " Article 1er : Les interventions de la commune d’Ormesson-sur-Marne au soutien des requêtes n°s 2407371, 2408057, 2408058 et 2413189 sont admises. Article 2 : L’intervention de la commune de Sucy-en-Brie au soutien de la requête n° 2407371 est admise. Article 3 : Les requêtes n°s 2407371, 2408057, 2408058, 2408102, 2408825, 2413189 et 2414127 sont rejetées. Article 4 : Les conclusions présentées par l’APIJ sur le fondement des dispositions de l’article L. 761-1 du code de justice administrative sont rejetées. Article 5 : Les conclusions présentées par l’Etat sur le fondement des dispositions de l’article L. 761-1 du code de justice administrative sont rejetées. Article 6 : Le présent jugement sera notifié à l’Association pour la préservation du cadre de vie à Noiseau, à Mme E..., à la commune de Noiseau, à la commune de La Queue-en-Brie, à l’établissement public territorial Grand Paris Sud Est Avenir, à la commune de Sucy-en-Brie, au département du Val-de-Marne, à l’Association rurale de protection du cadre de vie, de l’habitat et de l’environnement, désignée requérante unique dans l’instance n° 2414127, à la commune d’Ormesson-sur-Marne, à l’Agence publique pour l’immobilier de la",
+   "lien": "https://opendata.justice-administrative.fr/"
+  },
+  {
+   "id": "JA-TA-2408825-2026-11-25",
+   "juridiction": "Tribunal Administratif de MELUN",
+   "niveau": "TA",
+   "numero": "2408825",
+   "date_decision": "2026-11-25",
+   "date_mise_en_ligne": "2026-11-28",
+   "type": "Décision",
+   "formation": "7ème chambre",
+   "publication_recueil": "",
+   "ecli": "",
+   "criteres": [
+    "L2322-7 CCP"
+   ],
+   "debut": "Vu la procédure suivante : I. Sous le n° 2407371, par une requête et trois mémoires, enregistrés les 17 juin 2024, 21 janvier 2026, 11 mars 2026 et 1er avril 2026, l’Association pour la préservation du cadre de vie à Noiseau et Mme I... K..., représentées par Me Phan, demandent au tribunal : 1°) d’annuler la délibération du 24 janvier 2024 par laquelle le conseil d’administration de l’Agence publique pour l’immobilier de la justice (APIJ) a arrêté le principe et les conditions de réalisation de l’établissement pénitentiaire de Noiseau ; 2°) d’annuler l’arrêté du 18 mai 2024 par lequel la préfète du Val-de-Marne a qualifié de projet d’intérêt général la construction de l’établissement pénitentiaire du Val‑de‑Marne sur le territoire des communes de Noiseau et de La Queue‑en‑Brie ; 3°) de mettre à la charge solidaire de l’Etat et de l’APIJ une somme de 3 000 euros au titre des dispositions de l’article L. 761-1 du code de justice administrative. Elles soutiennent que : En ce qui concerne la légalité de la délibération du 24 janvier 2024 : - cette délibération est entachée d’un vice d’incompétence : elle aurait dû émaner d’un membre du gouvernement ; en tout état de cause, l’APIJ n’a pas été régulièrement habilitée pour adopter la délibération contestée ; - elle est entachée de vices de procédure : la composition du conseil d’administration était irrégulière ; il n’est pas justifié que les membres du conseil d’administration auraient été régulièrement convoqués et auraient pu pre",
+   "passage": "e l’article 4 du décret du 22 février 2006 relatif au statut de l'agence publique pour l'immobilier de la justice : « Lorsque l'agence agit pour le compte de l'Etat ou d'un de ses établissements publics, en qualité de mandataire, les missions qui lui sont confiées sont définies, dans les conditions mentionnées aux articles L. 2422-5 à L. 2322-7 du code de la commande publique, par une convention de mandat conclue entre l'agence et le garde des sceaux, ministre de la justice, ainsi que, le cas échéant, le ministre dont dépend le service auquel l'immeuble est affecté ou l'établissement public intéressé. / (…) / Lorsque l'agence agit en qualité de maître d'ouvrage pour le compte de l'Etat ou ré",
+   "dispositif": " Article 1er : Les interventions de la commune d’Ormesson-sur-Marne au soutien des requêtes n°s 2407371, 2408057, 2408058 et 2413189 sont admises. Article 2 : L’intervention de la commune de Sucy-en-Brie au soutien de la requête n° 2407371 est admise. Article 3 : Les requêtes n°s 2407371, 2408057, 2408058, 2408102, 2408825, 2413189 et 2414127 sont rejetées. Article 4 : Les conclusions présentées par l’APIJ sur le fondement des dispositions de l’article L. 761-1 du code de justice administrative sont rejetées. Article 5 : Les conclusions présentées par l’Etat sur le fondement des dispositions de l’article L. 761-1 du code de justice administrative sont rejetées. Article 6 : Le présent jugement sera notifié à l’Association pour la préservation du cadre de vie à Noiseau, à Mme K..., à la commune de Noiseau, à la commune de La Queue-en-Brie, à l’établissement public territorial Grand Paris Sud Est Avenir, à la commune de Sucy-en-Brie, au département du Val-de-Marne, à l’Association rurale de protection du cadre de vie, de l’habitat et de l’environnement, désignée requérante unique dans l’instance n° 2414127, à la commune d’Ormesson-sur-Marne, à l’Agence publique pour l’immobilier de la",
+   "lien": "https://opendata.justice-administrative.fr/"
+  },
+  {
+   "id": "JA-TA-2413189-2026-11-25",
+   "juridiction": "Tribunal Administratif de MELUN",
+   "niveau": "TA",
+   "numero": "2413189",
+   "date_decision": "2026-11-25",
+   "date_mise_en_ligne": "2026-11-28",
+   "type": "Décision",
+   "formation": "7ème chambre",
+   "publication_recueil": "",
+   "ecli": "",
+   "criteres": [
+    "L2322-7 CCP"
+   ],
+   "debut": "Vu la procédure suivante : I. Sous le n° 2407371, par une requête et trois mémoires, enregistrés les 17 juin 2024, 21 janvier 2026, 11 mars 2026 et 1er avril 2026, l’Association pour la préservation du cadre de vie à Noiseau et Mme Q... H..., représentées par Me Phan, demandent au tribunal : 1°) d’annuler la délibération du 24 janvier 2024 par laquelle le conseil d’administration de l’Agence publique pour l’immobilier de la justice (APIJ) a arrêté le principe et les conditions de réalisation de l’établissement pénitentiaire de Noiseau ; 2°) d’annuler l’arrêté du 18 mai 2024 par lequel la préfète du Val-de-Marne a qualifié de projet d’intérêt général la construction de l’établissement pénitentiaire du Val‑de‑Marne sur le territoire des communes de Noiseau et de La Queue‑en‑Brie ; 3°) de mettre à la charge solidaire de l’Etat et de l’APIJ une somme de 3 000 euros au titre des dispositions de l’article L. 761-1 du code de justice administrative. Elles soutiennent que : En ce qui concerne la légalité de la délibération du 24 janvier 2024 : - cette délibération est entachée d’un vice d’incompétence : elle aurait dû émaner d’un membre du gouvernement ; en tout état de cause, l’APIJ n’a pas été régulièrement habilitée pour adopter la délibération contestée ; - elle est entachée de vices de procédure : la composition du conseil d’administration était irrégulière ; il n’est pas justifié que les membres du conseil d’administration auraient été régulièrement convoqués et auraient pu pre",
+   "passage": "e l’article 4 du décret du 22 février 2006 relatif au statut de l'agence publique pour l'immobilier de la justice : « Lorsque l'agence agit pour le compte de l'Etat ou d'un de ses établissements publics, en qualité de mandataire, les missions qui lui sont confiées sont définies, dans les conditions mentionnées aux articles L. 2422-5 à L. 2322-7 du code de la commande publique, par une convention de mandat conclue entre l'agence et le garde des sceaux, ministre de la justice, ainsi que, le cas échéant, le ministre dont dépend le service auquel l'immeuble est affecté ou l'établissement public intéressé. / (…) / Lorsque l'agence agit en qualité de maître d'ouvrage pour le compte de l'Etat ou ré",
+   "dispositif": " Article 1er : Les interventions de la commune d’Ormesson-sur-Marne au soutien des requêtes n°s 2407371, 2408057, 2408058 et 2413189 sont admises. Article 2 : L’intervention de la commune de Sucy-en-Brie au soutien de la requête n° 2407371 est admise. Article 3 : Les requêtes n°s 2407371, 2408057, 2408058, 2408102, 2408825, 2413189 et 2414127 sont rejetées. Article 4 : Les conclusions présentées par l’APIJ sur le fondement des dispositions de l’article L. 761-1 du code de justice administrative sont rejetées. Article 5 : Les conclusions présentées par l’Etat sur le fondement des dispositions de l’article L. 761-1 du code de justice administrative sont rejetées. Article 6 : Le présent jugement sera notifié à l’Association pour la préservation du cadre de vie à Noiseau, à Mme H..., à la commune de Noiseau, à la commune de La Queue-en-Brie, à l’établissement public territorial Grand Paris Sud Est Avenir, à la commune de Sucy-en-Brie, au département du Val-de-Marne, à l’Association rurale de protection du cadre de vie, de l’habitat et de l’environnement, désignée requérante unique dans l’instance n° 2414127, à la commune d’Ormesson-sur-Marne, à l’Agence publique pour l’immobilier de la",
+   "lien": "https://opendata.justice-administrative.fr/"
+  },
+  {
+   "id": "JA-TA-2414127-2026-11-25",
+   "juridiction": "Tribunal Administratif de MELUN",
+   "niveau": "TA",
+   "numero": "2414127",
+   "date_decision": "2026-11-25",
+   "date_mise_en_ligne": "2026-11-28",
+   "type": "Décision",
+   "formation": "7ème chambre",
+   "publication_recueil": "",
+   "ecli": "",
+   "criteres": [
+    "L2322-7 CCP"
+   ],
+   "debut": "Vu la procédure suivante : I. Sous le n° 2407371, par une requête et trois mémoires, enregistrés les 17 juin 2024, 21 janvier 2026, 11 mars 2026 et 1er avril 2026, l’Association pour la préservation du cadre de vie à Noiseau et Mme D... Z..., représentées par Me Phan, demandent au tribunal : 1°) d’annuler la délibération du 24 janvier 2024 par laquelle le conseil d’administration de l’Agence publique pour l’immobilier de la justice (APIJ) a arrêté le principe et les conditions de réalisation de l’établissement pénitentiaire de Noiseau ; 2°) d’annuler l’arrêté du 18 mai 2024 par lequel la préfète du Val-de-Marne a qualifié de projet d’intérêt général la construction de l’établissement pénitentiaire du Val‑de‑Marne sur le territoire des communes de Noiseau et de La Queue‑en‑Brie ; 3°) de mettre à la charge solidaire de l’Etat et de l’APIJ une somme de 3 000 euros au titre des dispositions de l’article L. 761-1 du code de justice administrative. Elles soutiennent que : En ce qui concerne la légalité de la délibération du 24 janvier 2024 : - cette délibération est entachée d’un vice d’incompétence : elle aurait dû émaner d’un membre du gouvernement ; en tout état de cause, l’APIJ n’a pas été régulièrement habilitée pour adopter la délibération contestée ; - elle est entachée de vices de procédure : la composition du conseil d’administration était irrégulière ; il n’est pas justifié que les membres du conseil d’administration auraient été régulièrement convoqués et auraient pu pre",
+   "passage": "e l’article 4 du décret du 22 février 2006 relatif au statut de l'agence publique pour l'immobilier de la justice : « Lorsque l'agence agit pour le compte de l'Etat ou d'un de ses établissements publics, en qualité de mandataire, les missions qui lui sont confiées sont définies, dans les conditions mentionnées aux articles L. 2422-5 à L. 2322-7 du code de la commande publique, par une convention de mandat conclue entre l'agence et le garde des sceaux, ministre de la justice, ainsi que, le cas échéant, le ministre dont dépend le service auquel l'immeuble est affecté ou l'établissement public intéressé. / (…) / Lorsque l'agence agit en qualité de maître d'ouvrage pour le compte de l'Etat ou ré",
+   "dispositif": " Article 1er : Les interventions de la commune d’Ormesson-sur-Marne au soutien des requêtes n°s 2407371, 2408057, 2408058 et 2413189 sont admises. Article 2 : L’intervention de la commune de Sucy-en-Brie au soutien de la requête n° 2407371 est admise. Article 3 : Les requêtes n°s 2407371, 2408057, 2408058, 2408102, 2408825, 2413189 et 2414127 sont rejetées. Article 4 : Les conclusions présentées par l’APIJ sur le fondement des dispositions de l’article L. 761-1 du code de justice administrative sont rejetées. Article 5 : Les conclusions présentées par l’Etat sur le fondement des dispositions de l’article L. 761-1 du code de justice administrative sont rejetées. Article 6 : Le présent jugement sera notifié à l’Association pour la préservation du cadre de vie à Noiseau, à Mme Z..., à la commune de Noiseau, à la commune de La Queue-en-Brie, à l’établissement public territorial Grand Paris Sud Est Avenir, à la commune de Sucy-en-Brie, au département du Val-de-Marne, à l’Association rurale de protection du cadre de vie, de l’habitat et de l’environnement, désignée requérante unique dans l’instance n° 2414127, à la commune d’Ormesson-sur-Marne, à l’Agence publique pour l’immobilier de la",
+   "lien": "https://opendata.justice-administrative.fr/"
+  }
+ ]
 }
