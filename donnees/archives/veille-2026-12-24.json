@@ -1,0 +1,813 @@
+{
+ "genere_le": "2026-12-24T11:49:02+00:00",
+ "periode": {
+  "du": "2026-12-17",
+  "au": "2026-12-24"
+ },
+ "sources": {
+  "Actualités (Google Actualités)": {
+   "statut": "ok",
+   "retenus": 58,
+   "deja_transmis": 47
+  },
+  "Journal officiel (DILA)": {
+   "statut": "ok",
+   "retenus": 1,
+   "deja_transmis": 2,
+   "documents_lus": 1987
+  },
+  "Journal officiel de l'Union": {
+   "statut": "ok",
+   "retenus": 0,
+   "deja_transmis": 0
+  },
+  "Justice administrative": {
+   "statut": "ok",
+   "retenus": 0,
+   "deja_transmis": 0,
+   "documents_lus": 62792
+  },
+  "Conseil constitutionnel": {
+   "statut": "ok",
+   "retenus": 0,
+   "deja_transmis": 0
+  },
+  "Cour de justice et Tribunal de l'UE": {
+   "statut": "ok",
+   "retenus": 0,
+   "deja_transmis": 0
+  }
+ },
+ "actualites": [
+  {
+   "id": "ACT-edc2579eafce",
+   "titre": "Le projet de loi sur la base industrielle et technologique de défense adopté par les députés - APS",
+   "source": "APS - Agence de Presse Sénégalaise",
+   "site": "https://aps.sn",
+   "date": "2026-12-24",
+   "lien": "https://aps.sn/le-projet-de-loi-sur-la-base-industrielle-et-technologique-de-defense-adopte-par-les-deputes/",
+   "chapeau": "Le projet de loi sur la base industrielle et technologique de défense adopté par les députés APS - Agence de Presse Sénégalaise",
+   "volet": "Presse",
+   "requetes": [
+    "BITD base industrielle technologique de défense"
+   ]
+  },
+  {
+   "id": "ACT-a909c8951b57",
+   "titre": "BITD : Mamoudou Ibra Kane offre un « dîner de Noël » à l’Armée sénégalaise",
+   "source": "Senego.com",
+   "site": "https://senego.com",
+   "date": "2026-12-24",
+   "lien": "https://senego.com/bitd-mamoudou-ibra-kane-offre-un-diner-de-noel-a-larmee-senegalaise_2038159.html",
+   "chapeau": "BITD : Mamoudou Ibra Kane offre un « dîner de Noël » à l’Armée sénégalaise Senego.com",
+   "volet": "Presse",
+   "requetes": [
+    "BITD base industrielle technologique de défense"
+   ]
+  },
+  {
+   "id": "ACT-55ef1ae53705",
+   "titre": "Sabotages russes : l'Europe peut-elle protéger son industrie de défense ?",
+   "source": "Euronews.com",
+   "site": "https://fr.euronews.com",
+   "date": "2026-12-24",
+   "lien": "https://fr.euronews.com/2026/12/24/sabotages-russes-leurope-peut-elle-proteger-son-industrie-de-defense",
+   "chapeau": "Sabotages russes : l'Europe peut-elle protéger son industrie de défense ? Euronews.com",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-6723fe26cca7",
+   "titre": "La Türkiye, essentielle à l’avenir industriel de l’Europe, met en garde un ministre turc",
+   "source": "TRT Français",
+   "site": "https://www.trtfrancais.com",
+   "date": "2026-12-24",
+   "lien": "https://www.trtfrancais.com/article/ae70d8d325fd",
+   "chapeau": "La Türkiye, essentielle à l’avenir industriel de l’Europe, met en garde un ministre turc TRT Français",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-fb3ed181427a",
+   "titre": "Le Royaume-Uni interdit le survol de plus de 150 nouveaux sites militaires par des drones après une série d'incidents",
+   "source": "Le Temps",
+   "site": "https://www.letemps.ch",
+   "date": "2026-12-24",
+   "lien": "https://www.letemps.ch/monde/europe/le-royaume-uni-interdit-le-survol-de-plus-de-150-nouveaux-sites-militaires-par-des-drones-apres-une-serie-d-incidents",
+   "chapeau": "Le Royaume-Uni interdit le survol de plus de 150 nouveaux sites militaires par des drones après une série d'incidents Le Temps",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-0ac8275b8fea",
+   "titre": "Île-de-France : un homme jette par la fenêtre deux bébés de son ex-compagne",
+   "source": "Euronews.com",
+   "site": "https://fr.euronews.com",
+   "date": "2026-12-24",
+   "lien": "https://fr.euronews.com/2026/12/24/ile-de-france-un-homme-jette-par-la-fenetre-deux-bebes-de-son-ex-compagne",
+   "chapeau": "Île-de-France : un homme jette par la fenêtre deux bébés de son ex-compagne Euronews.com",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-8a550d4f39ae",
+   "titre": "La Suisse commande pour 500 millions de francs d’armement et en avait prévu 800 millions",
+   "source": "Économie Matin",
+   "site": "https://www.economiematin.fr",
+   "date": "2026-12-24",
+   "lien": "https://www.economiematin.fr/armement-suisse-rheinmetall-500-millions-skyranger",
+   "chapeau": "La Suisse commande pour 500 millions de francs d’armement et en avait prévu 800 millions Économie Matin",
+   "volet": "Presse",
+   "requetes": [
+    "matériels défense programme armement France"
+   ]
+  },
+  {
+   "id": "ACT-1777ce0750c2",
+   "titre": "Base industrielle et technologique de défense : l’Assemblée nationale adopte le projet de loi à l’unanimité",
+   "source": "Pressafrik",
+   "site": "https://www.pressafrik.com",
+   "date": "2026-12-23",
+   "lien": "https://www.pressafrik.com/Base-industrielle-et-technologique-de-defense-l-Assemblee-nationale-adopte-le-projet-de-loi-a-l-unanimite_a316604.html",
+   "chapeau": "Base industrielle et technologique de défense : l’Assemblée nationale adopte le projet de loi à l’unanimité Pressafrik",
+   "volet": "Presse",
+   "requetes": [
+    "BITD base industrielle technologique de défense"
+   ]
+  },
+  {
+   "id": "ACT-ac0eddda09f4",
+   "titre": "Assemblée nationale : la loi sur la base industrielle de défense adoptée à l'unanimité",
+   "source": "Ndarinfo",
+   "site": "https://www.ndarinfo.com",
+   "date": "2026-12-23",
+   "lien": "https://www.ndarinfo.com/Assemblee-nationale-la-loi-sur-la-base-industrielle-de-defense-adoptee-a-l-unanimite_a47651.html",
+   "chapeau": "Assemblée nationale : la loi sur la base industrielle de défense adoptée à l'unanimité Ndarinfo",
+   "volet": "Presse",
+   "requetes": [
+    "BITD base industrielle technologique de défense"
+   ]
+  },
+  {
+   "id": "ACT-a863d7853dd1",
+   "titre": "Défense : l’Assemblée nationale adopte à l’unanimité le projet de loi d’orientation sur la BITD",
+   "source": "Senego.com",
+   "site": "https://senego.com",
+   "date": "2026-12-23",
+   "lien": "https://senego.com/defense-lassemblee-nationale-adopte-a-lunanimite-le-projet-de-loi-dorientation-sur-la-bitd_2038041.html",
+   "chapeau": "Défense : l’Assemblée nationale adopte à l’unanimité le projet de loi d’orientation sur la BITD Senego.com",
+   "volet": "Presse",
+   "requetes": [
+    "BITD base industrielle technologique de défense"
+   ]
+  },
+  {
+   "id": "ACT-480d1b0c797e",
+   "titre": "Base industrielle de défense : des députés émettent des réserves sur le financement et le contrôle parlementaire",
+   "source": "Pressafrik",
+   "site": "https://www.pressafrik.com",
+   "date": "2026-12-23",
+   "lien": "https://www.pressafrik.com/Base-industrielle-de-defense-des-deputes-emettent-des-reserves-sur-le-financement-et-le-controle-parlementaire_a316588.html",
+   "chapeau": "Base industrielle de défense : des députés émettent des réserves sur le financement et le contrôle parlementaire Pressafrik",
+   "volet": "Presse",
+   "requetes": [
+    "BITD base industrielle technologique de défense"
+   ]
+  },
+  {
+   "id": "ACT-d2159108ff35",
+   "titre": "Base industrielle et technologique de défense : le ministre Yankhoba Diémé détaille les ambitions du projet de loi",
+   "source": "Pressafrik",
+   "site": "https://www.pressafrik.com",
+   "date": "2026-12-23",
+   "lien": "https://www.pressafrik.com/Base-industrielle-et-technologique-de-defense-le-ministre-Yankhoba-Dieme-detaille-les-ambitions-du-projet-de-loi_a316583.html",
+   "chapeau": "Base industrielle et technologique de défense : le ministre Yankhoba Diémé détaille les ambitions du projet de loi Pressafrik",
+   "volet": "Presse",
+   "requetes": [
+    "BITD base industrielle technologique de défense"
+   ]
+  },
+  {
+   "id": "ACT-53e4e0ff36db",
+   "titre": "\"Une entreprise qui produit une pièce servant à un équipement joue un rôle majeur\": la ministre des Armées appelle toute l'industrie de la défense à prendre garde à la menace hybride russe",
+   "source": "BFM",
+   "site": "https://www.bfmtv.com",
+   "date": "2026-12-23",
+   "lien": "https://www.bfmtv.com/economie/entreprises/defense/une-entreprise-qui-produit-une-piece-servant-a-un-equipement-joue-un-role-majeur-la-ministre-des-armees-appelle-toute-l-industrie-de-la-defense-a-prendre-garde-a-la-menace-hybride-russe_AV-202612230259.html",
+   "chapeau": "\"Une entreprise qui produit une pièce servant à un équipement joue un rôle majeur\": la ministre des Armées appelle toute l'industrie de la défense à prendre garde à la menace hybride russe BFM",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe",
+    "matériels défense programme armement France"
+   ]
+  },
+  {
+   "id": "ACT-290281196143",
+   "titre": "Pour gagner la guerre de demain il faut tout changer",
+   "source": "Le Grand Continent",
+   "site": "https://legrandcontinent.eu",
+   "date": "2026-12-23",
+   "lien": "https://legrandcontinent.eu/fr/2026/12/23/pour-gagner-la-guerre-de-demain-il-faut-tout-changer/",
+   "chapeau": "Pour gagner la guerre de demain il faut tout changer Le Grand Continent",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-e400edf25237",
+   "titre": "Concrétiser l'indépendance européenne : retour sur l’année 2026",
+   "source": "france.representation.ec.europa.eu",
+   "site": "https://france.representation.ec.europa.eu",
+   "date": "2026-12-23",
+   "lien": "https://france.representation.ec.europa.eu/informations-et-evenements/informations/concretiser-lindependance-europeenne-retour-sur-lannee-2026-2026-12-23_fr",
+   "chapeau": "Concrétiser l'indépendance européenne : retour sur l’année 2026 france.representation.ec.europa.eu",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-1221f89714cf",
+   "titre": "L'Europe en 2027: croissance modeste, essor de la défense et de l'IA, pouvoir d'achat en léger mieux",
+   "source": "Euronews.com",
+   "site": "https://fr.euronews.com",
+   "date": "2026-12-23",
+   "lien": "https://fr.euronews.com/2026/12/23/leurope-en-2027-croissance-modeste-essor-de-la-defense-et-de-lia-pouvoir-dachat-en-leger-m",
+   "chapeau": "L'Europe en 2027: croissance modeste, essor de la défense et de l'IA, pouvoir d'achat en léger mieux Euronews.com",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-f4923f679d03",
+   "titre": "Défense : cinq questions pour comprendre l'impact de l'arrivée de l'Etat allemand au capital de KNDS",
+   "source": "Les Echos",
+   "site": "https://www.lesechos.fr",
+   "date": "2026-12-23",
+   "lien": "https://www.lesechos.fr/industrie-services/air-defense/defense-cinq-questions-pour-comprendre-limpact-de-larrivee-de-letat-allemand-au-capital-de-knds-2269272",
+   "chapeau": "Défense : cinq questions pour comprendre l'impact de l'arrivée de l'Etat allemand au capital de KNDS Les Echos",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-715abfbf0234",
+   "titre": "Elettronica : Thales et Leonardo au capital stratégique",
+   "source": "AeroMorning.com",
+   "site": "https://aeromorning.com",
+   "date": "2026-12-23",
+   "lien": "https://aeromorning.com/elettronica-comment-thales-et-leonardo-detiennent-ensemble-une-participation-strategique-dans-un-specialiste-europeen-de-lelectronique-de-defense/",
+   "chapeau": "Elettronica : Thales et Leonardo au capital stratégique AeroMorning.com",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-fef6d2e601f9",
+   "titre": "L'Espagne confirme son boycott de l'Eurovision 2027 en raison d'Israël",
+   "source": "Euronews.com",
+   "site": "https://fr.euronews.com",
+   "date": "2026-12-23",
+   "lien": "https://fr.euronews.com/2026/12/23/lespagne-confirme-son-boycott-de-leurovision-2027-en-raison-disrael",
+   "chapeau": "L'Espagne confirme son boycott de l'Eurovision 2027 en raison d'Israël Euronews.com",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-f76a8a9cbf76",
+   "titre": "De Bad Bunny à Delcy Rodríguez, les figures hispanophones qui ont marqué 2026",
+   "source": "Euronews.com",
+   "site": "https://fr.euronews.com",
+   "date": "2026-12-23",
+   "lien": "https://fr.euronews.com/2026/12/23/de-bad-bunny-a-delcy-rodriguez-les-figures-hispanophones-qui-ont-marque-2026",
+   "chapeau": "De Bad Bunny à Delcy Rodríguez, les figures hispanophones qui ont marqué 2026 Euronews.com",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-d3ef2fdce68c",
+   "titre": "La France va devoir se passer de son porte-avions pendant 18 mois pour recharger les deux réacteurs nucléaires du Charles de Gaulle",
+   "source": "Forum Militaire",
+   "site": "https://www.forum-militaire.fr",
+   "date": "2026-12-23",
+   "lien": "https://www.forum-militaire.fr/la-france-va-devoir-se-passer-de-son-porte-avions-pendant-18-mois-pour-recharger-les-deux-reacteurs-nucleaires-du-charles-de-gaulle/",
+   "chapeau": "La France va devoir se passer de son porte-avions pendant 18 mois pour recharger les deux réacteurs nucléaires du Charles de Gaulle Forum Militaire",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-247ff1db1a54",
+   "titre": "Un professeur américain craint que la montée des tensions entre la Russie et l'OTAN ne conduise à une Troisième Guerre mondiale en Europe",
+   "source": "Business AM",
+   "site": "https://fr.businessam.be",
+   "date": "2026-12-23",
+   "lien": "https://fr.businessam.be/un-professeur-americain-craint-que-la-montee-des-tensions-entre-la-russie-et-lotan-ne-conduise-a-une-troisieme-guerre-mondiale-en-europe/",
+   "chapeau": "Un professeur américain craint que la montée des tensions entre la Russie et l'OTAN ne conduise à une Troisième Guerre mondiale en Europe Business AM",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-894a9212a31a",
+   "titre": "La deuxième armée de l'Otan en volume et la première puissance militaire du Golfe se rapprochent: la Turquie et l’Arabie saoudite envisagent de coproduire le chasseur furtif KAAN et des drones",
+   "source": "Head Topics",
+   "site": "https://fr.headtopics.com",
+   "date": "2026-12-23",
+   "lien": "https://fr.headtopics.com/news/la-deuxieme-armee-de-l-otan-en-volume-et-la-premiere-90986920",
+   "chapeau": "La deuxième armée de l'Otan en volume et la première puissance militaire du Golfe se rapprochent: la Turquie et l’Arabie saoudite envisagent de coproduire le chasseur furtif KAAN et des drones Head Topics",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe",
+    "matériels défense programme armement France"
+   ]
+  },
+  {
+   "id": "ACT-ba9a041a5df3",
+   "titre": "L’Inde envoie le chef de son armée de terre visiter quatre installations militaires marocaines",
+   "source": "Bladi.net",
+   "site": "https://www.bladi.net",
+   "date": "2026-12-23",
+   "lien": "https://www.bladi.net/inde-envoie-chef-armee-terre-visiter-quatre-installations-militaires,125758.html",
+   "chapeau": "L’Inde envoie le chef de son armée de terre visiter quatre installations militaires marocaines Bladi.net",
+   "volet": "Presse",
+   "requetes": [
+    "matériels défense programme armement France"
+   ]
+  },
+  {
+   "id": "ACT-e34886b9d189",
+   "titre": "dga-cppparis.mobilite.fct@intradef.gouv.fr",
+   "source": "Ministère des Armées",
+   "site": "https://www.defense.gouv.fr",
+   "date": "2026-12-23",
+   "lien": "https://www.defense.gouv.fr/sites/default/files/dga/17%20IP%20ASN%20Ing%C3%A9nieur%20outils%20logiciels%20pour%20le%20SLI%20des%20armements.pdf",
+   "chapeau": "dga-cppparis.mobilite.fct@intradef.gouv.fr Ministère des Armées",
+   "volet": "Ministère des Armées / DGA",
+   "requetes": [
+    "site:defense.gouv.fr DGA"
+   ]
+  },
+  {
+   "id": "ACT-50b803546bc1",
+   "titre": "37 DID ASN _fiche de poste BPI _ charge de projet numérique_transformation 301026",
+   "source": "Ministère des Armées",
+   "site": "https://www.defense.gouv.fr",
+   "date": "2026-12-23",
+   "lien": "https://www.defense.gouv.fr/sites/default/files/dga/37%20DID%20ASN%20Charge%20de%20projet%20num%C3%A9rique%20transformation%20BPI.pdf",
+   "chapeau": "37 DID ASN _fiche de poste BPI _ charge de projet numérique_transformation 301026 Ministère des Armées",
+   "volet": "Ministère des Armées / DGA",
+   "requetes": [
+    "site:defense.gouv.fr DGA"
+   ]
+  },
+  {
+   "id": "ACT-74a501f7ec33",
+   "titre": "Comment la destruction d'une usine d'explosifs en Serbie met en lumière les vulnérabilités européennes en matière d'armement",
+   "source": "franceinfo",
+   "site": "https://www.franceinfo.fr",
+   "date": "2026-12-22",
+   "lien": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/comment-la-destruction-d-une-usine-d-explosifs-en-serbie-met-en-lumiere-les-vulnerabilites-europeennes-en-matiere-d-armement_8338406.html",
+   "chapeau": "Comment la destruction d'une usine d'explosifs en Serbie met en lumière les vulnérabilités européennes en matière d'armement franceinfo",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-2dd1ed8bfaee",
+   "titre": "Aujourd'hui l'économie - Après l'explosion en Serbie, l'Europe face à un déficit de production d'explosifs",
+   "source": "RFI",
+   "site": "https://www.rfi.fr",
+   "date": "2026-12-22",
+   "lien": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261222-explosion-serbie-dependance-europe-explosifs-tnt",
+   "chapeau": "Aujourd'hui l'économie - Après l'explosion en Serbie, l'Europe face à un déficit de production d'explosifs RFI",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-f8ad7592a61f",
+   "titre": "Cyberattaques, survols de drones, sabotages... Les PME et ETI françaises de l’armement sont plus que jamais des cibles",
+   "source": "L'Usine Nouvelle",
+   "site": "https://www.usinenouvelle.com",
+   "date": "2026-12-22",
+   "lien": "https://www.usinenouvelle.com/eco-social/economie/pme-eti/cyberattaques-survols-de-drones-sabotages-les-pme-et-eti-francaises-de-larmement-sont-plus-que-jamais-des-cibles.KC7FMHWOLFLNXAANOPXM4NGKXQ.html",
+   "chapeau": "Cyberattaques, survols de drones, sabotages... Les PME et ETI françaises de l’armement sont plus que jamais des cibles L'Usine Nouvelle",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-7c4b776844d1",
+   "titre": "Cyberespionnage et sabotage : comment la Russie menace les intérêts français",
+   "source": "Atlantico",
+   "site": "https://atlantico.fr",
+   "date": "2026-12-22",
+   "lien": "https://atlantico.fr/article/decryptage/guerre-moins-hybride-russie-france-centre-16-fsb-tsiporah-fried-jean-de-gliniasty",
+   "chapeau": "Cyberespionnage et sabotage : comment la Russie menace les intérêts français Atlantico",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-8efcacc14f71",
+   "titre": "Chimie, plastiques, textiles, cosmétiques : l’UE défend-elle ses industries ?",
+   "source": "Premium Beauty News",
+   "site": "https://www.premiumbeautynews.com",
+   "date": "2026-12-22",
+   "lien": "https://www.premiumbeautynews.com/fr/chimie-plastiques-textiles,28739",
+   "chapeau": "Chimie, plastiques, textiles, cosmétiques : l’UE défend-elle ses industries ? Premium Beauty News",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-26c1264d12c8",
+   "titre": "Pénurie de soudeurs en France : une menace directe pour les grands chantiers industriels et nucléaires",
+   "source": "La Tribune",
+   "site": "https://www.latribune.fr",
+   "date": "2026-12-22",
+   "lien": "https://www.latribune.fr/article/entreprises-finance/industrie/22673915441179/nucleaire-la-penurie-de-soudeurs-menace-les-chantiers-strategiques-francais",
+   "chapeau": "Pénurie de soudeurs en France : une menace directe pour les grands chantiers industriels et nucléaires La Tribune",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-e1e522f1248b",
+   "titre": "20 morts et plus de 1.700 blessés, comment Moscou accusé d’être derrière l’explosion de l’usine en Serbie joue avec le feu - L’Éveil de la Haute-Loire",
+   "source": "L’Éveil de la Haute-Loire",
+   "site": "https://www.leveil.fr",
+   "date": "2026-12-22",
+   "lien": "https://www.leveil.fr/france-monde/actualites/20-morts-et-plus-de-1-700-blesses-comment-moscou-accuse-detre-derriere-lexplosion-de-lusine-en-serbie-joue-avec-le-feu_15115881/",
+   "chapeau": "20 morts et plus de 1.700 blessés, comment Moscou accusé d’être derrière l’explosion de l’usine en Serbie joue avec le feu L’Éveil de la Haute-Loire",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-c5b9cb63ef91",
+   "titre": "Des Blacksword Barracuda en Egypte au Rafale F4 en Inde, les exportations françaises sont handicapées par les transferts industriels - Meta-Defense",
+   "source": "Meta-Defense",
+   "site": "https://meta-defense.fr",
+   "date": "2026-12-22",
+   "lien": "https://meta-defense.fr/2026/12/22/blacksword-barracuda-egypte/",
+   "chapeau": "Des Blacksword Barracuda en Egypte au Rafale F4 en Inde, les exportations françaises sont handicapées par les transferts industriels Meta-Defense",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-3591659f3ff1",
+   "titre": "Le porte-avions France Libre coûtera près de 177 euros par habitant",
+   "source": "L'Essentiel de l'Éco",
+   "site": "https://lessentieldeleco.fr",
+   "date": "2026-12-22",
+   "lien": "https://lessentieldeleco.fr/10119-le-porte-avions-france-libre-coutera-pres-de-177-euros-par-habitant/",
+   "chapeau": "Le porte-avions France Libre coûtera près de 177 euros par habitant L'Essentiel de l'Éco",
+   "volet": "Presse",
+   "requetes": [
+    "matériels défense programme armement France"
+   ]
+  },
+  {
+   "id": "ACT-c14e49995cb9",
+   "titre": "Constellation, F-35... : les programmes de défense US sont-ils gangrénés par la surspécification ? - Meta-Defense",
+   "source": "Meta-Defense",
+   "site": "https://meta-defense.fr",
+   "date": "2026-12-22",
+   "lien": "https://meta-defense.fr/2026/12/22/programmes-de-defense-us-technologisme/",
+   "chapeau": "Constellation, F-35... : les programmes de défense US sont-ils gangrénés par la surspécification ? Meta-Defense",
+   "volet": "Presse",
+   "requetes": [
+    "matériels défense programme armement France"
+   ]
+  },
+  {
+   "id": "ACT-7aefc2324851",
+   "titre": "Commission disburses nearly €10 billion to Ukraine under the €90 billion Ukraine Support Loan - https://defence-industry-space.ec.europa.eu/",
+   "source": "https://defence-industry-space.ec.europa.eu/",
+   "site": "https://defence-industry-space.ec.europa.eu",
+   "date": "2026-12-22",
+   "lien": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en",
+   "chapeau": "Commission disburses nearly €10 billion to Ukraine under the €90 billion Ukraine Support Loan https://defence-industry-space.ec.europa.eu/",
+   "volet": "Commission européenne — DG Industrie de défense et espace",
+   "requetes": [
+    "site:defence-industry-space.ec.europa.eu"
+   ]
+  },
+  {
+   "id": "ACT-033021ff91bf",
+   "titre": "Le raffinage de pétrole, une industrie en sursis en France",
+   "source": "Le Monde.fr",
+   "site": "https://www.lemonde.fr",
+   "date": "2026-12-21",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/21/le-raffinage-de-petrole-une-industrie-en-sursis-en-france_6823979_3234.html",
+   "chapeau": "Le raffinage de pétrole, une industrie en sursis en France Le Monde.fr",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-13c8c99903ff",
+   "titre": "\"Chaque mois qui passe profite à nos concurrents\": les 27 États de l'UE échouent à se mettre d'accord sur les règles du \"made in Europe\" pour l'industrie automobile",
+   "source": "BFM",
+   "site": "https://www.bfmtv.com",
+   "date": "2026-12-21",
+   "lien": "https://www.bfmtv.com/economie/economie-social/union-europeenne/chaque-mois-qui-passe-profite-a-nos-concurrents-les-27-etats-de-l-ue-echouent-a-se-mettre-d-accord-sur-les-regles-du-made-in-europe-pour-l-industrie-automobile_AN-202612210457.html",
+   "chapeau": "\"Chaque mois qui passe profite à nos concurrents\": les 27 États de l'UE échouent à se mettre d'accord sur les règles du \"made in Europe\" pour l'industrie automobile BFM",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-f1403128d11a",
+   "titre": "Automobile : les raisons du fiasco des Vingt-Sept sur le made in Europe",
+   "source": "Les Echos",
+   "site": "https://www.lesechos.fr",
+   "date": "2026-12-21",
+   "lien": "https://www.lesechos.fr/industrie-services/automobile/made-in-europe-voitures-thermiques-echec-des-discussions-les-raisons-du-fiasco-des-vingt-sept-2268994",
+   "chapeau": "Automobile : les raisons du fiasco des Vingt-Sept sur le made in Europe Les Echos",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-c2a06242c992",
+   "titre": "'On est au seuil de la guerre avec la Russie' : pour l’ancien officier français Guillaume Ancel, l’Europe doit créer une garde de volontaires",
+   "source": "RTBF",
+   "site": "https://www.rtbf.be",
+   "date": "2026-12-21",
+   "lien": "https://www.rtbf.be/article/la-russie-est-un-empire-menacant-pourquoi-l-europe-doit-creer-une-garde-de-volontaires-selon-guillaume-ancel-11830323",
+   "chapeau": "'On est au seuil de la guerre avec la Russie' : pour l’ancien officier français Guillaume Ancel, l’Europe doit créer une garde de volontaires RTBF",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-2a54445586c7",
+   "titre": "Erdogan : exclure la Türkiye de l’initiative « Made in Europe » aggravera les problèmes du continent",
+   "source": "Anadolu Ajansı",
+   "site": "https://www.aa.com.tr",
+   "date": "2026-12-21",
+   "lien": "https://www.aa.com.tr/fr/politique/erdogan-exclure-la-turkiye-de-l-initiative-made-in-europe-aggravera-les-probl%C3%A8mes-du-continent/4166413",
+   "chapeau": "Erdogan : exclure la Türkiye de l’initiative « Made in Europe » aggravera les problèmes du continent Anadolu Ajansı",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-c736c4df77e0",
+   "titre": "Rétrospective 2026. Les moments forts de l’automobile au premier semestre",
+   "source": "L'argus",
+   "site": "https://www.largus.fr",
+   "date": "2026-12-21",
+   "lien": "https://www.largus.fr/pros/actualite-automobile/retrospective-2026-les-moments-forts-de-lautomobile-au-premier-semestre-40022956.html",
+   "chapeau": "Rétrospective 2026. Les moments forts de l’automobile au premier semestre L'argus",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-93d6ed0af771",
+   "titre": "À la mi-séance : la défense et les puces portent les Bourses européennes",
+   "source": "XTB.com",
+   "site": "https://www.xtb.com",
+   "date": "2026-12-21",
+   "lien": "https://www.xtb.com/fr/analyses-marches/dax-40-mi-seance-defense-puces-21-12-2026",
+   "chapeau": "À la mi-séance : la défense et les puces portent les Bourses européennes XTB.com",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-9187fc727d38",
+   "titre": "Ce navire d’assistance est notamment utilisé pour les essais des sous-marins : à Concarneau, pause technique pour le Langevin",
+   "source": "maville.com",
+   "site": "https://quimper.maville.com",
+   "date": "2026-12-21",
+   "lien": "https://quimper.maville.com/actu/actudet_-ce-navire-d-assistance-est-notamment-utilise-pour-les-essais-des-sous-marins-a-concarneau-pause-technique-pour-le-langevin_-7622492_actu.Htm",
+   "chapeau": "Ce navire d’assistance est notamment utilisé pour les essais des sous-marins : à Concarneau, pause technique pour le Langevin maville.com",
+   "volet": "Presse",
+   "requetes": [
+    "DGA direction générale armement"
+   ]
+  },
+  {
+   "id": "ACT-e61576e56fa5",
+   "titre": "SCALP Mk II : la France commande seule son nouveau missile de croisière sans Londres",
+   "source": "Génération NT",
+   "site": "https://www.generation-nt.com",
+   "date": "2026-12-21",
+   "lien": "https://www.generation-nt.com/actualites/scalp-mk2-france-missile-croisiere-londres-2086449",
+   "chapeau": "SCALP Mk II : la France commande seule son nouveau missile de croisière sans Londres Génération NT",
+   "volet": "Presse",
+   "requetes": [
+    "DGA direction générale armement"
+   ]
+  },
+  {
+   "id": "ACT-201bb65dfdd8",
+   "titre": "EDIP Common Procurement Action 2026 call results - defence-industry-space.ec.europa.eu",
+   "source": "defence-industry-space.ec.europa.eu",
+   "site": "https://defence-industry-space.ec.europa.eu",
+   "date": "2026-12-21",
+   "lien": "https://defence-industry-space.ec.europa.eu/document/download/3b77c2cc-7932-49a4-a571-64eb3f373d69_en?filename=EDIP-CPA%20results%20factsheet-3.pdf",
+   "chapeau": "EDIP Common Procurement Action 2026 call results defence-industry-space.ec.europa.eu",
+   "volet": "Commission européenne — DG Industrie de défense et espace",
+   "requetes": [
+    "site:defence-industry-space.ec.europa.eu"
+   ]
+  },
+  {
+   "id": "ACT-ab9d0e8cf7e6",
+   "titre": "De la Serbie à la Roumanie, la Russie accusée d’étendre sa guerre à l’Europe",
+   "source": "Courrier international",
+   "site": "https://www.courrierinternational.com",
+   "date": "2026-12-20",
+   "lien": "https://www.courrierinternational.com/article/geopolitique-de-la-serbie-a-la-roumanie-la-russie-accusee-d-etendre-sa-guerre-a-l-europe_296640",
+   "chapeau": "De la Serbie à la Roumanie, la Russie accusée d’étendre sa guerre à l’Europe Courrier international",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-e96941a56f6c",
+   "titre": "MBDA : la DGA lance le développement et la production du missile de croisière SCALP Mk2",
+   "source": "Revue économique de France",
+   "site": "https://refrance.fr",
+   "date": "2026-12-20",
+   "lien": "https://refrance.fr/mbda-la-dga-lance-le-developpement-et-la-production-du-missile-de-croisiere-scalp-mk2/",
+   "chapeau": "MBDA : la DGA lance le développement et la production du missile de croisière SCALP Mk2 Revue économique de France",
+   "volet": "Presse",
+   "requetes": [
+    "DGA direction générale armement"
+   ]
+  },
+  {
+   "id": "ACT-90848bfecfac",
+   "titre": "Cette fois-ci, la France devra se passer du Royaume-Uni pour la nouvelle génération du missile de croisière du Rafale : le SCALP Mk II",
+   "source": "Forum Militaire",
+   "site": "https://www.forum-militaire.fr",
+   "date": "2026-12-19",
+   "lien": "https://www.forum-militaire.fr/cette-fois-ci-la-france-devra-se-passer-du-royaume-uni-pour-la-nouvelle-generation-du-missile-de-croisiere-du-rafale-le-scalp-mk-ii/",
+   "chapeau": "Cette fois-ci, la France devra se passer du Royaume-Uni pour la nouvelle génération du missile de croisière du Rafale : le SCALP Mk II Forum Militaire",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-0d0664cc2b63",
+   "titre": "Guerre en Ukraine : quelles sanctions de l'Union européenne contre la Russie ?",
+   "source": "Touteleurope.eu",
+   "site": "https://www.touteleurope.eu",
+   "date": "2026-12-18",
+   "lien": "https://www.touteleurope.eu/l-ue-dans-le-monde/guerre-en-ukraine-quelles-sanctions-de-l-ue-contre-la-russie/",
+   "chapeau": "Guerre en Ukraine : quelles sanctions de l'Union européenne contre la Russie ? Touteleurope.eu",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-77c09386e915",
+   "titre": "Guerre en Ukraine : pourquoi une victoire de la Russie coûterait plus cher à l’Europe qu’aider Kiev",
+   "source": "Le Parisien",
+   "site": "https://www.leparisien.fr",
+   "date": "2026-12-18",
+   "lien": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-pourquoi-une-victoire-de-la-russie-couterait-plus-cher-a-leurope-quaider-kiev-18-12-2026-BOYPKYVWA5EWJHNIQG3ZJRBQFA.php",
+   "chapeau": "Guerre en Ukraine : pourquoi une victoire de la Russie coûterait plus cher à l’Europe qu’aider Kiev Le Parisien",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-970030be4c40",
+   "titre": "« Il faudrait que la France aime plus ses commerçants » : le message du PDG de FNAC Darty à la veille de la présidentielle",
+   "source": "Les Echos",
+   "site": "https://www.lesechos.fr",
+   "date": "2026-12-18",
+   "lien": "https://www.lesechos.fr/industrie-services/conso-distribution/il-faudrait-que-la-france-aime-plus-ses-commercants-le-message-du-pdg-de-fnac-darty-a-la-veille-de-la-presidentielle-2268583",
+   "chapeau": "« Il faudrait que la France aime plus ses commerçants » : le message du PDG de FNAC Darty à la veille de la présidentielle Les Echos",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-6a38097850f4",
+   "titre": "L’Europe confie à MBDA son futur bouclier antihypersonique pour 100 millions d’euros",
+   "source": "vosactualites.com",
+   "site": "https://www.vosactualites.com",
+   "date": "2026-12-18",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY0hXeUgya093bVQ1Z0pOcjJGQVF0NlRDWDNrbXU0cmpqVGlnUXJhb1F1TzNQMmhzcVp1U09qV0hwaFhDejV4WDEtUDgxOFp1dkVSR1lUNkh6bE1vbExraWR1Q0NheXpXUERZc3JZWTM0cWFpTWhBYXJYcENBdFRqU2hjQmNxM0RQMHJicGxTMTBvOXc?oc=5",
+   "chapeau": "L’Europe confie à MBDA son futur bouclier antihypersonique pour 100 millions d’euros vosactualites.com",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-b721c9853b99",
+   "titre": "\"Made in Europe\" : le Parlement européen valide son mandat sans le Maroc",
+   "source": "Medias24",
+   "site": "https://medias24.com",
+   "date": "2026-12-17",
+   "lien": "https://medias24.com/2026/12/17/made-in-europe-le-parlement-europeen-valide-son-mandat-sans-le-maroc-1804213/",
+   "chapeau": "\"Made in Europe\" : le Parlement européen valide son mandat sans le Maroc Medias24",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-92f0f815f5aa",
+   "titre": "Industrie de défense : De l’acier des armes à l’or du savoir-faire",
+   "source": "Maroc Diplomatique",
+   "site": "https://maroc-diplomatique.net",
+   "date": "2026-12-17",
+   "lien": "https://maroc-diplomatique.net/industrie-de-defense-de-lacier-des-armes-a-lor-du-savoir-faire/",
+   "chapeau": "Industrie de défense : De l’acier des armes à l’or du savoir-faire Maroc Diplomatique",
+   "volet": "Presse",
+   "requetes": [
+    "industrie défense France Europe"
+   ]
+  },
+  {
+   "id": "ACT-6fd317da7a72",
+   "titre": "Die künftige französische Antiradarrakete verrät viel über die Rafale F5 und ihre künftige Doktrin - Meta-Defense",
+   "source": "Meta-Defense",
+   "site": "https://meta-defense.fr",
+   "date": "2026-12-17",
+   "lien": "https://meta-defense.fr/de/2026/12/17/rafale-f5-antiradarrakete-doktrin/",
+   "chapeau": "Die künftige französische Antiradarrakete verrät viel über die Rafale F5 und ihre künftige Doktrin Meta-Defense",
+   "volet": "Presse",
+   "requetes": [
+    "matériels défense programme armement France"
+   ]
+  },
+  {
+   "id": "ACT-f7b9efd04dec",
+   "titre": "Résultats de votre recherche sur (page 3/100)",
+   "source": "Ministère des Armées",
+   "site": "https://www.defense.gouv.fr",
+   "date": "2026-12-17",
+   "lien": "https://www.defense.gouv.fr/recherche?f%5B0%5D=organisme%3AArchives%20-%20nos%20bless%C3%A9s&f%5B1%5D=organisme%3ACESM&f%5B2%5D=organisme%3AStatistiques%20et%20%C3%A9tudes%20%C3%A9conomiques&search_api_fulltext=&page=2",
+   "chapeau": "Résultats de votre recherche sur (page 3/100) Ministère des Armées",
+   "volet": "Ministère des Armées / DGA",
+   "requetes": [
+    "site:defense.gouv.fr DGA"
+   ]
+  }
+ ],
+ "textes": [
+  {
+   "id": "JORF-ARMD2631469A",
+   "origine": "JORF",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 17 décembre 2026 désignant les matériels de guerre et matériels assimilés mentionnés à l'article L. 213-2 du code du patrimoine",
+   "date_publication": "2026-12-23",
+   "date_signature": "2026-12-17",
+   "ministere": "Ministère des armées et des anciens combattants",
+   "nor": "ARMD2631469A",
+   "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318036"
+  }
+ ],
+ "jurisprudence": []
+}
